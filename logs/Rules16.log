@@ -1,0 +1,2 @@
+'OddCoverSummary.main_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.leaf_match' depends on axioms: [propext, Classical.choice, Quot.sound]

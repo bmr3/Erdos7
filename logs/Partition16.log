@@ -1,0 +1,6 @@
+'OddCoverShape.partition16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.coarse_card16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.middle_card16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.hard_card16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.ordinary_card16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.special_card16' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'OddCoverSummary.finite_spatial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.rank_ten_of_finite_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]

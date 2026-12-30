@@ -1,0 +1,6 @@
+'OddCoverAnalytic.Offsets.universal_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.Offsets.universal_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.Offsets.universal_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.Offsets.universal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.Offsets.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.Offsets.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

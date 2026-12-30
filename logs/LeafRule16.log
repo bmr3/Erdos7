@@ -1,0 +1,5 @@
+'OddCoverSecondary.match_of_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.secondary_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.special_of_leaf_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverSecondary.special_of_leaf_upper (h : OddCoverSecondary.LeafUpper16) :
+  OddCoverGroups.Regime16 OddCoverShape.special16

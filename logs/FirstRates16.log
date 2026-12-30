@@ -1,0 +1,8 @@
+'OddCoverInteger.firstRate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.firstPrice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.WeightMatch.first_slope' depends on axioms: [propext, Classical.choice, Quot.sound]

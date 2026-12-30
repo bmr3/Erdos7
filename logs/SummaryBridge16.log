@@ -1,0 +1,7 @@
+'OddCoverSummary.coarse_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.middle_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.ordinary_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.ceilings_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.funds_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.direct_of_summaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.rank_ten_of_summaries' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'OddCoverSecondary.reserve_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.gate_of_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.leaf_upper_of_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.special_of_leaf_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverSecondary.special_of_leaf_gate (h : OddCoverSecondary.LeafGate16) :
+  OddCoverGroups.Regime16 OddCoverShape.special16

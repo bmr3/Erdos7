@@ -1,0 +1,118 @@
+Read Inc16 (35 constants)
+Read Actions16 (2 constants)
+Read Blend16 (34 constants)
+Read OffsetCore16 (63 constants)
+Read Choices16 (20 constants)
+Read Layer16 (36 constants)
+Replay repeated theorem OddCoverShape.Frame.residualVector.eq_1 also as Peaks16.OddCoverShape.Frame.residualVector.eq_1
+Replay repeated theorem OddCoverShape.Frame.vector.eq_1 also as Peaks16.OddCoverShape.Frame.vector.eq_1
+Replay repeated theorem OddCoverShape.Frame.secondary.eq_1 also as Peaks16.OddCoverShape.Frame.secondary.eq_1
+Read Peaks16 (19 constants)
+Read Perms16 (40 constants)
+Replay repeated theorem OddCoverShape.Frame.candidate.eq_1 also as BlendOps16.OddCoverShape.Frame.candidate.eq_1
+Read BlendOps16 (13 constants)
+Read Offset16 (40 constants)
+Read Weighted16 (15 constants)
+Read Cost16 (7 constants)
+Read Masks16 (14 constants)
+Read BlendPrior16 (18 constants)
+Read Relabel16 (5 constants)
+Read List16 (29 constants)
+Read BlendTest16 (12 constants)
+Read Canonical16 (5 constants)
+Read FastBlend16 (10 constants)
+Read Domain16 (42 constants)
+Read Funds16 (6 constants)
+Read PartitionData16 (2 constants)
+Read Scale16 (7 constants)
+Read Scan16 (20 constants)
+Read Convex16 (4 constants)
+Read BaseInteger16 (40 constants)
+Read Partition16 (31 constants)
+Read Refine16 (4 constants)
+Read Edge16 (11 constants)
+Read Regimes16 (15 constants)
+Read Envelope16 (11 constants)
+Read Slope16 (18 constants)
+Read LeafData16 (24 constants)
+Read SummaryData16 (45 constants)
+Read Invoice16 (13 constants)
+Read BaseTest16 (6 constants)
+Read LeafScan16 (14 constants)
+Read SummaryScan16 (23 constants)
+Read Gate16 (9 constants)
+Read LeafCover16 (34 constants)
+Read SummarySound16 (52 constants)
+Read Finite16 (43 constants)
+Read LeafRule16 (27 constants)
+Read SummaryA16 (33 constants)
+Read SummaryB16 (33 constants)
+Read SummaryC16 (33 constants)
+Read SummaryD16 (33 constants)
+Read SummarySets16 (16 constants)
+Read Hinge16 (42 constants)
+Read Window16 (69 constants)
+Read LeafGate16 (10 constants)
+Read SummaryTests16 (10 constants)
+Read Record16 (8 constants)
+Read SummaryTransfer16 (4 constants)
+Read SummaryBridge16 (10 constants)
+Read Spatial16 (15 constants)
+Read FiniteRows16 (28 constants)
+External direct imports 8
+Checked 1256 safe declarations in the kernel environment
+Kernel checked OddCoverAudit.rank_ten_of_realization
+Kernel checked OddCoverAudit.strict
+Kernel checked OddCoverTail.tail12
+Kernel checked OddCoverShape.free_in_window
+Kernel checked OddCoverAnalytic.normalize_bound
+Kernel checked OddCoverCheckpoint.exact_layouts
+Kernel checked OddCoverTerminal.assignment
+Kernel checked OddCoverTerminal.projection
+Kernel checked OddCoverCheckpoint.pressure
+Kernel checked OddCoverMixed.explicit7_restrict
+Kernel checked OddCoverTriple.transfer
+Kernel checked OddCoverAnalytic.discarded_le
+Kernel checked OddCoverMargin.integrated_loss
+Kernel checked OddCoverMargin.lift_test
+Kernel checked OddCoverMargin.covers_of_finite
+Kernel checked OddCoverMargin.rank_ten_of_finite
+Kernel checked OddCoverShape.quarter
+Kernel checked OddCoverMargin.short_bound
+Kernel checked OddCoverMargin.fine_bound
+Kernel checked OddCoverMargin.forced_short
+Kernel checked OddCoverMargin.forced_moduli
+Kernel checked OddCoverMargin.rank_ten_without_four
+Kernel checked OddCoverMargin.margin_mono
+Kernel checked OddCoverMargin.full_iff
+Kernel checked OddCoverMargin.layouts_of_full
+Kernel checked OddCoverMargin.rank_ten_of_full
+Kernel checked OddCoverGap.uniform
+Kernel checked OddCoverQuantitative.aggregate_gap
+Kernel checked OddCoverQuantitative.goal_of_spatial
+Kernel checked OddCoverShape.region_geometry
+Kernel checked OddCoverShape.Region.reserve_eq
+Kernel checked OddCoverReserve.ordinary_assignment
+Kernel checked OddCoverGroups.primary_partition16
+Kernel checked OddCoverCoarse.blend_prior
+Kernel checked OddCoverCoarse.primary_of_gate
+Kernel checked OddCoverInteger.paid_of_gate
+Kernel checked OddCoverCoarse.FiniteArrays16.sound
+Kernel checked OddCoverInteger.to_major
+Kernel checked OddCoverSecondary.covered
+Kernel checked OddCoverSecondary.special_of_leaf_gate
+Kernel checked OddCoverSummary.coarse_keys
+Kernel checked OddCoverSummary.middle_keys
+Kernel checked OddCoverSummary.ordinary_keys
+Kernel checked OddCoverSummary.ceilings_ok
+Kernel checked OddCoverSummary.funds_ok
+Kernel checked OddCoverSummary.regime_of_rows
+Kernel checked OddCoverSummary.primary_of_spatial
+Kernel checked OddCoverSummary.direct_of_spatial
+Kernel checked OddCoverSummary.goal_of_spatial
+Kernel checked OddCoverSummary.layouts_of_spatial
+Kernel checked OddCoverSummary.rank_ten_of_spatial
+Kernel checked OddCoverSummary.finite_spatial_iff
+Kernel checked OddCoverAnalytic.Offsets.universal_eq
+Kernel checked OddCoverInteger.AtomBound.sound
+PASS LeanChecker replay of 57 modules

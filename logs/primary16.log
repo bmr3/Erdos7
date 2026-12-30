@@ -1,0 +1,21 @@
+PASS secondary 2 11 47 choices 71680 max ceil 999997184
+PASS secondary 2 151 47 choices 71680 max ceil 999975870
+PASS secondary 2 207 47 choices 71680 max ceil 999999610
+PASS coarse0 reps 19694 raw keys 110180 max ceil 999537074
+PASS coarse7 reps 18892 raw keys 112838 max ceil 999991505
+PASS middle reps 209 raw keys 1089 max ceil 999988013
+PASS weighted reps 1900 raw keys 11063 max ceil 999999980
+PASS secondary reps 3 raw keys 30
+shape 0 orbits 3278 raw keys 39200
+shape 1 orbits 9020 raw keys 39200
+shape 2 orbits 2980 raw keys 39200
+shape 3 orbits 8200 raw keys 39200
+shape 4 orbits 9020 raw keys 39200
+shape 5 orbits 8200 raw keys 39200
+PASS all 235200 keys, 40698 orbits. Max ceil 999999980 at shape, xi7, vertex 3 187 49
+SHA256 of the recomputed summaries 0a5120db07fdfef98db4f1065bcfb50cbcad9125082102a9fe18f03d9a71c490
+External arithmetic only. This is not a Lean proof of Primary15.
+
+real	4m14.634s
+user	15m55.880s
+sys	0m4.042s

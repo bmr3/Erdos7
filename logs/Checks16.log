@@ -1,0 +1,5 @@
+'OddCoverSummary.spatial_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.rank_ten_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverSummary.rank_ten_of_checks {T : OddCoverInteger.TableRates}
+  (ha : ∀ (r : OddCoverSlots.Profile15), OddCoverInteger.Accuracy r (T r)) (h : OddCoverSummary.Checks16 T) {L : ℕ}
+  {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

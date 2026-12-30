@@ -99,4 +99,31 @@ unsafe def main (args : List String) : IO Unit := do
         `OddCoverShape.direct_of_vertices,`OddCoverGroups.paid_prior,`OddCoverGroups.rank_ten_of_primary] do
       if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
       IO.println s!"Kernel checked {n}"
+  if files.contains `Spatial16 then
+    for n in [`OddCoverGroups.primary_partition16,`OddCoverCoarse.blend_prior,
+        `OddCoverCoarse.primary_of_gate,`OddCoverInteger.paid_of_gate,
+        `OddCoverCoarse.FiniteArrays16.sound,`OddCoverInteger.to_major,
+        `OddCoverSecondary.covered,`OddCoverSecondary.special_of_leaf_gate,
+        `OddCoverSummary.coarse_keys,`OddCoverSummary.middle_keys,`OddCoverSummary.ordinary_keys,
+        `OddCoverSummary.ceilings_ok,`OddCoverSummary.funds_ok,`OddCoverSummary.regime_of_rows,
+        `OddCoverSummary.primary_of_spatial,`OddCoverSummary.direct_of_spatial,
+        `OddCoverSummary.goal_of_spatial,`OddCoverSummary.layouts_of_spatial,
+        `OddCoverSummary.rank_ten_of_spatial,`OddCoverSummary.finite_spatial_iff,
+        `OddCoverAnalytic.Offsets.universal_eq,`OddCoverInteger.AtomBound.sound] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
+  if files.contains `Checks16 then
+    for n in [`OddCoverInteger.firstRate_exact,`OddCoverInteger.WeightMatch.table,
+        `OddCoverInteger.round_le,`OddCoverInteger.Accuracy.atomic,
+        `OddCoverSummary.spatial_of_checks,`OddCoverSummary.rank_ten_of_checks] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
+  if files.contains `Fixed16 then
+    for n in [`OddCoverInteger.BaseEstimates16.accuracy,`OddCoverInteger.primary_of_rates,
+        `OddCoverInteger.layouts_of_rates,`OddCoverInteger.rank_ten_of_rates,
+        `OddCoverInteger.impossible16,`OddCoverInteger.index_counts16,
+        `OddCoverInteger.all_supported,`OddCoverInteger.Sparse16.base,
+        `OddCoverInteger.rank_ten_of_sparse] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
   IO.println s!"PASS LeanChecker replay of {files.length} modules"

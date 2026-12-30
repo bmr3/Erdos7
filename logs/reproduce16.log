@@ -1,0 +1,29 @@
+PASS knob 1 rows 41 coefficients 1312 slope 1280246925
+PASS knob 2 rows 41 coefficients 1312 slope 1377820778
+PASS knob 3 rows 41 coefficients 1312 slope 1541158670
+PASS 3936 rounded coefficients, 49200 hinge values and three slope sums
+External arithmetic only. The spatial upper inequalities remain open in Lean.
+PASS generated exact offsets
+PASS secondary 2 11 47 choices 71680 max ceil 999997184
+PASS secondary 2 151 47 choices 71680 max ceil 999975870
+PASS secondary 2 207 47 choices 71680 max ceil 999999610
+PASS coarse0 reps 19694 raw keys 110180 max ceil 999537074
+PASS coarse7 reps 18892 raw keys 112838 max ceil 999991505
+PASS middle reps 209 raw keys 1089 max ceil 999988013
+PASS weighted reps 1900 raw keys 11063 max ceil 999999980
+PASS secondary reps 3 raw keys 30
+shape 0 orbits 3278 raw keys 39200
+shape 1 orbits 9020 raw keys 39200
+shape 2 orbits 2980 raw keys 39200
+shape 3 orbits 8200 raw keys 39200
+shape 4 orbits 9020 raw keys 39200
+shape 5 orbits 8200 raw keys 39200
+PASS all 235200 keys, 40698 orbits. Max ceil 999999980 at shape, xi7, vertex 3 187 49
+SHA256 of the recomputed summaries 0a5120db07fdfef98db4f1065bcfb50cbcad9125082102a9fe18f03d9a71c490
+External arithmetic only. This is not a Lean proof of Primary15.
+PASS 235200 raw keys, 40698 canonical, 38586 coarse, 209 middle, 1900 ordinary, 3 special
+PASS partition export only. No price inequality is checked.
+PASS 107 secondary records and 1502 reported ratios
+Data transfer only. This does not prove the spatial inequalities.
+PASS regenerated 6 Lean files for 40,695 direct primary summaries
+PASS external recomputation and transfer to Lean source files

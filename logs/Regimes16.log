@@ -1,0 +1,7 @@
+'OddCoverGroups.primary_partition16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.direct_of_partition16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.rank_ten_of_partition16' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverGroups.rank_ten_of_partition16 (hc : OddCoverGroups.Regime16 OddCoverShape.coarse16)
+  (hm : OddCoverGroups.Regime16 OddCoverShape.middle16) (ho : OddCoverGroups.Regime16 OddCoverShape.ordinary16)
+  (hs : OddCoverGroups.Regime16 OddCoverShape.special16) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

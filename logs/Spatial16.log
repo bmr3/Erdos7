@@ -1,0 +1,7 @@
+'OddCoverSummary.primary_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.direct_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.goal_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.layouts_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSummary.rank_ten_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverSummary.rank_ten_of_spatial (h : OddCoverSummary.Spatial16) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

@@ -1,0 +1,2 @@
+'OddCoverInteger.funds_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.paid_of_gate' depends on axioms: [propext, Classical.choice, Quot.sound]

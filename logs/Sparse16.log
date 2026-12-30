@@ -1,0 +1,8 @@
+'OddCoverInteger.all_supported' depends on axioms: [propext]
+'OddCoverInteger.zero_or_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.Sparse16.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.primary_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.rank_ten_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverInteger.rank_ten_of_sparse (hb : OddCoverInteger.Sparse16)
+  (hs : OddCoverSummary.Checks16 OddCoverInteger.rates16) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

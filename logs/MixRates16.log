@@ -1,0 +1,2 @@
+'OddCoverInteger.gamma_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.Rates.bound_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

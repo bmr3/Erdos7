@@ -15,4 +15,8 @@ python3 reserve13.py --check
 python3 reserve14.py --check
 python3 early14.py --check
 python3 check_reserve13.py
+python3 offset16.py --check
+for module in partition16 leaves16 summary16; do
+    python3 "$module.py" summary16.json --check
+done
 echo "PASS stored data, log coverage and rational constants only"

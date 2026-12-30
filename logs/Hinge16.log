@@ -1,0 +1,3 @@
+'OddCoverInteger.Hinges.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.Hinges.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.AtomBound.sound' depends on axioms: [propext, Classical.choice, Quot.sound]

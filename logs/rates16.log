@@ -1,0 +1,63 @@
+Read MixRates16 (29 constants)
+Read Round16 (19 constants)
+Replay repeated theorem OddCoverInteger.Hinges.mk.congr_simp also as FirstRates16.OddCoverInteger.Hinges.mk.congr_simp
+Read FirstRates16 (36 constants)
+Replay repeated theorem OddCoverInteger.fraction7.eq_1 also as RestRates16.OddCoverInteger.fraction7.eq_1
+Read RestRates16 (15 constants)
+Read Rules16 (21 constants)
+Read Checks16 (25 constants)
+Read Book16 (2 constants)
+Read Fixed16 (29 constants)
+Read Support16 (34 constants)
+Read Nonzero16 (22 constants)
+Read Sparse16 (18 constants)
+External direct imports 4
+Checked 249 safe declarations in the kernel environment
+Kernel checked OddCoverAudit.rank_ten_of_realization
+Kernel checked OddCoverAudit.strict
+Kernel checked OddCoverTail.tail12
+Kernel checked OddCoverShape.free_in_window
+Kernel checked OddCoverAnalytic.normalize_bound
+Kernel checked OddCoverCheckpoint.exact_layouts
+Kernel checked OddCoverTerminal.assignment
+Kernel checked OddCoverTerminal.projection
+Kernel checked OddCoverCheckpoint.pressure
+Kernel checked OddCoverMixed.explicit7_restrict
+Kernel checked OddCoverTriple.transfer
+Kernel checked OddCoverAnalytic.discarded_le
+Kernel checked OddCoverMargin.integrated_loss
+Kernel checked OddCoverMargin.lift_test
+Kernel checked OddCoverMargin.covers_of_finite
+Kernel checked OddCoverMargin.rank_ten_of_finite
+Kernel checked OddCoverShape.quarter
+Kernel checked OddCoverMargin.short_bound
+Kernel checked OddCoverMargin.fine_bound
+Kernel checked OddCoverMargin.forced_short
+Kernel checked OddCoverMargin.forced_moduli
+Kernel checked OddCoverMargin.rank_ten_without_four
+Kernel checked OddCoverMargin.margin_mono
+Kernel checked OddCoverMargin.full_iff
+Kernel checked OddCoverMargin.layouts_of_full
+Kernel checked OddCoverMargin.rank_ten_of_full
+Kernel checked OddCoverGap.uniform
+Kernel checked OddCoverQuantitative.aggregate_gap
+Kernel checked OddCoverQuantitative.goal_of_spatial
+Kernel checked OddCoverShape.region_geometry
+Kernel checked OddCoverShape.Region.reserve_eq
+Kernel checked OddCoverReserve.ordinary_assignment
+Kernel checked OddCoverInteger.firstRate_exact
+Kernel checked OddCoverInteger.WeightMatch.table
+Kernel checked OddCoverInteger.round_le
+Kernel checked OddCoverInteger.Accuracy.atomic
+Kernel checked OddCoverSummary.spatial_of_checks
+Kernel checked OddCoverSummary.rank_ten_of_checks
+Kernel checked OddCoverInteger.BaseEstimates16.accuracy
+Kernel checked OddCoverInteger.primary_of_rates
+Kernel checked OddCoverInteger.layouts_of_rates
+Kernel checked OddCoverInteger.rank_ten_of_rates
+Kernel checked OddCoverInteger.impossible16
+Kernel checked OddCoverInteger.index_counts16
+Kernel checked OddCoverInteger.all_supported
+Kernel checked OddCoverInteger.Sparse16.base
+Kernel checked OddCoverInteger.rank_ten_of_sparse
+PASS LeanChecker replay of 11 modules

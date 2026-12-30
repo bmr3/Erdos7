@@ -1,0 +1,7 @@
+'OddCoverInteger.BaseEstimates16.accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.primary_of_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.layouts_of_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.rank_ten_of_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverInteger.rank_ten_of_rates (hb : OddCoverInteger.BaseEstimates16)
+  (hs : OddCoverSummary.Checks16 OddCoverInteger.rates16) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

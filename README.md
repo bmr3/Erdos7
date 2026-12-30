@@ -2,6 +2,35 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 16 · Las 235 200 claves iniciales
+
+La [repetición aritmética completa](logs/reproduce16.log) pasó para las 235 200 claves. Hay 40 698 representantes bajo las simetrías probadas en Lean. El mayor cociente redondeado hacia arriba en unidades de $10^{-9}$ fue **999 999 980**, exactamente el tope admitido. Ocurre en la forma 3, código de 7 igual a 187 y vértice inicial 49. El coste se comprueba con la misma regla en los 140 vértices residuales de cada caso.
+
+| Tratamiento | Representantes | Claves originales | Mayor cociente redondeado |
+|---|---:|---:|---:|
+| Inicial, sin descuento | 19 694 | 110 180 | 0,999537074 |
+| Inicial, con descuento de 7 | 18 892 | 112 838 | 0,999991505 |
+| Intermedio | 209 | 1 089 | 0,999988013 |
+| Con pesos | 1 900 | 11 063 | 0,999999980 |
+| Con cortes o marcas de 49 | 3 | 30 | 0,999999610 |
+| **Total** | **40 698** | **235 200** | **0,999999980** |
+
+El kernel verifica la [reducción por simetrías](note/Particion16.md), la [cobertura exacta y los umbrales de los 40 695 registros directos](Lean/SummaryBridge16.lean) y la [selección en las 215 040 combinaciones de las tres claves especiales](note/Hojas16.md). También verifica los [tres términos de normalización](Lean/Offset16.lean), los [seis redondeos iniciales](Lean/FirstRates16.lean) y la anulación de 677 entradas de los perfiles.
+
+**El teorema sigue siendo condicional.** En el [tipo comprobado por Lean](logs/Sparse16.log) quedan dos argumentos antes de la hipótesis de cobertura.
+
+1. [Sparse16](Lean/Sparse16.lean) exige demostrar 187 cotas racionales de perfiles y 12 residuales. La [comprobación externa](logs/book16.log) contrastó las fracciones con una segunda construcción de los precios.
+2. [Checks16 rates16](Lean/Checks16.lean) exige obtener los cocientes de los registros a partir de las tarifas, los máximos espaciales y las reservas. La verificación de los umbrales de los cocientes declarados solo resuelve la comparación final.
+
+$$
+\mathrm{Sparse16}\land \mathrm{Checks16}(\mathrm{rates16})
+\Rightarrow\mathrm{Primary15}\Rightarrow\mathrm{Direct14}
+\Rightarrow\mathrm{Goal13}\Rightarrow\mathrm{CoversLayouts}(\mathrm{rows})
+\Rightarrow\omega(Q)\ge10.
+$$
+
+La [guía de la prueba](note/Cierre16.md) separa cada obligación del kernel y el [método aritmético](note/Primary16.md) explica las cotas. En particular, el filtro inicial solo interpola la cota gruesa. Tomar el mínimo de dos cotas convexas antes de interpolar carecería de justificación.
+
 ## Revisión 15 · La cota por perfiles
 
 El kernel aceptó [vertex_full](Lean/Certificate15.lean). Para cualquier asignación de las posiciones de la tabla compacta, este lema acota cada coste de vértice conservando las marcas de 7 y 49. El resto se reduce a 27 perfiles normalizados y 12 perfiles residuales. La [nota de cofactores](note/Cofactores15.md) detalla la prueba y la [nota espacial](note/Espacial15.md) explica cómo se acotan los máximos.
@@ -12,14 +41,14 @@ $$
 \Rightarrow\omega(Q)\ge10.
 $$
 
-**La primera premisa sigue abierta.** El [tipo del teorema final](logs/Primary15.log) conserva la hipótesis `Primary15`. Falta acreditar una regla común a los 140 vértices por caso. [Join15.lean](Lean/Join15.lean) demuestra también que `Vertices14` implica `Direct14`.
+En la revisión 15, el [tipo del teorema](logs/Primary15.log) conserva la hipótesis `Primary15`. La revisión 16 reduce esta hipótesis a los dos controles anteriores. [Join15.lean](Lean/Join15.lean) demuestra también que `Vertices14` implica `Direct14`.
 
 | Comprobación | Alcance |
 |---|---|
 | [Base de precios](Lean/Basis15.lean) | Identidad exacta con 39 perfiles de continuación y pesos no negativos. Las potencias de 7 se contabilizan aparte. |
 | [Recurrencia](Lean/Completed15.lean) | Suma de los pesos con 16 cantidades de posiciones y tres estados de exponentes por nivel. Incluye las colas geométricas. |
 | [Claves iniciales](Lean/Primary15.lean) | Un certificado de primera etapa cubre todos los cortes y todas las marcas de 49 para la misma clave. |
-| [Control aritmético externo](logs/profiles15.log) | Coincidieron los 3 936 coeficientes redondeados y 49 200 valores de precio. Queda abierta la cota espacial frente a la reserva. |
+| [Control aritmético externo](logs/profiles15.log) | Coincidieron los 3 936 coeficientes redondeados y 49 200 valores de precio. La reconstrucción espacial externa se añadió en la revisión 16. |
 
 ## Avance de la revisión 14
 
@@ -58,7 +87,7 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-El objetivo pendiente más concreto es [Primary15](Lean/Primary15.lean). Hay 235 200 claves iniciales antes de aplicar simetrías. Cada clave admite una cota independiente de las marcas de 49 o un tratamiento con datos adicionales. La prueba necesita cubrir todas las claves y, dentro de cada caso, justificar que el coste queda por debajo de la reserva en cada vértice. La comprobación de los números almacenados no establece por sí sola esa relación. Las obligaciones se detallan en [Cofactores15.md](note/Cofactores15.md).
+La implicación final en [Sparse16.lean](Lean/Sparse16.lean) mantiene las premisas de precios y de máximos espaciales. La [repetición de los módulos](logs/rates16.log) comprueba la implicación. Los archivos de Python y C++ sirven para proponer y auditar sus testigos.
 
 ## Reproducción
 
@@ -81,6 +110,9 @@ Entorno utilizado en Linux x86_64 con Python 3.12, NumPy 2.3.5, g++ con C++17 y 
 python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install numpy==2.3.5
+JOBS=4 bash checks/reproduce16.sh
+python3 exact/book16.py --check
+# Repetición histórica adicional
 JOBS=4 bash exact/replay.sh
 sha256sum -c SHA256SUMS
 ```
@@ -114,7 +146,7 @@ Se compiló localmente por grupos con Mathlib ya disponible en LEAN_PATH. Se reu
 
 Para repetir las declaraciones locales en un único entorno después de compilar, ejecutar desde `Lean/` la orden `lake env bash ../checks/replay.sh`. El verificador [Replay.lean](checks/Replay.lean) importa las dependencias externas y usa la API de LeanChecker con nivel de confianza cero. Si dos módulos generan el mismo teorema auxiliar se exige igualdad de tipos y parámetros de universo y se vuelve a verificar cada prueba con un nombre distinto. Se rechazan axiomas locales y dependencias directas de `sorryAx`, `Lean.trustCompiler`, `Lean.ofReduceBool` y `Lean.ofReduceNat`. Se excluyen las declaraciones parciales o inseguras del recuento de declaraciones seguras. Los archivos de prueba no importan el verificador.
 
-La verificación local cubrió 186 módulos distintos en cuatro tandas. Los registros de [93 módulos](logs/replay14.log), [23 módulos](logs/extra14.log), [14 módulos](logs/last14.log) y [59 módulos](logs/replay15.log) incluyen `Tail12` en las cuatro. La última tanda contiene 58 módulos nuevos y verificó 1 174 declaraciones seguras en total. Tras la compilación se pueden repetir las cuatro tandas desde `Lean/` con `lake env bash ../checks/batches15.sh`. Cada tanda usa las dependencias compiladas de las anteriores. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. Los teoremas finales solo declaran `propext`, `Classical.choice` y `Quot.sound`. Las hipótesis explícitas se ven en el tipo de cada teorema.
+Los registros de seis tandas cubren 254 módulos distintos. Las primeras cuatro incluyen `Tail12` y contienen [93](logs/replay14.log), [23](logs/extra14.log), [14](logs/last14.log) y [59](logs/replay15.log) módulos. Las dos nuevas repeticiones verificaron [57 módulos](logs/replay16.log) y [11 módulos](logs/rates16.log), usando las dependencias compiladas de las tandas anteriores. Desde `Lean/` se pueden repetir con `lake env bash ../checks/batches16.sh`. Las tandas de esta revisión usan una pila de 256 MiB en Linux para las reducciones del kernel. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. Los teoremas finales solo declaran `propext`, `Classical.choice` y `Quot.sound`. Las hipótesis explícitas se ven en el tipo de cada teorema.
 
 ## Cómo leer los certificados
 
