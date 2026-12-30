@@ -1,0 +1,122 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Compiling Nested7
+'OddCoverNested.ordered_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverNested.nested_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverNested.hinge_indicators' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Nested7
+Compiling Coupling7
+'OddCoverCoupling.convex_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.one_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.four_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.first_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.layer_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCoupling.singleton_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Coupling7
+Compiling Hinge10
+'OddCoverHinge.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.stage_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.stage_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.one_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.priced_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.uniform_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.necessary_priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.necessary_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.necessary_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.aggregate_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverHinge.vertex_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hinge10
+Compiling Split10
+'OddCoverSplit.first_ceiling' depends on axioms: [propext, Quot.sound]
+'OddCoverSplit.hinge_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.rest_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.integer_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.stage_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.tail_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.state_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.states_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.prime_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.necessary_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.power_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Split10
+Compiling Spatial10
+'OddCoverSpatial.paid_enlargement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.live_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.atom_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.positive_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.positive_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.live_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.spatial_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.density_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.four_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.paired_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.atom_seven_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.atom11_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSpatial.spatial_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Spatial10
+Compiling Support10
+'OddCoverSupport.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSupport.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSupport.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSupport.joint_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSupport.primary_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSupport.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Support10
+Compiling Barrier10
+'OddCoverBarrier.obstruction29_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBarrier.obstruction29_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBarrier.obstruction31_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBarrier.obstruction31_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBarrier.obstruction37_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBarrier.obstruction37_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Barrier10
+Compiling Bridge11
+'OddCoverBridge.rank_ten_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge.compress_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge.to_cover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bridge11
+Compiling Free11
+'OddCoverBridge.free_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Free11
+Compiling Supports11
+'OddCoverBridge.three_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge.grid_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Supports11
+Compiling Heights11
+'OddCoverBridge.support_and_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Heights11
+Compiling Last11
+'OddCoverBridge.two_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge.one_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge.two_profiles_and_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Last11
+Compiling Causal11
+'OddCoverLive.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.Axis.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.Axis.card_hitR' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Causal11
+Compiling Fibres11
+'OddCoverLive.Axis.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.Axis.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fibres11
+Compiling Cascade11
+'OddCoverLive.compare_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.discounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cascade11
+Compiling Spatial11
+'OddCoverLive.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.seven_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.zero_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.zero_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Spatial11
+Compiling Anchor11
+'OddCoverLive.anchor_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.anchor_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Anchor11
+Compiling Necessary11
+'OddCoverLive.residual_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.rank_from_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'OddCoverAudit.count' depends on axioms: [propext]
+'OddCoverAudit.strict' depends on axioms: [propext, Quot.sound]
+'OddCoverAudit.rank_ten_of_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverAudit.rank_ten_of_realization (h : OddCoverMixed.CoversLayouts OddCoverAudit.rows) {L : ℕ} {a : Fin L → ℤ}
+  {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+PASS Audit12

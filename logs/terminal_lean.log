@@ -1,0 +1,6 @@
+Building Word12
+'OddCoverWords.checked' depends on axioms: [propext, Quot.sound]
+replaying Word12
+Building TerminalRows12
+'OddCoverWords.TerminalRows12.valid' depends on axioms: [propext]
+replaying TerminalRows12

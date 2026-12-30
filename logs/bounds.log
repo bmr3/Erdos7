@@ -1,0 +1,5 @@
+early 12 max ceil 999983978 key, vertex, cost, reserve ([4, 1], 39, 873736000443, 104850000)
+projection 18 max ceil 999997184 key, vertex, cost, reserve ([2, 11, 47, 1], 39, 10379970766, 1245600)
+ordinary 1900 max ceil 999999980 key, vertex, cost, reserve ([3, 187, 49], 39, 9120124813, 1094415)
+terminal 89 max ceil 999999610 key, vertex, cost, reserve ([3, 11, 263], 15, 10368279288, 1244194)
+PASS 282660 inequalities, 868 terminal cases. Worst exact ratio = 9120124813/9120125000

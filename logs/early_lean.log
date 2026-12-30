@@ -1,0 +1,34 @@
+Building EarlyRows12
+EarlyRows12.lean:21:19: warning: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [data, L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵ ̵part0_pass, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EarlyRows12.lean:21:48: warning: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [data, List.all_append, part0_pass,̵ ̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OddCoverWords.EarlyRows12.valid' depends on axioms: [propext]
+replaying EarlyRows12
+Building ProjectionRows12
+ProjectionRows12.lean:27:19: warning: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [data, L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵ ̵part0_pass, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ProjectionRows12.lean:27:48: warning: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [data, List.all_append, part0_pass,̵ ̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OddCoverWords.ProjectionRows12.valid' depends on axioms: [propext]
+replaying ProjectionRows12

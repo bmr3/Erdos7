@@ -1,0 +1,15 @@
+Building Fraction12
+'OddCoverSplit.frac12_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.frac12_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.saturated12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSplit.table_split12' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fraction12
+Building Price12
+'OddCoverLive.raw7_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.budget_completed7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.geometric_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.price_le_explicit7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLive.residual_explicit7' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Price12
+Building Plane12
+'OddCoverMixed.plane_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

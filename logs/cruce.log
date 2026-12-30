@@ -1,0 +1,3 @@
+PASS 29 2 207 47 47 filas 41 retenidas (2, 4) cola 1142742 coste completo 10112622856 reserva 1201980 coste con corte 10112622856
+PASS 29 2 11 47 47 filas 41 retenidas (1,) cola 1142742 coste completo 10320078239 reserva 1245600 coste con corte 10375968346
+PASS 37 3 216 42 49 filas 41 retenidas (7,) cola 362231 coste completo 9835876087 reserva 1229556 coste con corte 9947237735

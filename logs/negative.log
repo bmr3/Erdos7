@@ -1,0 +1,4 @@
+PASS rejected corrupted cost
+PASS rejected corrupted reserve
+PASS rejected corrupted branch
+PASS control after restoring data

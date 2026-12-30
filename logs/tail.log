@@ -1,0 +1,2 @@
+'OddCoverTail.tail12' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Tail12
