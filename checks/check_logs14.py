@@ -1,4 +1,4 @@
-"""Coverage of the three stored kernel replays. This only audits the logs."""
+"""Coverage of the four stored kernel replays. This only audits the logs."""
 import re
 from pathlib import Path
 if not __debug__:
@@ -6,7 +6,7 @@ if not __debug__:
 root = Path(__file__).resolve().parents[1]
 modules = {p.stem for p in (root/'Lean').glob('*.lean')}
 seen = set()
-for stem, script in [('replay14','batches14'),('extra14','extra14'),('last14','last14')]:
+for stem, script in [('replay14','batches14'),('extra14','extra14'),('last14','last14'),('replay15','new15')]:
     data = (root/'logs'/(stem+'.log')).read_text()
     listed = (root/'checks'/(script+'.sh')).read_text().split('Replay.lean ',1)[1].splitlines()[0].split()
     names = re.findall(r'^Read (\w+) \(',data,re.M)

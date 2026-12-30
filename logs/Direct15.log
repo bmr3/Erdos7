@@ -1,0 +1,4 @@
+'OddCoverGroups.direct_of_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.goal_of_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.layouts_of_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.rank_ten_of_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]

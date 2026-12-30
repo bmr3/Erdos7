@@ -1,0 +1,5 @@
+PASS knob 1 rows 41 coefficients 1312 slope 1280246925
+PASS knob 2 rows 41 coefficients 1312 slope 1377820778
+PASS knob 3 rows 41 coefficients 1312 slope 1541158670
+PASS 3936 rounded coefficients, 49200 hinge values and three slope sums
+External arithmetic only. The spatial upper inequalities remain open in Lean.

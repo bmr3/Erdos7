@@ -1,0 +1,15 @@
+'OddCoverGroups.vertex41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.direct_of_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.goal_of_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.layouts_of_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverGroups.rank_ten_of_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverGroups.vertex41 {F : OddCoverShape.Frame}
+  {P : OddCoverShape.LowPositions (OddCoverMargin.count OddCoverMargin.compact14)} (D : OddCoverShape.Site F)
+  (s U V : ℕ) (hU : U ≤ 19) (hV : V ≤ 13) (A : OddCoverGroups.Placement F OddCoverSlots.Data15 P)
+  (W : OddCoverShape.Rule)
+  (hw : OddCoverGroups.Observes F W (A (OddCoverShape.powerTail 0)).quad (A (OddCoverShape.powerTail 1)).quad)
+  (k : Fin 140) :
+  D.vertex 18 12 OddCoverSlots.Data15 P s W k ≤
+    OddCoverGroups.cost41 D s U V W (A (OddCoverShape.powerTail 0)).quad (A (OddCoverShape.powerTail 1)).quad k
+OddCoverGroups.rank_ten_of_41 (h : OddCoverGroups.Test41) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

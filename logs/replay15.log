@@ -1,0 +1,114 @@
+Read Tail12 (23 constants)
+Read Axis15 (29 constants)
+Read Monotone15 (26 constants)
+Read Tracking15 (32 constants)
+Read Patterns15 (32 constants)
+Read Transport15 (55 constants)
+Read Dual15 (6 constants)
+Read Rate15 (17 constants)
+Read Affine15 (13 constants)
+Read Embedding15 (45 constants)
+Read Entries15 (15 constants)
+Read Groups15 (19 constants)
+Read Orbit15 (18 constants)
+Read Order15 (35 constants)
+Read Grow15 (16 constants)
+Read Tariff15 (21 constants)
+Read Jensen15 (17 constants)
+Read Stabilizer15 (19 constants)
+Read OrdersTest15 (25 constants)
+Read Collapse15 (21 constants)
+Read Positive15 (20 constants)
+Read Spatial15 (8 constants)
+Read CutSites15 (17 constants)
+Replay repeated theorem OddCoverGroups.instant.eq_1 also as CompactTariff15.OddCoverGroups.instant.eq_1
+Read CompactTariff15 (23 constants)
+Read Whole15 (60 constants)
+Read Profiles15 (16 constants)
+Read Width15 (13 constants)
+Read CompactProfile15 (13 constants)
+Read LoadLink15 (11 constants)
+Read Terminal15 (22 constants)
+Read CompactRate15 (6 constants)
+Read Peaks15 (7 constants)
+Read Cutoff15 (15 constants)
+Read TailPrice15 (55 constants)
+Read Direct15 (9 constants)
+Read ShortPeaks15 (17 constants)
+Read LastDigit15 (31 constants)
+Replay repeated theorem OddCoverSlots.survival.eq_1 also as Strata15.OddCoverSlots.survival.eq_1
+Read Strata15 (18 constants)
+Read PrimePeaks15 (19 constants)
+Read LastTag15 (19 constants)
+Read PartPos15 (7 constants)
+Read Grouped15 (3 constants)
+Read Fiber15 (17 constants)
+Read LightTags15 (26 constants)
+Read Six15 (17 constants)
+Read Knots15 (20 constants)
+Read Expand15 (10 constants)
+Read Heavy15 (18 constants)
+Read Basis15 (15 constants)
+Read Masses15 (21 constants)
+Read FortyOne15 (13 constants)
+Read Enum15 (36 constants)
+Read EnumOps15 (9 constants)
+Read EnumPos15 (1 constants)
+Read Dynamic15 (20 constants)
+Read Completed15 (22 constants)
+Read Certificate15 (15 constants)
+Read Join15 (4 constants)
+Read Primary15 (25 constants)
+External direct imports 9
+Checked 1174 safe declarations in the kernel environment
+Kernel checked OddCoverAudit.rank_ten_of_realization
+Kernel checked OddCoverAudit.strict
+Kernel checked OddCoverTail.tail12
+Kernel checked OddCoverShape.free_in_window
+Kernel checked OddCoverAnalytic.normalize_bound
+Kernel checked OddCoverCheckpoint.exact_layouts
+Kernel checked OddCoverTerminal.assignment
+Kernel checked OddCoverTerminal.projection
+Kernel checked OddCoverCheckpoint.pressure
+Kernel checked OddCoverMixed.explicit7_restrict
+Kernel checked OddCoverTriple.transfer
+Kernel checked OddCoverAnalytic.discarded_le
+Kernel checked OddCoverMargin.integrated_loss
+Kernel checked OddCoverMargin.lift_test
+Kernel checked OddCoverMargin.covers_of_finite
+Kernel checked OddCoverMargin.rank_ten_of_finite
+Kernel checked OddCoverShape.quarter
+Kernel checked OddCoverMargin.short_bound
+Kernel checked OddCoverMargin.fine_bound
+Kernel checked OddCoverMargin.forced_short
+Kernel checked OddCoverMargin.forced_moduli
+Kernel checked OddCoverMargin.rank_ten_without_four
+Kernel checked OddCoverMargin.margin_mono
+Kernel checked OddCoverMargin.full_iff
+Kernel checked OddCoverMargin.layouts_of_full
+Kernel checked OddCoverMargin.rank_ten_of_full
+Kernel checked OddCoverGap.uniform
+Kernel checked OddCoverQuantitative.aggregate_gap
+Kernel checked OddCoverQuantitative.goal_of_spatial
+Kernel checked OddCoverShape.region_geometry
+Kernel checked OddCoverShape.Region.reserve_eq
+Kernel checked OddCoverReserve.ordinary_assignment
+Kernel checked OddCoverGroups.vertex_peaks
+Kernel checked OddCoverGroups.vertex_grouped
+Kernel checked OddCoverShape.direct_of_six
+Kernel checked OddCoverShape.Site.vertex_le_quote
+Kernel checked OddCoverSlots.profiles_card
+Kernel checked OddCoverSlots.basis15
+Kernel checked OddCoverSlots.compact_basis
+Kernel checked OddCoverSlots.dp_eq
+Kernel checked OddCoverSlots.mass_le_completed
+Kernel checked OddCoverGroups.vertex41
+Kernel checked OddCoverGroups.vertex_full
+Kernel checked OddCoverGroups.direct_of_certificate
+Kernel checked OddCoverGroups.goal_of_certificate
+Kernel checked OddCoverGroups.layouts_of_certificate
+Kernel checked OddCoverGroups.rank_ten_of_certificate
+Kernel checked OddCoverShape.direct_of_vertices
+Kernel checked OddCoverGroups.paid_prior
+Kernel checked OddCoverGroups.rank_ten_of_primary
+PASS LeanChecker replay of 59 modules

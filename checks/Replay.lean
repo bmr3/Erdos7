@@ -88,4 +88,15 @@ unsafe def main (args : List String) : IO Unit := do
         `OddCoverShape.goal_of_direct,`OddCoverShape.rank_ten_of_direct] do
       if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
       IO.println s!"Kernel checked {n}"
+  if files.contains `Certificate15 then
+    for n in [`OddCoverGroups.vertex_peaks,`OddCoverGroups.vertex_grouped,
+        `OddCoverShape.direct_of_six,`OddCoverShape.Site.vertex_le_quote,
+        `OddCoverSlots.profiles_card,`OddCoverSlots.basis15,`OddCoverSlots.compact_basis,
+        `OddCoverSlots.dp_eq,`OddCoverSlots.mass_le_completed,
+        `OddCoverGroups.vertex41,`OddCoverGroups.vertex_full,
+        `OddCoverGroups.direct_of_certificate,`OddCoverGroups.goal_of_certificate,
+        `OddCoverGroups.layouts_of_certificate,`OddCoverGroups.rank_ten_of_certificate,
+        `OddCoverShape.direct_of_vertices,`OddCoverGroups.paid_prior,`OddCoverGroups.rank_ten_of_primary] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
   IO.println s!"PASS LeanChecker replay of {files.length} modules"

@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 jobs="${JOBS:-4}"
 bash compile.sh
+python3 profiles15.py
 python3 audit_prices12.py 29
 python3 cruce_final.py
 python3 cruce12.py

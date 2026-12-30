@@ -1,0 +1,7 @@
+'OddCoverShape.Site.vertex_le_quote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.direct_of_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.goal_of_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.layouts_of_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.rank_ten_of_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverShape.rank_ten_of_fees (h : OddCoverShape.OrdersTest15) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

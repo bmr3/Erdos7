@@ -2,6 +2,25 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 15 · La cota por perfiles
+
+El kernel aceptó [vertex_full](Lean/Certificate15.lean). Para cualquier asignación de las posiciones de la tabla compacta, este lema acota cada coste de vértice conservando las marcas de 7 y 49. El resto se reduce a 27 perfiles normalizados y 12 perfiles residuales. La [nota de cofactores](note/Cofactores15.md) detalla la prueba y la [nota espacial](note/Espacial15.md) explica cómo se acotan los máximos.
+
+$$
+\mathrm{Primary15}\Rightarrow\mathrm{Certificate15}\Rightarrow\mathrm{Direct14}
+\Rightarrow\mathrm{Goal13}\Rightarrow\mathrm{CoversLayouts}(\mathrm{rows})
+\Rightarrow\omega(Q)\ge10.
+$$
+
+**La primera premisa sigue abierta.** El [tipo del teorema final](logs/Primary15.log) conserva la hipótesis `Primary15`. Falta acreditar una regla común a los 140 vértices por caso. [Join15.lean](Lean/Join15.lean) demuestra también que `Vertices14` implica `Direct14`.
+
+| Comprobación | Alcance |
+|---|---|
+| [Base de precios](Lean/Basis15.lean) | Identidad exacta con 39 perfiles de continuación y pesos no negativos. Las potencias de 7 se contabilizan aparte. |
+| [Recurrencia](Lean/Completed15.lean) | Suma de los pesos con 16 cantidades de posiciones y tres estados de exponentes por nivel. Incluye las colas geométricas. |
+| [Claves iniciales](Lean/Primary15.lean) | Un certificado de primera etapa cubre todos los cortes y todas las marcas de 49 para la misma clave. |
+| [Control aritmético externo](logs/profiles15.log) | Coincidieron los 3 936 coeficientes redondeados y 49 200 valores de precio. Queda abierta la cota espacial frente a la reserva. |
+
 ## Avance de la revisión 14
 
 El kernel verificó [Region.bill_le_vertices](Lean/NestedBill14.lean). Este teorema acota la suma del coste marginal sobre la ventana real mediante los costes anidados de 140 vértices, usando una sola distribución. Incluye la recursión completa de los primos de 7 a 29. Para evaluar cada coste solo se necesitan los residuos de las posiciones módulo 9 y 5. La [nota matemática](note/Vertices14.md) explica cómo se obtiene la reducción y qué falta.
@@ -39,7 +58,7 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-Se debe demostrar que para cada asignación de residuos existe una regla común que acote los costes en todos los vértices. Los dos casos se especifican en [Vertices14.lean](Lean/Vertices14.lean). La comprobación de las reservas y de las desigualdades numéricas almacenadas deja abierta la justificación universal de las cotas superiores. El cálculo externo es una propuesta para auditar.
+El objetivo pendiente más concreto es [Primary15](Lean/Primary15.lean). Hay 235 200 claves iniciales antes de aplicar simetrías. Cada clave admite una cota independiente de las marcas de 49 o un tratamiento con datos adicionales. La prueba necesita cubrir todas las claves y, dentro de cada caso, justificar que el coste queda por debajo de la reserva en cada vértice. La comprobación de los números almacenados no establece por sí sola esa relación. Las obligaciones se detallan en [Cofactores15.md](note/Cofactores15.md).
 
 ## Reproducción
 
@@ -71,6 +90,7 @@ La segunda comprobación permite detectar si cambió algún archivo de datos al 
 | Componente | Comprobación |
 |---|---|
 | `audit_prices12.py` | Segundo cálculo racional de los precios, de su normalización y de la proporcionalidad entre estratos. |
+| [profiles15.py](exact/profiles15.py) | Contrasta la recurrencia de tres estados con los precios usados en las 41 filas de cada parámetro. |
 | `initial.py`, `reduce.py` | Seis cuadrículas, órbitas de las marcas y coincidencia de las 1 903 claves de la segunda fase. Recorren 1 900 ramas ordinarias y dos con proyecciones. Se separa la clave (29,2,207,47) para el cálculo final. |
 | `finish12.py` | Las 868 familias de la última clave, con las posiciones de 135, 225 y, donde hace falta, las cuatro marcas de 49. La salida correcta incluye `unresolved []`. |
 | `first_tables.py`, `replay_table.py` | Repiten los cálculos y exportan 12 + 18 + 1 900 + 89 filas. Cuando se agrupan casos con reservas distintas se escoge, en cada vértice, el mayor cociente por productos cruzados. Se admiten cambios de escala positivos por vértice. |
@@ -94,7 +114,7 @@ Se compiló localmente por grupos con Mathlib ya disponible en LEAN_PATH. Se reu
 
 Para repetir las declaraciones locales en un único entorno después de compilar, ejecutar desde `Lean/` la orden `lake env bash ../checks/replay.sh`. El verificador [Replay.lean](checks/Replay.lean) importa las dependencias externas y usa la API de LeanChecker con nivel de confianza cero. Si dos módulos generan el mismo teorema auxiliar se exige igualdad de tipos y parámetros de universo y se vuelve a verificar cada prueba con un nombre distinto. Se rechazan axiomas locales y dependencias directas de `sorryAx`, `Lean.trustCompiler`, `Lean.ofReduceBool` y `Lean.ofReduceNat`. Se excluyen las declaraciones parciales o inseguras del recuento de declaraciones seguras. Los archivos de prueba no importan el verificador.
 
-La verificación local cubrió 128 módulos distintos en tres tandas. Los registros de [93 módulos](logs/replay14.log), [23 módulos](logs/extra14.log) y [14 módulos](logs/last14.log) incluyen `Tail12` en las tres. Después de compilar, se pueden repetir en ese orden desde `Lean/` con `lake env bash ../checks/batches14.sh`. Cada tanda usa las dependencias compiladas de las anteriores. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. La revisión local reutilizó las dependencias ya instaladas. Las únicas dependencias axiomáticas comunicadas para los teoremas finales son `propext`, `Classical.choice` y `Quot.sound`.
+La verificación local cubrió 186 módulos distintos en cuatro tandas. Los registros de [93 módulos](logs/replay14.log), [23 módulos](logs/extra14.log), [14 módulos](logs/last14.log) y [59 módulos](logs/replay15.log) incluyen `Tail12` en las cuatro. La última tanda contiene 58 módulos nuevos y verificó 1 174 declaraciones seguras en total. Tras la compilación se pueden repetir las cuatro tandas desde `Lean/` con `lake env bash ../checks/batches15.sh`. Cada tanda usa las dependencias compiladas de las anteriores. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. Los teoremas finales solo declaran `propext`, `Classical.choice` y `Quot.sound`. Las hipótesis explícitas se ven en el tipo de cada teorema.
 
 ## Cómo leer los certificados
 
