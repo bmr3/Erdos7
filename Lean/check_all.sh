@@ -60,11 +60,16 @@ for mod in AxisMax17 Packed17 EarlyData14 Word12 Fraction17 ResCore17 \
     Rates17 Inner17 GlobalCap17 PriceCaps17 \
     Prune18 Six18 BandsCalc18 Cached18 ReadTiles18 Winners18 Match18 \
     TightA18 TightB18 TightC18 TightD18 TightE18 TightF18 Attain18 SharpHigh18 \
-    Discount18 Plan18 UsePlan18 Curves18 LeafList18 LeafKeys18 LeafReduce18 Grouped18 Later18 Closure18; do
+    Discount18 Plan18 UsePlan18 Curves18 LeafList18 LeafKeys18 LeafReduce18 Grouped18 Later18 Closure18 \
+    Separation19 Increment19 Weight19 Coeff19 Positive19 Central19 \
+    Pay19 Column19 Boundary19 Projection19 Frontier19 Transfer19 \
+    Paths19 Focus19 PerfectCount19 Restricted19 Compressed19 TransportPeak19 \
+    Fewer19 Orbit19 Geometry19 Select19 Count19 Combined19; do
     echo "Compiling $mod"
     lean -s 196608 -o "$mod.olean" "$mod.lean"
     leanchecker --verbose "$mod"
 done
 bash ../checks/audit17.sh
 bash ../checks/audit18.sh
+bash ../checks/audit19.sh
 echo "PASS kernel checks. The new rank theorem still requires Initial18 and Later18."

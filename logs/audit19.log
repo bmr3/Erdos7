@@ -1,0 +1,81 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+OddCoverInteger.coeff_gap19 (r : OddCoverSlots.Profile15) (s : Bool) (i : Fin 16) :
+  OddCoverInteger.rates16 r 1 s i = 0 ∨ OddCoverInteger.coeffFloor19 s ≤ OddCoverInteger.rates16 r 1 s i
+OddCoverInteger.coeff_attained19 : ∃ r, ∀ (a : Bool), OddCoverInteger.rates16 r 1 a 2 = OddCoverInteger.coeffFloor19 a
+OddCoverRows19.local19 (r : OddCoverSlots.Profile15) {a b d : ℕ} (ha : a ∈ OddCoverRows18.choices) (hp : 0 < a)
+  (hb : b ∈ OddCoverRows18.choices) (hab : a ≤ b) (hd : d = 1 ∨ d = 4) (L U D : ℕ) :
+  OddCoverRows18.LocalTest (OddCoverRows18.curve r a) (fun n => d * OddCoverRows18.curve r b n) L U D
+OddCoverRows19.positive19 (r : OddCoverSlots.Profile15) : OddCoverRows18.PositiveTests r
+OddCoverRows19.central_prices19 (g : ℕ) (p : OddCoverShape.Places) (h : Bool) :
+  OddCoverRows18.PriceTests g (OddCoverInteger.firstPrice h OddCoverSummary.mainW) p
+OddCoverRows19.equal_mass_obstruction {a : ℕ} (ha : a = 35 ∨ a = 77 ∨ a = 119) :
+  ∃ r L V,
+    L ≤ 3 ∧
+      0 < V ∧
+        V ≤ 9 ∧ ∀ (D : ℕ), ¬OddCoverRows19.Pays (OddCoverRows18.curve r a) (OddCoverRows18.curve r a) L (L + V) V D
+OddCoverRows18.jobs_total19 : ∑ r, OddCoverRows18.jobs19 (OddCoverRows18.plans19 r) = 103130496
+OddCoverRows18.maxima19 : ∑ r, OddCoverRows18.orbitPeaks19 (OddCoverRows18.plans19 r) = 550368
+OddCoverRows18.comparisons19 : ∑ r, OddCoverRows18.orbitJobs19 (OddCoverRows18.plans19 r) = 73297728
+OddCoverRows19.select_eq {g w : ℕ} {r : OddCoverSlots.Profile15} (hw : (g, w) ∈ OddCoverRows18.plans19 r)
+  (p : OddCoverShape.Places) :
+  OddCoverPacked.continuation18 g r p =
+    (OddCoverRows19.marks g w p).sup fun q =>
+      OddCoverCoarse.rawShort (OddCoverGroups.frame16 (g / 560)) 12 9 (OddCoverRows19.terms g r) q p
+OddCoverRows19.selection_count : OddCoverRows19.total OddCoverRows19.selection = 53186676
+OddCoverRows19.finer_count : OddCoverRows19.total OddCoverRows19.finer ≤ 53186676
+def OddCoverRows19.Tests : (ℕ → OddCoverShape.Places → Finset OddCoverShape.VertY) →
+  (OddCoverSlots.Profile15 → ℕ → OddCoverShape.Places → ℕ) → Prop :=
+fun T B =>
+  ∀ (r : OddCoverSlots.Profile15),
+    ∀ z ∈ OddCoverRows18.plans19 r,
+      ∀ x ∈ OddCoverRows18.leaders19 z.1,
+        ∀ (y : OddCoverShape.VertY),
+          ∀ q ∈ OddCoverRows19.trimmed z.2 (x, y) (T z.1 (x, y)),
+            (OddCoverRows18.cache19 r z.1 q).eval (x, y) ≤ B r z.1 (x, y)
+def OddCoverRows19.Tables : (ℕ → OddCoverShape.Places → Finset OddCoverShape.VertY) → Prop :=
+fun T =>
+  ∃ B,
+    OddCoverRows19.Tests T B ∧
+      ∀ g ∈ OddCoverPacked.groups17,
+        ∀ (p : OddCoverShape.Places),
+          have F := OddCoverGroups.frame16 (g / 560);
+          OddCoverCoarse.rawShort F 12 9 (OddCoverInteger.firstPrice false OddCoverSummary.mainW)
+                    (OddCoverShape.decodeQ16 (g / 2 % 280)) p +
+                  OddCoverCoarse.rawPeak F 12 9 (OddCoverInteger.firstPrice true OddCoverSummary.mainW) p +
+                ∑ r, OddCoverRows18.lift19 B r (OddCoverPacked.address18 g r) p +
+              OddCoverCoarse.tailBill F.active.card 12 9 1377820778 ≤
+            OddCoverPacked.ceilingCost g p
+OddCoverRows19.combined19 :
+  OddCoverPacked.CostCaps17 OddCoverInteger.rates16 ↔ OddCoverRows19.Tables OddCoverRows19.selection
+OddCoverRows19.fine19 : OddCoverPacked.CostCaps17 OddCoverInteger.rates16 ↔ OddCoverRows19.Tables OddCoverRows19.finer
+'OddCoverInteger.coeff_gap19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.coeff_attained19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.compare_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.positive19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.curves19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.central_prices19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.row_prices19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.row_short19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.equal_mass_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.cellPays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.compares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.checkPaths_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.focus_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.prune_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.geometry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.select_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.on_plan19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.local_iff19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.jobs_total19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.cached_iff19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.layers_total19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.transport_peak19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.orbit_cost19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.maxima19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.comparisons19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.selection_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.savings19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.combined19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.fine19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows19.finer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS source scan and 30 transitive axiom reports

@@ -1,0 +1,5 @@
+PASS 531360 cell-pair tests, retained rows 2408 of 5175
+PASS 1100736 local tests for 39 continuation prices
+PASS 550368 peaks, 73297728 marks after row transport, 53186676 after concentration
+EXTERNAL full reachability: 42925 of 162288 pairs; 27282438 marks before transport, 19428234 after transport
+PASS external comparisons and geometric counts for revision 19

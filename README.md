@@ -2,6 +2,14 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 19 · Comparaciones locales de los 39 perfiles
+
+[Positive19.lean](Lean/Positive19.lean) demuestra `PositiveTests r` para todo perfil de continuación. La prueba controla el redondeo para incrementos de cualquier longitud. [Boundary19.lean](Lean/Boundary19.lean) muestra por qué fallaría una regla de fusión más amplia con masas descontadas iguales.
+
+La [reducción conjunta](Lean/Combined19.lean) conserva el coste inicial. Al combinar la sustitución de filas, el transporte del vértice y la concentración de columna y bloque, quedan **550 368 máximos y 53 186 676 comparaciones exteriores** frente a 792 540 y 221 911 200. La verificación de las cotas numéricas de esos máximos sigue pendiente. El [balance de la revisión 19](note/Cierre19.md) separa estos resultados del recuento experimental de 19 428 234 comparaciones.
+
+[LeanChecker](logs/local19.log) revisó 398 declaraciones en 24 módulos nuevos. La [auditoría](logs/audit19.log) recoge las firmas y 30 consultas de axiomas. Los [controles externos](logs/reproduce19.log) prueban las desigualdades de celdas directamente en las tablas.
+
 ## Revisión 18 · 840 cotas altas y reducción de los costes pendientes
 
 [SharpHigh18](Lean/SharpHigh18.lean) certifica los 840 máximos de la relajación de 24 clases para la tarifa alta inicial. Son cotas superiores demostradas del coste original sobre 280 marcas. [Discount18](Lean/Discount18.lean) reduce las tablas de continuación de 19 656 a 5 661 mediante igualdad exacta de precios. [Later18](Lean/Later18.lean) fija las comparaciones posteriores en los sitios correspondientes y agrupa los costes comunes de las 1 428 columnas secundarias seleccionadas.
@@ -110,19 +118,20 @@ $$
 \Rightarrow \omega(Q)\ge 10.
 $$
 
-En la primera premisa faltan la cota baja, los máximos de continuación y el pago de su suma en las 70 560 posiciones de grupo. En la segunda faltan los costes directos de 209 registros intermedios y 1 900 ordinarios, y los presupuestos y descuentos de 107 registros secundarios. [Prune18](Lean/Prune18.lean) permite restringir las filas de las continuaciones una vez verificadas las comparaciones locales para la sustitución elegida. [Plan18](Lean/Plan18.lean) verifica los mapas que conservan 2 408 de 5 175 opciones de fila. Para usarlos basta probar la condición finita `PositiveTests` de [Curves18](Lean/Curves18.lean) en los perfiles correspondientes.
+En la primera premisa faltan la cota baja, los máximos de continuación y el pago de su suma en las 70 560 posiciones de grupo. En la segunda faltan los costes directos de 209 registros intermedios y 1 900 ordinarios, y los presupuestos y descuentos de 107 registros secundarios. [Combined19](Lean/Combined19.lean) ya incorpora las comparaciones locales demostradas. El objetivo `Tables selection` conserva el coste alto original y admite el mayorante certificado en la revisión 18.
 
 ## Reproducción
 
-La revisión 18 reutiliza los datos de la 17. Desde la raíz, para reconstruir los certificados externos y compilar todos los módulos, ejecutar
+Las revisiones 18 y 19 reutilizan los datos de la 17. Desde la raíz se pueden reconstruir los controles externos y compilar los módulos con los siguientes comandos.
 
 ```sh
 bash checks/reproduce18.sh
+bash checks/reproduce19.sh
 cd Lean
 lake env bash check_all.sh
 ```
 
-Con los módulos ya compilados, `lake env bash ../checks/batches18.sh` desde `Lean` repite la comprobación de los módulos nuevos. Para ver solo las firmas y axiomas usar `lake env bash ../checks/audit18.sh`.
+Con los módulos ya compilados, `lake env bash ../checks/batches19.sh` desde `Lean` repite la verificación de los módulos nuevos. Para ver solo las firmas y axiomas usar `lake env bash ../checks/audit19.sh`. Los scripts correspondientes de la revisión anterior son `batches18.sh` y `audit18.sh`.
 
 La [regeneración de la revisión 17](logs/reproduce17.log) pasó desde una copia separada de las fuentes. La [comprobación del módulo final](logs/entry17.log) incluye los nombres de los teoremas principales. La revisión 17 añade tres órdenes. La reconstrucción externa requiere las dependencias del apartado 1. Las otras dos usan las compilaciones del apartado 2.
 
