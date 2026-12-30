@@ -1,0 +1,4 @@
+'OddCoverLight.all_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLight.light17' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverLight.light17 (x : OddCoverInteger.Index16)
+  (hx : x ∈ List.filter OddCoverInteger.present16 OddCoverInteger.indices16) : OddCoverInteger.lightBound x

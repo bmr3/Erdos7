@@ -1,0 +1,52 @@
+Read Lower17 (9 constants)
+Read LowerA17 (22 constants)
+Read LowerB17 (20 constants)
+Read LowerC17 (20 constants)
+Read LowerD17 (20 constants)
+Read Sharp17 (18 constants)
+External direct imports 3
+Checked 107 safe declarations in the kernel environment
+Kernel checked OddCoverPacked.mix_complete
+Kernel checked OddCoverPacked.strict_vertex
+Kernel checked OddCoverPacked.lower0
+Kernel checked OddCoverPacked.lower1
+Kernel checked OddCoverPacked.lower2
+Kernel checked OddCoverPacked.lower3
+Kernel checked OddCoverPacked.lower4
+Kernel checked OddCoverPacked.lower5
+Kernel checked OddCoverPacked.lower6
+Kernel checked OddCoverPacked.lower7
+Kernel checked OddCoverPacked.lower8
+Kernel checked OddCoverPacked.lower9
+Kernel checked OddCoverPacked.lower10
+Kernel checked OddCoverPacked.lower11
+Kernel checked OddCoverPacked.lower12
+Kernel checked OddCoverPacked.lower13
+Kernel checked OddCoverPacked.lower14
+Kernel checked OddCoverPacked.lower15
+Kernel checked OddCoverPacked.lower16
+Kernel checked OddCoverPacked.lower17
+Kernel checked OddCoverPacked.lower18
+Kernel checked OddCoverPacked.lower19
+Kernel checked OddCoverPacked.lower20
+Kernel checked OddCoverPacked.lower21
+Kernel checked OddCoverPacked.lower22
+Kernel checked OddCoverPacked.lower23
+Kernel checked OddCoverPacked.lower24
+Kernel checked OddCoverPacked.lower25
+Kernel checked OddCoverPacked.lower26
+Kernel checked OddCoverPacked.lower27
+Kernel checked OddCoverPacked.lower28
+Kernel checked OddCoverPacked.lower29
+Kernel checked OddCoverPacked.lower30
+Kernel checked OddCoverPacked.lower31
+Kernel checked OddCoverPacked.lower32
+Kernel checked OddCoverPacked.lower33
+Kernel checked OddCoverPacked.lower34
+Kernel checked OddCoverPacked.lower35
+Kernel checked OddCoverPacked.lower36
+Kernel checked OddCoverPacked.lower37
+Kernel checked OddCoverPacked.lower38
+Kernel checked OddCoverPacked.lower39
+Kernel checked OddCoverPacked.lower40
+PASS LeanChecker replay of 6 modules

@@ -1,0 +1,3 @@
+'OddCoverPacked.quadMax_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.rawPeak_le_quadMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.rawPeak_eq_quadMax' depends on axioms: [propext, Classical.choice, Quot.sound]

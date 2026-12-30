@@ -1,0 +1,19 @@
+Read SharpRows17 (19 constants)
+Read Least17 (3 constants)
+Read PeakRows17 (120 constants)
+Read Worst17 (4 constants)
+Read QuadMax17 (14 constants)
+External direct imports 11
+Checked 158 safe declarations in the kernel environment
+Kernel checked OddCoverPacked.residual_strict
+Kernel checked OddCoverPacked.predecessor_fails
+Kernel checked OddCoverPacked.least_ceiling
+Kernel checked OddCoverPacked.below_all
+Kernel checked OddCoverPacked.attained_top
+Kernel checked OddCoverPacked.mixedCap_iff
+Kernel checked OddCoverPacked.branch_threshold
+Kernel checked OddCoverPacked.initial_threshold
+Kernel checked OddCoverPacked.quadMax_le
+Kernel checked OddCoverPacked.rawPeak_le_quadMax
+Kernel checked OddCoverPacked.rawPeak_eq_quadMax
+PASS LeanChecker replay of 5 modules

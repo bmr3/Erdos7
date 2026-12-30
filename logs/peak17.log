@@ -1,0 +1,7 @@
+shape 0 vertices 140 equal to C 140 largest excess 0
+shape 1 vertices 140 equal to C 130 largest excess 7741632
+shape 2 vertices 140 equal to C 0 largest excess 54048980
+shape 3 vertices 140 equal to C 0 largest excess 64710027
+shape 4 vertices 140 equal to C 0 largest excess 54048980
+shape 5 vertices 140 equal to C 130 largest excess 3870815
+PASS six upper tables. Equality with C for 400 of 840 bounds.

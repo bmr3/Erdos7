@@ -1,0 +1,2 @@
+'OddCoverVectors.middle_attained' depends on axioms: [propext, Quot.sound]
+'OddCoverVectors.ordinary_attained' depends on axioms: [propext, Quot.sound]

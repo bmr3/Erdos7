@@ -126,4 +126,11 @@ unsafe def main (args : List String) : IO Unit := do
         `OddCoverInteger.rank_ten_of_sparse] do
       if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
       IO.println s!"Kernel checked {n}"
+  if files.contains `PriceCaps17 then
+    for n in [`OddCoverInteger.sparse17,`OddCoverInteger.residual17_eq,
+        `OddCoverInteger.rates17,`OddCoverInteger.arrays17,`OddCoverVectors.selected_max,
+        `OddCoverVectors.global_ceiling17,`OddCoverAxes.bill_iff,`OddCoverAxes.base_iff,
+        `OddCoverVectors.rank_ten_of_inner17] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
   IO.println s!"PASS LeanChecker replay of {files.length} modules"

@@ -1,0 +1,7 @@
+shape 0 all 39200 inequalities, equal maxima at all 140 vertices
+shape 1 all 39200 inequalities, equal maxima at all 140 vertices
+shape 2 all 39200 inequalities, equal maxima at all 140 vertices
+shape 3 all 39200 inequalities, equal maxima at all 140 vertices
+shape 4 all 39200 inequalities, equal maxima at all 140 vertices
+shape 5 all 39200 inequalities, equal maxima at all 140 vertices
+PASS all 235200 comparisons and 840 maxima with both 112 and 24 classes

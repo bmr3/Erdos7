@@ -1,0 +1,23 @@
+Read TerminalFast17 (71 constants)
+Read TerminalReserve13 (6 constants)
+Read AxisPacked17 (55 constants)
+Read Vector17 (48 constants)
+Read Outer17 (23 constants)
+Read VectorA17 (18 constants)
+Read VectorB17 (24 constants)
+Read VectorC17 (24 constants)
+Read VectorD17 (24 constants)
+Read VectorE17 (24 constants)
+Read VectorF17 (24 constants)
+Read VectorG17 (12 constants)
+Read VectorH17 (24 constants)
+Read VectorI17 (24 constants)
+Read VectorJ17 (24 constants)
+Read VectorK17 (24 constants)
+Read VectorL17 (12 constants)
+Read AllVectors17 (9 constants)
+Read Read17 (15 constants)
+Read OrdinaryFunds17 (7 constants)
+External direct imports 8
+Checked 488 safe declarations in the kernel environment
+PASS LeanChecker replay of 20 modules

@@ -1,0 +1,16 @@
+Read AxisMax17 (48 constants)
+Read Cache17 (37 constants)
+Read LayerKeys17 (44 constants)
+Read PeakCache17 (19 constants)
+Read Project17 (12 constants)
+Read MargData17 (70 constants)
+Read Marginals17 (49 constants)
+Read PeakBound17 (21 constants)
+Read HingeCache17 (71 constants)
+Read ClassPeak17 (31 constants)
+Read MaxClass17 (19 constants)
+Read HighData17 (27 constants)
+Read SliceTest17 (1 constants)
+External direct imports 7
+Checked 448 safe declarations in the kernel environment
+PASS LeanChecker replay of 13 modules

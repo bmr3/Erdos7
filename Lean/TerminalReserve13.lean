@@ -1,4 +1,4 @@
-import Reserve13
+import TerminalFast17
 import TerminalRows12
 
 namespace OddCoverReserve.TerminalReserve13
@@ -50,23 +50,6 @@ def part0 : List Entry := [
   ⟨2,207,47,3,11,207,0x28600000ca8af00000f9000a9400003ad000000e3b010c00e1800bc0f8000008e4000039d002f03e0007621000307250000032e0018199c000e3b0⟩
 ]
 
-theorem g0_0 : verify ((part0.drop 0).take 3) ((TerminalRows12.part0.drop 0).take 3) = true := by decide +kernel
-theorem g0_3 : verify ((part0.drop 3).take 3) ((TerminalRows12.part0.drop 3).take 3) = true := by decide +kernel
-theorem g0_6 : verify ((part0.drop 6).take 3) ((TerminalRows12.part0.drop 6).take 3) = true := by decide +kernel
-theorem g0_9 : verify ((part0.drop 9).take 3) ((TerminalRows12.part0.drop 9).take 3) = true := by decide +kernel
-theorem g0_12 : verify ((part0.drop 12).take 3) ((TerminalRows12.part0.drop 12).take 3) = true := by decide +kernel
-theorem g0_15 : verify ((part0.drop 15).take 3) ((TerminalRows12.part0.drop 15).take 3) = true := by decide +kernel
-theorem g0_18 : verify ((part0.drop 18).take 3) ((TerminalRows12.part0.drop 18).take 3) = true := by decide +kernel
-theorem g0_21 : verify ((part0.drop 21).take 3) ((TerminalRows12.part0.drop 21).take 3) = true := by decide +kernel
-theorem g0_24 : verify ((part0.drop 24).take 3) ((TerminalRows12.part0.drop 24).take 3) = true := by decide +kernel
-theorem g0_27 : verify ((part0.drop 27).take 3) ((TerminalRows12.part0.drop 27).take 3) = true := by decide +kernel
-theorem g0_30 : verify ((part0.drop 30).take 3) ((TerminalRows12.part0.drop 30).take 3) = true := by decide +kernel
-theorem g0_33 : verify ((part0.drop 33).take 3) ((TerminalRows12.part0.drop 33).take 3) = true := by decide +kernel
-theorem g0_36 : verify ((part0.drop 36).take 3) ((TerminalRows12.part0.drop 36).take 3) = true := by decide +kernel
-theorem g0_39 : verify ((part0.drop 39).take 3) ((TerminalRows12.part0.drop 39).take 3) = true := by decide +kernel
-
-theorem check0 : verify part0 TerminalRows12.part0 = true := (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append g0_0 g0_3) g0_6) g0_9) g0_12) g0_15) g0_18) g0_21) g0_24) g0_27) g0_30) g0_33) g0_36) g0_39)
-
 def part1 : List Entry := [
   ⟨2,207,47,3,11,209,0x28d00000e9c0000000e3400a8c00003a700000003d900000f4c00a994200000bb00032adc002a650800839da00317238000032d0024d66c001975a⟩,
   ⟨2,207,47,3,11,221,0x28d00000e9c0000000e3400a8c00003a700000003d900000f4c00a994200000bb00032adc002a650800839da00317238000032d0024d66c001975a⟩,
@@ -110,23 +93,6 @@ def part1 : List Entry := [
   ⟨2,207,47,6,17,280,0x2a100000f980000000f6000a8400003e600000003d80b400e8800f7c0900000a261534c00003df024009bd790026f5e400003a8002885800026f2b⟩
 ]
 
-theorem g1_0 : verify ((part1.drop 0).take 3) ((TerminalRows12.part1.drop 0).take 3) = true := by decide +kernel
-theorem g1_3 : verify ((part1.drop 3).take 3) ((TerminalRows12.part1.drop 3).take 3) = true := by decide +kernel
-theorem g1_6 : verify ((part1.drop 6).take 3) ((TerminalRows12.part1.drop 6).take 3) = true := by decide +kernel
-theorem g1_9 : verify ((part1.drop 9).take 3) ((TerminalRows12.part1.drop 9).take 3) = true := by decide +kernel
-theorem g1_12 : verify ((part1.drop 12).take 3) ((TerminalRows12.part1.drop 12).take 3) = true := by decide +kernel
-theorem g1_15 : verify ((part1.drop 15).take 3) ((TerminalRows12.part1.drop 15).take 3) = true := by decide +kernel
-theorem g1_18 : verify ((part1.drop 18).take 3) ((TerminalRows12.part1.drop 18).take 3) = true := by decide +kernel
-theorem g1_21 : verify ((part1.drop 21).take 3) ((TerminalRows12.part1.drop 21).take 3) = true := by decide +kernel
-theorem g1_24 : verify ((part1.drop 24).take 3) ((TerminalRows12.part1.drop 24).take 3) = true := by decide +kernel
-theorem g1_27 : verify ((part1.drop 27).take 3) ((TerminalRows12.part1.drop 27).take 3) = true := by decide +kernel
-theorem g1_30 : verify ((part1.drop 30).take 3) ((TerminalRows12.part1.drop 30).take 3) = true := by decide +kernel
-theorem g1_33 : verify ((part1.drop 33).take 3) ((TerminalRows12.part1.drop 33).take 3) = true := by decide +kernel
-theorem g1_36 : verify ((part1.drop 36).take 3) ((TerminalRows12.part1.drop 36).take 3) = true := by decide +kernel
-theorem g1_39 : verify ((part1.drop 39).take 3) ((TerminalRows12.part1.drop 39).take 3) = true := by decide +kernel
-
-theorem check1 : verify part1 TerminalRows12.part1 = true := (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append (verify_append g1_0 g1_3) g1_6) g1_9) g1_12) g1_15) g1_18) g1_21) g1_24) g1_27) g1_30) g1_33) g1_36) g1_39)
-
 def part2 : List Entry := [
   ⟨2,207,47,7,17,280,0x29e00800fa00000066e0800a7802003e80000019b8207800f2800fa00000000d38004ce8f003e8000314a28f001ab8f40000337003d105c001af7c⟩,
   ⟨2,207,47,8,17,280,0x22b1d800fa00000000eec008ac76003e800000003bb00000f6400fa00000000a8c00a9913003e8000537558e001ec7f0000030e0013bab4002870f⟩,
@@ -139,16 +105,10 @@ def part2 : List Entry := [
   ⟨2,207,47,15,17,280,0x3110f800fa00000000f6800aa800003e800000003da0a400efc00fa00000000974009117b003e80001658e6f0019f9240000336003741d00046ea1⟩
 ]
 
-theorem g2_0 : verify ((part2.drop 0).take 3) ((TerminalRows12.part2.drop 0).take 3) = true := by decide +kernel
-theorem g2_3 : verify ((part2.drop 3).take 3) ((TerminalRows12.part2.drop 3).take 3) = true := by decide +kernel
-theorem g2_6 : verify ((part2.drop 6).take 3) ((TerminalRows12.part2.drop 6).take 3) = true := by decide +kernel
-
-theorem check2 : verify part2 TerminalRows12.part2 = true := (verify_append (verify_append g2_0 g2_3) g2_6)
-
 def entries := part0 ++ part1 ++ part2
 
 theorem correct : verify entries TerminalRows12.data = true :=
-  (verify_append (verify_append check0 check1) check2)
+  verify_of_marked (by decide +kernel)
 
 end OddCoverReserve.TerminalReserve13
 #print axioms OddCoverReserve.TerminalReserve13.correct

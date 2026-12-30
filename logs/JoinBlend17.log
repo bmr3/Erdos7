@@ -1,0 +1,11 @@
+'OddCoverPacked.reserves17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.blends17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.initial_of_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.checks_of_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverPacked.blends17 (x : ℕ) (hx : x ∈ OddCoverSummary.coarseRows) (t : OddCoverShape.Places) :
+  120000 *
+      OddCoverCoarse.fastBlend (OddCoverShape.decodeV16 (OddCoverSummary.idx x).2.2) t
+        (OddCoverPacked.ceilingCost (OddCoverPacked.tableKey x)) ≤
+    OddCoverSummary.ceiling x *
+      OddCoverCoarse.fastBlend (OddCoverShape.decodeV16 (OddCoverSummary.idx x).2.2) t
+        (OddCoverCoarse.reserveN (OddCoverGroups.frame16 (OddCoverSummary.idx x).1))

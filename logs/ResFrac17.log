@@ -1,0 +1,2 @@
+'OddCoverResidual.same_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverResidual.val_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

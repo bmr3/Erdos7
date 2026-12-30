@@ -1,0 +1,15 @@
+Read MiddleFunds17 (14 constants)
+Read WordReserves17 (10 constants)
+Read LeafFunds17 (13 constants)
+Read DirectVectors17 (10 constants)
+Read Bands17 (30 constants)
+Read HighLink17 (14 constants)
+Read Extrema17 (19 constants)
+Read Selected17 (5 constants)
+Replay repeated theorem OddCoverVectors.leafField.eq_1 also as Inner17.OddCoverVectors.leafField.eq_1
+Read Inner17 (32 constants)
+Read GlobalCap17 (4 constants)
+Read PriceCaps17 (18 constants)
+External direct imports 17
+Checked 168 safe declarations in the kernel environment
+PASS LeanChecker replay of 11 modules

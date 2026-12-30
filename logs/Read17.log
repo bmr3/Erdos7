@@ -1,0 +1,8 @@
+Read17.lean:28:56: warning: This simp argument is unused:
+  Nat.mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵o̵p̵,̵N̵a̵t̵.̵d̵i̵v̵_̵d̵i̵v̵_̵e̵q̵_̵d̵i̵v̵_̵m̵u̵l̵,̵p̵o̵w̵_̵s̵u̵c̵c̵'̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲t̲o̲p̲,̲ ̲N̲a̲t̲.̲d̲i̲v̲_̲d̲i̲v̲_̲e̲q̲_̲d̲i̲v̲_̲m̲u̲l̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OddCoverVectors.Attained.sharp' depends on axioms: [propext, Quot.sound]

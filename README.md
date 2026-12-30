@@ -2,6 +2,14 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 17 · Los precios y los máximos sobre las tablas
+
+Lean demuestra las **187 cotas de perfiles y las 12 residuales**. El teorema [`OddCoverInteger.sparse17`](Lean/Rates17.lean) tiene tipo `Sparse16` sin argumentos. Para las doce residuales se obtuvo igualdad exacta. La [auditoría de tipos y axiomas](logs/audit17.log) incluye también la precisión de las tarifas y la hipótesis que queda en el teorema de rango.
+
+El kernel demuestra en [GlobalCap17](Lean/GlobalCap17.lean) que **999 999 980** es el menor entero que domina los cocientes de los vectores suministrados en la escala de $10^{-9}$. El máximo corresponde a la forma 3, código de 7 igual a 187 y vértice inicial 49. Se verificaron 5 402 040 comparaciones de mezcla y otros 505 540 pares de coste y reserva. Las [ramas secundarias](Lean/Selected17.lean) tienen máximo 999 999 610 tras seleccionar los registros válidos. Sin la selección hay 74 columnas que superan uno.
+
+**Sigue abierta la dominación de los costes internos.** [Inner17](Lean/Inner17.lean) especifica las comparaciones necesarias entre los costes que calcula la teoría y los numeradores de las tablas. [PriceCaps17](Lean/PriceCaps17.lean) las reformula para trabajar por capas y por tarifa. La [guía de la revisión 17](note/Cierre17.md) detalla los testigos, la selección de columnas y la reproducción. Véanse también [las mezclas](note/Mezclas17.md), [la optimalidad de los techos](note/Redondeo17.md) y [las cotas de la primera tarifa alta](note/Maximos17.md).
+
 ## Revisión 16 · Las 235 200 claves iniciales
 
 La [repetición aritmética completa](logs/reproduce16.log) pasó para las 235 200 claves. Hay 40 698 representantes bajo las simetrías probadas en Lean. El mayor cociente redondeado hacia arriba en unidades de $10^{-9}$ fue **999 999 980**, exactamente el tope admitido. Ocurre en la forma 3, código de 7 igual a 187 y vértice inicial 49. El coste se comprueba con la misma regla en los 140 vértices residuales de cada caso.
@@ -17,9 +25,9 @@ La [repetición aritmética completa](logs/reproduce16.log) pasó para las 235 2
 
 El kernel verifica la [reducción por simetrías](note/Particion16.md), la [cobertura exacta y los umbrales de los 40 695 registros directos](Lean/SummaryBridge16.lean) y la [selección en las 215 040 combinaciones de las tres claves especiales](note/Hojas16.md). También verifica los [tres términos de normalización](Lean/Offset16.lean), los [seis redondeos iniciales](Lean/FirstRates16.lean) y la anulación de 677 entradas de los perfiles.
 
-**El teorema sigue siendo condicional.** En el [tipo comprobado por Lean](logs/Sparse16.log) quedan dos argumentos antes de la hipótesis de cobertura.
+En la revisión 16 el [tipo comprobado por Lean](logs/Sparse16.log) conservaba dos premisas. La revisión 17 demuestra la primera y reduce la segunda.
 
-1. [Sparse16](Lean/Sparse16.lean) exige demostrar 187 cotas racionales de perfiles y 12 residuales. La [comprobación externa](logs/book16.log) contrastó las fracciones con una segunda construcción de los precios.
+1. [Sparse16](Lean/Sparse16.lean) exigía demostrar 187 cotas racionales de perfiles y 12 residuales. La [comprobación externa](logs/book16.log) contrastó las fracciones con una segunda construcción de los precios.
 2. [Checks16 rates16](Lean/Checks16.lean) exige obtener los cocientes de los registros a partir de las tarifas, los máximos espaciales y las reservas. La verificación de los umbrales de los cocientes declarados solo resuelve la comparación final.
 
 $$
@@ -87,9 +95,18 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-La implicación final en [Sparse16.lean](Lean/Sparse16.lean) mantiene las premisas de precios y de máximos espaciales. La [repetición de los módulos](logs/rates16.log) comprueba la implicación. Los archivos de Python y C++ sirven para proponer y auditar sus testigos.
+La cadena actual parte de `Inner17`. La rama inicial necesita 70 560 comparaciones de `baseCostN` antes de la mezcla. En las ramas intermedias, ordinarias y secundarias, falta demostrar la cota de `billN` para los pesos y posiciones pertinentes. La implicación `rank_ten_of_inner17` admite exponentes arbitrarios y exige explícitamente esa premisa. Por tanto, la cota $\omega(Q)\ge 10$ sigue siendo condicional. El resultado se refiere al método de coberturas impares y tampoco resuelve el problema de la representación de enteros de Erdős #7.
 
 ## Reproducción
+
+La [regeneración de la revisión 17](logs/reproduce17.log) pasó desde una copia separada de las fuentes. La [comprobación del módulo final](logs/entry17.log) incluye los nombres de los teoremas principales. La revisión 17 añade tres órdenes. La reconstrucción externa requiere las dependencias del apartado 1. Las otras dos usan las compilaciones del apartado 2.
+
+```sh
+bash checks/reproduce17.sh
+cd Lean
+lake env bash ../checks/audit17.sh
+lake env bash ../checks/batches17.sh
+```
 
 Desde la raíz de una copia limpia, comprobar la integridad y ejecutar los controles rápidos con Python 3.12 estándar.
 
@@ -142,11 +159,11 @@ lake exe cache get
 lake env bash check_all.sh
 ```
 
-Se compiló localmente por grupos con Mathlib ya disponible en LEAN_PATH. Se reutilizaron módulos compilados con fuentes idénticas para las dependencias. No se distribuyen binarios ni se ha probado la descarga de Lake en una máquina nueva. El script `check_all.sh` incluye los módulos de `batch.sh` y añade las tablas y los desarrollos posteriores. Los registros históricos `kernel.log` y `analytic.log` pertenecen a repeticiones parciales interrumpidas por consumo de memoria.
+En la revisión 17 se compilaron los 346 módulos del proyecto por grupos con Mathlib ya disponible en LEAN_PATH. Para reducir el uso de memoria, el procedimiento de reproducción utiliza un hilo por defecto. No se distribuyen binarios ni se ha probado la descarga de Lake en una máquina nueva. El script `check_all.sh` incluye los módulos de `batch.sh` y añade las tablas y los desarrollos posteriores. Los registros históricos `kernel.log` y `analytic.log` pertenecen a repeticiones parciales interrumpidas por consumo de memoria.
 
 Para repetir las declaraciones locales en un único entorno después de compilar, ejecutar desde `Lean/` la orden `lake env bash ../checks/replay.sh`. El verificador [Replay.lean](checks/Replay.lean) importa las dependencias externas y usa la API de LeanChecker con nivel de confianza cero. Si dos módulos generan el mismo teorema auxiliar se exige igualdad de tipos y parámetros de universo y se vuelve a verificar cada prueba con un nombre distinto. Se rechazan axiomas locales y dependencias directas de `sorryAx`, `Lean.trustCompiler`, `Lean.ofReduceBool` y `Lean.ofReduceNat`. Se excluyen las declaraciones parciales o inseguras del recuento de declaraciones seguras. Los archivos de prueba no importan el verificador.
 
-Los registros de seis tandas cubren 254 módulos distintos. Las primeras cuatro incluyen `Tail12` y contienen [93](logs/replay14.log), [23](logs/extra14.log), [14](logs/last14.log) y [59](logs/replay15.log) módulos. Las dos nuevas repeticiones verificaron [57 módulos](logs/replay16.log) y [11 módulos](logs/rates16.log), usando las dependencias compiladas de las tandas anteriores. Desde `Lean/` se pueden repetir con `lake env bash ../checks/batches16.sh`. Las tandas de esta revisión usan una pila de 256 MiB en Linux para las reducciones del kernel. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. Los teoremas finales solo declaran `propext`, `Classical.choice` y `Quot.sound`. Las hipótesis explícitas se ven en el tipo de cada teorema.
+Las seis tandas históricas cubrieron 254 módulos distintos. La revisión 17 vuelve a comprobar los 92 módulos nuevos y la sustitución de `TerminalReserve13` por la prueba rápida del mismo enunciado. Los ocho registros corresponden a [mezclas](logs/packed17.log), [vectores](logs/vectors17.log), [predecesores](logs/sharp17.log), [enlaces](logs/links17.log), [máximos iniciales](logs/worst17.log), [capas](logs/peaks17.log), [precios](logs/rates17.log) y [ensamblaje](logs/last17.log). El control rápido verifica la cobertura de los registros archivados. Para comprobar las declaraciones desde sus fuentes hay que compilar y repetir las pruebas.
 
 ## Cómo leer los certificados
 

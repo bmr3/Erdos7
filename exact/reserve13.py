@@ -58,6 +58,7 @@ set_option maxHeartbeats 50000000
         txt+=f'def part{a} : List Entry := [\n'
         txt+=',\n'.join('  ⟨%d,%d,%d,%d,%d,%d,0x%x⟩'%v for v in entries[i:i+40])
         txt+='\n]\n\n'
+        if prefix == 'Terminal': continue
         expr=''
         step=3
         for j in range(0,len(entries[i:i+40]),step):
@@ -73,6 +74,9 @@ theorem correct : verify entries {table}.data = true :=
 end OddCoverReserve.{ns}
 #print axioms OddCoverReserve.{ns}.correct
 '''
+    if prefix == 'Terminal':
+        txt=txt.replace('import Reserve13','import TerminalFast17').replace(
+            '  '+term+'\n','  verify_of_marked (by decide +kernel)\n')
     return ns+'.lean',txt
 if __name__=='__main__':
     for prefix,rows in inputs():

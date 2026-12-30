@@ -1,0 +1,63 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+OddCoverInteger.index_counts16 :
+  OddCoverInteger.indices16.length = 864 ∧
+    (List.filter OddCoverInteger.present16 OddCoverInteger.indices16).length = 187
+OddCoverLight.light17 (x : OddCoverInteger.Index16)
+  (hx : x ∈ List.filter OddCoverInteger.present16 OddCoverInteger.indices16) : OddCoverInteger.lightBound x
+OddCoverInteger.residual17_eq (t : OddCoverSlots.Residual) :
+  OddCoverSlots.completedResidual t = OddCoverInteger.evalPair (OddCoverInteger.residualBook t)
+OddCoverInteger.sparse17 : OddCoverInteger.Sparse16
+OddCoverInteger.rates17 (r : OddCoverSlots.Profile15) : OddCoverInteger.Accuracy r (OddCoverInteger.rates16 r)
+OddCoverInteger.arrays17 {F : OddCoverShape.Frame} {W : OddCoverShape.Rule} {w : OddCoverInteger.Weights16}
+  {I : Finset (Fin 3)} (hw : OddCoverInteger.WeightMatch F W w) (hi : OddCoverInteger.UsesKnobs F w I) :
+  OddCoverCoarse.GoodArrays F W (OddCoverInteger.priceTable W w OddCoverInteger.rates16) 1000000000 ∧
+    OddCoverCoarse.ArrayCaps F (OddCoverInteger.priceTable W w OddCoverInteger.rates16)
+      (OddCoverInteger.massTable OddCoverInteger.rates16 I)
+OddCoverPacked.branch_threshold (d : ℕ) (hd : d < 2) :
+  IsLeast {u | ∀ x ∈ OddCoverSummary.coarseRows, OddCoverSummary.discount x = d → OddCoverPacked.MixedCap x u}
+    (OddCoverPacked.top17 d)
+OddCoverVectors.intermediate_max : IsLeast {c | ∀ a ∈ OddCoverVectors.vectorMiddle, OddCoverVectors.holds a c} 999988013
+OddCoverVectors.weighted_max : IsLeast {c | ∀ a ∈ OddCoverVectors.vectorMain, OddCoverVectors.holds a c} 999999980
+OddCoverVectors.unfiltered_max : IsLeast {c | ∀ a ∈ OddCoverVectors.vectorLeaf, OddCoverVectors.holds a c} 1002261919
+OddCoverVectors.discarded_count :
+  (List.filter (fun a => decide (1000000000 < a.info.upper)) OddCoverVectors.vectorLeaf).length = 74
+OddCoverVectors.selected_max : IsLeast {u | OddCoverVectors.selectedUpper u} 999999610
+OddCoverVectors.global_ceiling17 : IsLeast {u | OddCoverVectors.allVertices u} 999999980
+OddCoverVectors.predecessor_unsafe : ¬OddCoverVectors.allVertices 999999979
+OddCoverAxes.central_high_le (W : OddCoverShape.Rule) (T : OddCoverInteger.TableRates) (i : Fin 6)
+  (p : OddCoverAxes.Cube) :
+  OddCoverCoarse.rawPeak (OddCoverGroups.frame16 ↑i) 12 9 (OddCoverInteger.priceTable W OddCoverSummary.mainW T).high
+      p ≤
+    OddCoverAxes.highBill i p
+OddCoverAxes.centralBands_le (W : OddCoverShape.Rule) (T : OddCoverInteger.TableRates) (F : OddCoverShape.Frame)
+  (p : OddCoverAxes.Cube) :
+  OddCoverCoarse.rawPeak F 12 9 (OddCoverInteger.priceTable W OddCoverSummary.mainW T).high p ≤
+    OddCoverAxes.bandMax F (fun x => 36032716) p
+OddCoverAxes.base_iff :
+  OddCoverPacked.CostCaps17 OddCoverInteger.rates16 ↔
+    ∀ g ∈ OddCoverPacked.groups17,
+      ∀ (p : OddCoverAxes.Cube), OddCoverAxes.cachedBase g p ≤ OddCoverPacked.ceilingCost g p
+OddCoverAxes.bill_iff {F : OddCoverShape.Frame} (S : OddCoverShape.Site F) (s : ℕ) (p : OddCoverAxes.Cube)
+  (A : OddCoverCoarse.PriceArrays) (M : ℕ) (j : OddCoverShape.Quad) (o : Option OddCoverShape.Quad) (B : ℕ) :
+  OddCoverInteger.billN S s 12 9 (OddCoverShape.vertexCode p) A M j o ≤ B ↔ OddCoverAxes.certifiedBill S s p A M j o B
+OddCoverVectors.checks_of_inner17 (h : OddCoverVectors.Inner17) : OddCoverSummary.Checks16 OddCoverInteger.rates16
+OddCoverVectors.layouts_of_inner17 (h : OddCoverVectors.Inner17) : OddCoverMixed.CoversLayouts OddCoverAudit.rows
+OddCoverVectors.rank_ten_of_inner17 (h : OddCoverVectors.Inner17) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+'OddCoverLight.light17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.residual17_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.sparse17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.rates17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.arrays17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.least_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.rawPeak_eq_quadMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.selected_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.global_ceiling17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.central_high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.centralBands_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.base_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.bill_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.checks_of_inner17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.layouts_of_inner17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.rank_ten_of_inner17' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS source scan and 16 transitive axiom reports

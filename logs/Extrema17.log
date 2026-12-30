@@ -1,0 +1,4 @@
+'OddCoverVectors.intermediate_max' depends on axioms: [propext, Quot.sound]
+'OddCoverVectors.weighted_max' depends on axioms: [propext, Quot.sound]
+'OddCoverVectors.unfiltered_max' depends on axioms: [propext, Quot.sound]
+'OddCoverVectors.selected_pass' depends on axioms: [propext, Quot.sound]

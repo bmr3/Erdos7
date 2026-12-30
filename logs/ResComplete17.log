@@ -1,0 +1,4 @@
+'OddCoverInteger.residual17_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverInteger.residual17' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverInteger.residual17 (t : OddCoverSlots.Residual) :
+  OddCoverSlots.completedResidual t ≤ OddCoverInteger.evalPair (OddCoverInteger.residualBook t)

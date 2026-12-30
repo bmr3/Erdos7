@@ -1,0 +1,27 @@
+PASS 1728 residual state witnesses and 12 endpoints in ResEvidence17.lean
+PASS all 41 streams of predecessor tests in four Lean files
+PASS 3611 vectors, 505540 vertex pairs, 3611 exact maxima and minima
+PASS 504 base tables, 6 reserve tables and 41 streams in 5 Lean files
+Regeneration only. The upper estimates for the base costs remain separate.
+shape 0 vertices 140 equal to C 140 largest excess 0
+shape 1 vertices 140 equal to C 130 largest excess 7741632
+shape 2 vertices 140 equal to C 0 largest excess 54048980
+shape 3 vertices 140 equal to C 0 largest excess 64710027
+shape 4 vertices 140 equal to C 0 largest excess 54048980
+shape 5 vertices 140 equal to C 130 largest excess 3870815
+PASS six upper tables. Equality with C for 400 of 840 bounds.
+shape 0 matched 78400 unmaximized layer sums
+shape 1 matched 78400 unmaximized layer sums
+shape 2 matched 78400 unmaximized layer sums
+shape 3 matched 78400 unmaximized layer sums
+shape 4 matched 78400 unmaximized layer sums
+shape 5 matched 78400 unmaximized layer sums
+PASS 470400 integer sums, including every choice of marks
+shape 0 all 39200 inequalities, equal maxima at all 140 vertices
+shape 1 all 39200 inequalities, equal maxima at all 140 vertices
+shape 2 all 39200 inequalities, equal maxima at all 140 vertices
+shape 3 all 39200 inequalities, equal maxima at all 140 vertices
+shape 4 all 39200 inequalities, equal maxima at all 140 vertices
+shape 5 all 39200 inequalities, equal maxima at all 140 vertices
+PASS all 235200 comparisons and 840 maxima with both 112 and 24 classes
+PASS revision 17 generators and external comparisons

@@ -1,0 +1,5 @@
+'OddCoverVectors.global_ceiling17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.predecessor_unsafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverVectors.global_ceiling17 : IsLeast {u | OddCoverVectors.allVertices u} 999999980
+OddCoverVectors.rank_ten_of_inner17 (h : OddCoverVectors.Inner17) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

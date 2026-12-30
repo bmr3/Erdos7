@@ -1,0 +1,5 @@
+'OddCoverAxes.costAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.central_high_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.centralClass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.centralBands_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.partialCost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
