@@ -1,0 +1,8 @@
+Read LeafList18 (15 constants)
+Read LeafKeys18 (9 constants)
+Read LeafReduce18 (42 constants)
+Read Grouped18 (49 constants)
+Read Later18 (25 constants)
+External direct imports 5
+Checked 140 safe declarations in the kernel environment
+PASS LeanChecker replay of 5 modules

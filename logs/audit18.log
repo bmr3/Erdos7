@@ -1,0 +1,74 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+OddCoverAxes.Scan18.all_tight (i : Fin 6) (p : OddCoverAxes.Cube) :
+  OddCoverAxes.bandMax (OddCoverGroups.frame16 ↑i) (fun x => 36032716) p = OddCoverAxes.Scan18.highCost i p
+OddCoverAxes.Scan18.high_certified (i : Fin 6) (p : OddCoverAxes.Cube) :
+  OddCoverCoarse.rawPeak (OddCoverGroups.frame16 ↑i) 12 9 (OddCoverInteger.firstPrice true OddCoverSummary.mainW) p ≤
+    OddCoverAxes.Scan18.highCost i p
+OddCoverPacked.tables18_count : OddCoverPacked.tables18.card = 5661
+OddCoverSecondary.columns18_count : OddCoverSecondary.columns18.length = 1428
+OddCoverVectors.common_count18 : OddCoverSecondary.linked18.length * 140 = 14980
+OddCoverVectors.later_bounds_count18 :
+  (OddCoverVectors.vectorMiddle.length + OddCoverVectors.pairedMain18.length + OddCoverSecondary.columns18.length) *
+      140 =
+    495180
+def OddCoverPacked.Initial18 : Prop :=
+∃ L B,
+  (∀ g ∈ OddCoverPacked.groups17, ∀ (p : OddCoverShape.Places), OddCoverPacked.LowCost18 g p ≤ L g p) ∧
+    (∀ (r : OddCoverSlots.Profile15),
+        ∀ j ∈ OddCoverPacked.keys18 r, ∀ (p : OddCoverShape.Places), OddCoverPacked.continuation18 j r p ≤ B r j p) ∧
+      ∀ (g : ℕ) (hg : g ∈ OddCoverPacked.groups17) (p : OddCoverShape.Places),
+        L g p + OddCoverAxes.Scan18.highCost (OddCoverPacked.shape18 hg) p + ∑ r, B r (OddCoverPacked.address18 g r) p +
+            OddCoverCoarse.tailBill (OddCoverGroups.frame16 (g / 560)).active.card 12 9 1377820778 ≤
+          OddCoverPacked.ceilingCost g p
+structure OddCoverVectors.Later18 : Prop
+number of parameters: 0
+fields:
+  OddCoverVectors.Later18.middle : ∀ a ∈ OddCoverVectors.vectorMiddle,
+      OddCoverVectors.DirectCap18 a (OddCoverVectors.midEntry a.info.key)
+  OddCoverVectors.Later18.ordinary : ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+      (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverVectors.DirectCap18 a e
+  OddCoverVectors.Later18.secondary : OddCoverVectors.GroupedCaps18
+constructor:
+  OddCoverVectors.Later18.mk
+    (middle : ∀ a ∈ OddCoverVectors.vectorMiddle, OddCoverVectors.DirectCap18 a (OddCoverVectors.midEntry a.info.key))
+    (ordinary :
+      ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+        (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverVectors.DirectCap18 a e)
+    (secondary : OddCoverVectors.GroupedCaps18) : OddCoverVectors.Later18
+OddCoverVectors.rank_ten18 (h : OddCoverPacked.Initial18) (k : OddCoverVectors.Later18) {L : ℕ} {a : Fin L → ℤ}
+  {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+'OddCoverInteger.sparse17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.Scan18.all_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.Scan18.high_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.same_rep18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.tables18_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.tables18_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.initial18_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.columns18_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSecondary.columns18_count' does not depend on any axioms
+'OddCoverVectors.common_count18' does not depend on any axioms
+'OddCoverVectors.later_bounds_count18' depends on axioms: [propext]
+'OddCoverVectors.leafCaps_of_columns18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.grouped_iff_columns18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.checks_of_later18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.layouts18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.rank_ten18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.prune_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverRows18.restricted {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.maps18) (P : OddCoverInteger.Price)
+  (t : OddCoverShape.Places) (ht : OddCoverRows18.PriceTests g P t) :
+  OddCoverCoarse.rawPeak (OddCoverGroups.frame16 (g / 560)) 12 9 P t =
+    {q | q.2.1 ∈ (OddCoverRows18.kept w t.1).toFinset}.sup fun q =>
+      OddCoverCoarse.rawShort (OddCoverGroups.frame16 (g / 560)) 12 9 P q t
+'OddCoverRows18.map_count' depends on axioms: [propext]
+'OddCoverRows18.map_allowed' depends on axioms: [propext, Quot.sound]
+'OddCoverRows18.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverRows18.reduce_continuation {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.maps18) (r : OddCoverSlots.Profile15)
+  (hp : OddCoverRows18.PositiveTests r) (p : OddCoverShape.Places) :
+  OddCoverPacked.continuation18 g r p =
+    {q | q.2.1 ∈ (OddCoverRows18.kept w p.1).toFinset}.sup fun q =>
+      OddCoverCoarse.rawShort (OddCoverGroups.frame16 (g / 560)) 12 9
+        (OddCoverPacked.tariff18 g (OddCoverGroups.frame16 (g / 560)) r) q p
+'OddCoverRows18.bare_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverRows18.reduce_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS source scan and 23 transitive axiom reports

@@ -1,0 +1,47 @@
+PASS 6 shapes, 1218 tiles, 144 classes, 840 vertex bounds
+PASS Discount18.lean, 504 groups, 207 representatives
+PASS 207 row maps, 2408 retained options
+shape 0 discount classes 13 checked 6720
+shape 1 discount classes 20 checked 21000
+shape 2 discount classes 29 checked 27720
+shape 3 discount classes 62 checked 42000
+shape 4 discount classes 57 checked 56280
+shape 5 discount classes 26 checked 70560
+PASS 70560 costs, 840 high bounds and 840 reserves
+107 records; 1502 unique fields; 215040 unique assignments
+j stage kind columns
+11 0 array 271
+11 0 fixed 9
+151 0 array 273
+151 0 fixed 7
+207 1 unmarked 15
+207 2 array 782
+207 2 fixed 58
+207 2 unmarked 13
+1428 admissible columns; 199920 vertex bounds
+For the five 280-column rows, using maximum stored costs as trial budgets
+189 affected vertices; 50130 tightened thresholds
+0 parts 1 masks 1 tight ungrouped 140 maximum excess 0
+1 parts 2 masks 2 tight ungrouped 130 maximum excess 7741632
+2 parts 2 masks 3 tight ungrouped 72 maximum excess 20736533
+3 parts 5 masks 5 tight ungrouped 60 maximum excess 20736533
+4 parts 4 masks 5 tight ungrouped 60 maximum excess 15732007
+5 parts 2 masks 2 tight ungrouped 130 maximum excess 3870815
+PASS all 840 high-price bounds and both minimal group counts
+PASS 531360 cell-pair tests, retained rows 2408 of 5175
+29 shape 0 13 509600 5186 70179
+29 shape 1 20 784000 6627 116177
+29 shape 2 29 1136800 11110 164529
+29 shape 3 62 2430400 21202 337480
+29 shape 4 57 2234400 17010 293994
+29 shape 5 26 1019200 14040 128780
+29 discount tables, original marks, retained marks, retained layer evaluations 207 8114400 75175 1111139
+35 shape 0 1 39200 744 4950
+35 shape 1 1 39200 552 4196
+35 shape 2 1 39200 612 10017
+35 shape 3 1 39200 460 7436
+35 shape 4 1 39200 460 8260
+35 shape 5 1 39200 1056 8124
+35 discount tables, original marks, retained marks, retained layer evaluations 6 235200 3884 42983
+PASS all first-hinge winners
+PASS external computations for revision 18

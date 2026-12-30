@@ -2,6 +2,12 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 18 · 840 cotas altas y reducción de los costes pendientes
+
+[SharpHigh18](Lean/SharpHigh18.lean) certifica los 840 máximos de la relajación de 24 clases para la tarifa alta inicial. Son cotas superiores demostradas del coste original sobre 280 marcas. [Discount18](Lean/Discount18.lean) reduce las tablas de continuación de 19 656 a 5 661 mediante igualdad exacta de precios. [Later18](Lean/Later18.lean) fija las comparaciones posteriores en los sitios correspondientes y agrupa los costes comunes de las 1 428 columnas secundarias seleccionadas.
+
+El [balance de la revisión 18](note/Cierre18.md) detalla los resultados y las obligaciones restantes. El teorema [`rank_ten18`](Lean/Closure18.lean) aún exige dos premisas. La [reproducción externa](logs/reproduce18.log) contrasta las tablas reconstruidas y las podas propuestas. La [auditoría de Lean](logs/audit18.log) muestra el tipo del teorema y sus dependencias.
+
 ## Revisión 17 · Los precios y los máximos sobre las tablas
 
 Lean demuestra las **187 cotas de perfiles y las 12 residuales**. El teorema [`OddCoverInteger.sparse17`](Lean/Rates17.lean) tiene tipo `Sparse16` sin argumentos. Para las doce residuales se obtuvo igualdad exacta. La [auditoría de tipos y axiomas](logs/audit17.log) incluye también la precisión de las tarifas y la hipótesis que queda en el teorema de rango.
@@ -95,9 +101,28 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-La cadena actual parte de `Inner17`. La rama inicial necesita 70 560 comparaciones de `baseCostN` antes de la mezcla. En las ramas intermedias, ordinarias y secundarias, falta demostrar la cota de `billN` para los pesos y posiciones pertinentes. La implicación `rank_ten_of_inner17` admite exponentes arbitrarios y exige explícitamente esa premisa. Por tanto, la cota $\omega(Q)\ge 10$ sigue siendo condicional. El resultado se refiere al método de coberturas impares y tampoco resuelve el problema de la representación de enteros de Erdős #7.
+La vía de la revisión 18 sigue la implicación
+
+$$
+(\mathrm{Initial18} \land \mathrm{Later18})
+\Rightarrow \mathrm{Checks16}(\mathrm{rates16})
+\Rightarrow \mathrm{CoversLayouts}(\mathrm{rows})
+\Rightarrow \omega(Q)\ge 10.
+$$
+
+En la primera premisa faltan la cota baja, los máximos de continuación y el pago de su suma en las 70 560 posiciones de grupo. En la segunda faltan los costes directos de 209 registros intermedios y 1 900 ordinarios, y los presupuestos y descuentos de 107 registros secundarios. [Prune18](Lean/Prune18.lean) permite restringir las filas de las continuaciones una vez verificadas las comparaciones locales para la sustitución elegida. [Plan18](Lean/Plan18.lean) verifica los mapas que conservan 2 408 de 5 175 opciones de fila. Para usarlos basta probar la condición finita `PositiveTests` de [Curves18](Lean/Curves18.lean) en los perfiles correspondientes.
 
 ## Reproducción
+
+La revisión 18 reutiliza los datos de la 17. Desde la raíz, para reconstruir los certificados externos y compilar todos los módulos, ejecutar
+
+```sh
+bash checks/reproduce18.sh
+cd Lean
+lake env bash check_all.sh
+```
+
+Con los módulos ya compilados, `lake env bash ../checks/batches18.sh` desde `Lean` repite la comprobación de los módulos nuevos. Para ver solo las firmas y axiomas usar `lake env bash ../checks/audit18.sh`.
 
 La [regeneración de la revisión 17](logs/reproduce17.log) pasó desde una copia separada de las fuentes. La [comprobación del módulo final](logs/entry17.log) incluye los nombres de los teoremas principales. La revisión 17 añade tres órdenes. La reconstrucción externa requiere las dependencias del apartado 1. Las otras dos usan las compilaciones del apartado 2.
 

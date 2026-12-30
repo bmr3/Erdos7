@@ -57,10 +57,14 @@ for mod in AxisMax17 Packed17 EarlyData14 Word12 Fraction17 ResCore17 \
     Bands17 Fixed16 JoinBlend17 HighLink17 Nonzero16 Support16 \
     Extrema17 Least17 LightEval17 ResMass17 Sparse16 Selected17 \
     Worst17 LightA17 LightB17 LightC17 LightD17 Light17 \
-    Rates17 Inner17 GlobalCap17 PriceCaps17; do
+    Rates17 Inner17 GlobalCap17 PriceCaps17 \
+    Prune18 Six18 BandsCalc18 Cached18 ReadTiles18 Winners18 Match18 \
+    TightA18 TightB18 TightC18 TightD18 TightE18 TightF18 Attain18 SharpHigh18 \
+    Discount18 Plan18 UsePlan18 Curves18 LeafList18 LeafKeys18 LeafReduce18 Grouped18 Later18 Closure18; do
     echo "Compiling $mod"
     lean -s 196608 -o "$mod.olean" "$mod.lean"
     leanchecker --verbose "$mod"
 done
 bash ../checks/audit17.sh
-echo "PASS kernel checks. The rank theorem is conditional on Inner17."
+bash ../checks/audit18.sh
+echo "PASS kernel checks. The new rank theorem still requires Initial18 and Later18."

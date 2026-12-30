@@ -1,0 +1,5 @@
+'OddCoverPacked.initial18_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.layouts18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.rank_ten18' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverVectors.rank_ten18 (h : OddCoverPacked.Initial18) (k : OddCoverVectors.Later18) {L : ℕ} {a : Fin L → ℤ}
+  {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

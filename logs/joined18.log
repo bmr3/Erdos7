@@ -1,0 +1,9 @@
+Read Prune18 (32 constants)
+Read Discount18 (71 constants)
+Read Match18 (60 constants)
+Read Attain18 (14 constants)
+Read SharpHigh18 (6 constants)
+Read Closure18 (9 constants)
+External direct imports 16
+Checked 192 safe declarations in the kernel environment
+PASS LeanChecker replay of 6 modules
