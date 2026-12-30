@@ -1,0 +1,3 @@
+'OddCoverAnalytic.universal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.normalize_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.normalized_plane' depends on axioms: [propext, Classical.choice, Quot.sound]

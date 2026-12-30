@@ -1,0 +1,107 @@
+Read Anchor11 (55 constants)
+Read Area13 (17 constants)
+Read Assign13 (16 constants)
+Read Audit12 (6 constants)
+Read Barrier10 (44 constants)
+Read Base13 (22 constants)
+Read Branch13 (130 constants)
+Read Bridge11 (38 constants)
+Read Cascade11 (35 constants)
+Read Causal11 (52 constants)
+Read Cheap13 (27 constants)
+Read Clip12 (27 constants)
+Replay repeated theorem OddCoverLive.explicit7.congr_simp also as Cofactor13.OddCoverLive.explicit7.congr_simp
+Read Cofactor13 (30 constants)
+Read Collision13 (19 constants)
+Read Columns11 (8 constants)
+Read Combined12 (5 constants)
+Read Coupling7 (24 constants)
+Read Discount12 (45 constants)
+Read EarlyRows12 (8 constants)
+Read Fibres11 (20 constants)
+Read Finite13 (17 constants)
+Read Fixed11 (12 constants)
+Read Forced11 (14 constants)
+Read Forms13 (78 constants)
+Read Fraction12 (15 constants)
+Read Free11 (15 constants)
+Read FromRows12 (36 constants)
+Read Full13 (28 constants)
+Read Geometry13 (21 constants)
+Read Heights11 (18 constants)
+Read Hinge10 (64 constants)
+Read Integral11 (44 constants)
+Read Invariance13 (58 constants)
+Read Last11 (17 constants)
+Read Margin13 (30 constants)
+Read Mixed12 (34 constants)
+Read Moment13 (23 constants)
+Read Monotone13 (7 constants)
+Read Multiplicity12 (12 constants)
+Read Necessary11 (7 constants)
+Read Nested7 (21 constants)
+Read Normalize13 (25 constants)
+Read Numeric13 (13 constants)
+Read Offset13 (40 constants)
+Read Ordinary0Rows12 (35 constants)
+Read Ordinary1Rows12 (35 constants)
+Read Ordinary2Rows12 (35 constants)
+Read Ordinary3Rows12 (35 constants)
+Read Ordinary4Rows12 (35 constants)
+Read Plane12 (37 constants)
+Read Pressure12 (3 constants)
+Read PressureBound13 (92 constants)
+Read Price12 (27 constants)
+Read Private12 (20 constants)
+Read ProjectionReserve13 (16 constants)
+Read ProjectionRows12 (8 constants)
+Read Quarter13 (14 constants)
+Read Rank11 (6 constants)
+Read Realize13 (11 constants)
+Read Reserve13 (83 constants)
+Read Spatial10 (44 constants)
+Read Spatial11 (29 constants)
+Read Split10 (55 constants)
+Read Stage13 (20 constants)
+Read Support10 (24 constants)
+Read Supports11 (38 constants)
+Read Tail12 (23 constants)
+Read TerminalReserve13 (70 constants)
+Read TerminalRows12 (14 constants)
+Read ThreeBound13 (20 constants)
+Read Transfer13 (20 constants)
+Replay repeated theorem OddCoverAnalytic.adj.eq_1 also as Triple13.OddCoverAnalytic.adj.eq_1
+Read Triple13 (36 constants)
+Replay repeated theorem OddCoverLive.plan7.congr_simp also as Truncate13.OddCoverLive.plan7.congr_simp
+Read Truncate13 (26 constants)
+Read Widths13 (39 constants)
+Read Word12 (19 constants)
+External direct imports 34
+Checked 2228 safe declarations in the kernel environment
+Kernel checked OddCoverAudit.rank_ten_of_realization
+Kernel checked OddCoverAudit.strict
+Kernel checked OddCoverTail.tail12
+Kernel checked OddCoverShape.free_in_window
+Kernel checked OddCoverAnalytic.normalize_bound
+Kernel checked OddCoverCheckpoint.exact_layouts
+Kernel checked OddCoverTerminal.assignment
+Kernel checked OddCoverTerminal.projection
+Kernel checked OddCoverCheckpoint.pressure
+Kernel checked OddCoverMixed.explicit7_restrict
+Kernel checked OddCoverTriple.transfer
+Kernel checked OddCoverAnalytic.discarded_le
+Kernel checked OddCoverMargin.integrated_loss
+Kernel checked OddCoverMargin.lift_test
+Kernel checked OddCoverMargin.covers_of_finite
+Kernel checked OddCoverMargin.rank_ten_of_finite
+Kernel checked OddCoverShape.quarter
+Kernel checked OddCoverMargin.short_bound
+Kernel checked OddCoverMargin.fine_bound
+Kernel checked OddCoverMargin.forced_short
+Kernel checked OddCoverMargin.forced_moduli
+Kernel checked OddCoverMargin.rank_ten_without_four
+Kernel checked OddCoverMargin.margin_mono
+Kernel checked OddCoverMargin.full_iff
+Kernel checked OddCoverMargin.layouts_of_full
+Kernel checked OddCoverMargin.rank_ten_of_full
+PASS LeanChecker replay of 75 modules

@@ -1,0 +1,2 @@
+'OddCoverMixed.cheap_of_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMixed.low_mix' depends on axioms: [propext, Classical.choice, Quot.sound]

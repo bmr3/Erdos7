@@ -1,0 +1,3 @@
+'OddCoverAnalytic.full_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.ordinary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.stable_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]

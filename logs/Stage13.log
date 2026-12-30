@@ -1,0 +1,2 @@
+'OddCoverAnalytic.charge_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.loss_le_stage' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'OddCoverMargin.integrated_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.lost_free' depends on axioms: [propext, Classical.choice, Quot.sound]

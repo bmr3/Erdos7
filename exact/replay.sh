@@ -15,4 +15,8 @@ python3 peak_audit.py
 python3 bounds.py
 python3 emit.py --check
 python3 assemble.py --check
+python3 reserve13.py --check
+python3 check_reserve13.py
+python3 ../checks/verify_offset.py ../logs/tables.log
+python3 ../checks/verify_margin.py
 echo "PASS exact arithmetic and correspondence of exports to the Lean source files"

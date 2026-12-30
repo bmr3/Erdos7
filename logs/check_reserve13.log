@@ -1,0 +1,9 @@
+PASS terminal slot map over 868 leaves
+PASS Terminal 89 rows
+PASS Projection 18 rows
+PASS Ordinary0 380 rows
+PASS Ordinary1 380 rows
+PASS Ordinary2 380 rows
+PASS Ordinary3 380 rows
+PASS Ordinary4 380 rows
+PASS 2007 conditioned reserves x 140 = 280980 scalar comparisons

@@ -1,0 +1,5 @@
+'OddCoverMargin.patch_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.transfer_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.lift_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.covers_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.rank_ten_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

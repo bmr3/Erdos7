@@ -1,0 +1,3 @@
+'OddCoverMargin.short_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.fine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.layouts_of_fine' depends on axioms: [propext, Classical.choice, Quot.sound]

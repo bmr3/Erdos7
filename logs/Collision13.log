@@ -1,0 +1,5 @@
+'OddCoverMargin.sparse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.forced_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.forced_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.rank_ten_without_four' depends on axioms: [propext, Classical.choice, Quot.sound]

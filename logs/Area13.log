@@ -1,0 +1,3 @@
+'OddCoverShape.window_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.realized_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.free_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]

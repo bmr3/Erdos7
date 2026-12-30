@@ -1,0 +1,5 @@
+'OddCoverAnalytic.charge_le_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.correct_later7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.explicit7_le_separate7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.bill_le_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.plane_separated' depends on axioms: [propext, Classical.choice, Quot.sound]

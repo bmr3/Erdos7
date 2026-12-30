@@ -1,5 +1,7 @@
 # Detalles de la reducción a tablas
 
+Este suplemento se refiere a la ruta de tablas del PDF. La revisión posterior, las pruebas de recorte y la situación actual se describen en [Margen13.md](Margen13.md).
+
 Este suplemento precisa los pasos de la nota que todavía requieren trabajo para una formalización integral. Usa la numeración del PDF. El certificado aritmético no sustituye estos argumentos.
 
 ## 1. Pasar de las clases a las marcas

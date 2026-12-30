@@ -1,0 +1,4 @@
+'OddCoverShape.make_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.six_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.prepared_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]

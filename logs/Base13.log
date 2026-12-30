@@ -1,0 +1,4 @@
+'OddCoverAnalytic.stable_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.base7_le_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.bill_le_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.plane_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+Branch13.lean:41:29: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  simp (disch := omega) only [decode, ̲observed,
+  ̵  ̵ ̵ ̵if_pos, ̲if_neg, ite_true,
+  ̲ i̵t̵e̵_̵f̵a̵l̵s̵e̵,̵  ̲ ̲true_and, and_true, Leaf.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OddCoverTerminal.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTerminal.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTerminal.normalized' depends on axioms: [propext, Quot.sound]
+'OddCoverTerminal.indices' depends on axioms: [propext, Quot.sound]

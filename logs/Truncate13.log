@@ -1,0 +1,4 @@
+'OddCoverAnalytic.factor_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.tree_box_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.one_coordinate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAnalytic.discarded_le' depends on axioms: [propext, Classical.choice, Quot.sound]

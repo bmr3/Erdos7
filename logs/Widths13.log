@@ -1,0 +1,2 @@
+'OddCoverShape.X_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.Y_card' depends on axioms: [propext, Classical.choice, Quot.sound]

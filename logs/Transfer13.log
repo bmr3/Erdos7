@@ -1,0 +1,2 @@
+'OddCoverTriple.transfer_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTriple.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,15 +1,35 @@
-# Erdős 7 · Cota propuesta de diez primos
+# Erdős 7 · Coberturas impares y la cota de diez primos
 
-**Borrador para auditoría independiente, 29 de diciembre de 2026.** Sean clases de congruencia que cubren todos los enteros, en número finito, con módulos impares, mayores que uno y distintos por pares. El objetivo es probar que su mínimo común múltiplo Q satisface ω(Q) ≥ 10. Las alturas de los primos son arbitrarias. Sigue abierto el caso general de las coberturas impares con diez o más primos.
+**Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
-La prueba propuesta consta de la nota en PDF y los cálculos exactos de `exact/`. En `Lean/` hay una formalización **parcial**. La afirmación final del kernel, `OddCoverAudit.rank_ten_of_realization`, requiere explícitamente `OddCoverMixed.CoversLayouts OddCoverAudit.rows`. El paquete no contiene una prueba de esa hipótesis. La comprobación externa y el control formal de las cifras tienen alcances diferentes.
+## Qué está demostrado
+
+El resultado principal de esta revisión es una **condición necesaria para cualquier excepción**, sin tope en los exponentes de los módulos. Ordenamos crecientemente los primos de $Q$ y completamos con ceros las coordenadas ausentes. Si hay a lo sumo nueve primos, deben existir cuatro módulos distintos cuyos últimos siete exponentes coincidan, con al menos uno positivo. Cada uno de los cuatro tiene su vector completo de exponentes acotado coordenada a coordenada por $(6,4,3,2,2,2,2,2,2)$.
+
+En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** puntos son libres y tienen cuatro etiquetas activas con igual cofactor. Las cuatro pueden variar entre puntos. La demostración completa de esta restricción se encuentra en [Collision13.lean](Lean/Collision13.lean), en los teoremas `forced_short` y `forced_moduli`. El ejemplo de [Example13.lean](Lean/Example13.lean) demuestra que incluso el 100 % de coincidencias es compatible con dejar palabras sin cubrir. El [suplemento matemático](note/Margen13.md) explica la prueba y sus límites.
+
+| Módulo | Alcance |
+|---|---|
+| [Realize13.lean](Lean/Realize13.lean) y [PressureBound13.lean](Lean/PressureBound13.lean) | Equivalencia de la realización universal con hallar un punto libre de precio menor que uno. El precio está acotado por $12974942609/15519504000$ cuando hay a lo sumo tres incidencias por cofactor. |
+| [Quarter13.lean](Lean/Quarter13.lean) y [Area13.lean](Lean/Area13.lean) | Área libre superior a un cuarto del plano y existencia de una ventana preparada para cada etapa. |
+| [Normalize13.lean](Lean/Normalize13.lean) | Separación de los costes por cofactor y control uniforme de la parte constante. |
+| [Assign13.lean](Lean/Assign13.lean) | Elección de filas para las 868 ramas terminales y las dos proyecciones, con 14 980 comprobaciones de reservas escalares en Lean. |
+| [Finite13.lean](Lean/Finite13.lean) y [Full13.lean](Lean/Full13.lean) | Reducción suficiente a una tabla maximal de alturas fijas y posiciones finitas. |
+| [Audit12.lean](Lean/Audit12.lean) | Desigualdades estrictas para 282 660 pares de enteros. El teorema de rango diez de ese archivo es condicional. |
+
+## Qué falta para el teorema global
+
+La nueva ruta de [Full13.lean](Lean/Full13.lean) prueba `Goal13 → CoversLayouts rows`. La definición exacta de `Goal13` pide una cota inferior uniforme para el margen medio sobre las posibles asignaciones de residuos en la caja fina. [Numeric13.lean](Lean/Numeric13.lean) prueba que el error del recorte es menor que $2\cdot10^{-13}$. Sigue pendiente demostrar que el margen supera ese número para todas las asignaciones. Esta condición suficiente utiliza 33 963 209 279 vectores de exponentes y su enumeración directa es impracticable.
+
+La vía anterior usa una estimación espacial y tablas externas mucho más pequeñas. El PDF y los cálculos de `exact/` presentan esa propuesta para auditoría. Las comparaciones entre enteros en Lean no certifican la aplicación universal de esas tablas a las disposiciones geométricas.
 
 ## Reproducción
 
-Descomprimir en un directorio nuevo. Desde la raíz, antes de modificar o regenerar archivos, se puede comprobar su integridad.
+Desde la raíz de una copia limpia, comprobar la integridad y ejecutar los controles rápidos con Python 3.12 estándar.
 
 ```sh
 sha256sum -c SHA256SUMS
+bash checks/quick.sh
 ```
 
 ### Control rápido de los datos finales
@@ -52,9 +72,11 @@ lake exe cache get
 lake env bash check_all.sh
 ```
 
-En la auditoría local se usó esta versión con Mathlib ya disponible en LEAN_PATH. Se compiló por grupos, con reutilización de módulos previamente compilados cuyas fuentes coincidían byte a byte. Debido al uso de memoria interrumpimos dos repeticiones parciales en paralelo. Los registros kernel.log y analytic.log muestran esas ejecuciones parciales. No se ha ensayado el arranque con Lake en una máquina nueva. No se distribuyen binarios. El script `batch.sh` por sí solo recorre los primeros módulos. `check_all.sh` añade los demás, incluidas las ocho tablas y `Audit12.lean`. Se pueden ignorar los avisos de argumentos simp redundantes.
+Se compiló localmente por grupos con Mathlib ya disponible en LEAN_PATH. Se reutilizaron módulos compilados con fuentes idénticas para las dependencias. No se distribuyen binarios ni se ha probado la descarga de Lake en una máquina nueva. El script `check_all.sh` incluye los módulos de `batch.sh` y añade las tablas y los desarrollos posteriores. Los registros históricos `kernel.log` y `analytic.log` pertenecen a repeticiones parciales interrumpidas por consumo de memoria.
 
-Una comprobación adicional después de la compilación es `lake env bash ../checks/replay.sh` desde Lean. Lee los 45 módulos, importa sólo las dependencias externas y usa el comprobador de Lean 4.28.0 para volver a comprobar las declaraciones de los módulos locales en un entorno común. El archivo de control `checks/Replay.lean` es un programa de entrada y salida que usa la API de LeanChecker. Ningún archivo de demostración importa ese programa. La ejecución registrada en `logs/replay.log` terminó con éxito y comprobó 1 192 declaraciones seguras de 45 módulos. Como en LeanChecker, las declaraciones marcadas como inseguras o parciales quedan fuera del recuento. Esta repetición no vuelve a demostrar Mathlib desde sus axiomas y no elimina la hipótesis matemática pendiente.
+Para repetir las declaraciones locales en un único entorno después de compilar, ejecutar desde `Lean/` la orden `lake env bash ../checks/replay.sh`. El verificador [Replay.lean](checks/Replay.lean) importa las dependencias externas y usa la API de LeanChecker con nivel de confianza cero. Si dos módulos generan el mismo teorema auxiliar se exige igualdad de tipos y parámetros de universo y se vuelve a verificar cada prueba con un nombre distinto. Se rechazan axiomas locales y dependencias directas de `sorryAx`, `Lean.trustCompiler`, `Lean.ofReduceBool` y `Lean.ofReduceNat`. Se excluyen las declaraciones parciales o inseguras del recuento de declaraciones seguras. Los archivos de prueba no importan el verificador.
+
+El [registro de la comprobación conjunta](logs/replay13.log) incluye los 75 módulos del argumento principal y 2 228 declaraciones seguras. [Example13.lean](Lean/Example13.lean) se añadió después y se comprobó por separado con [LeanChecker](logs/example_replay.log). En total se han compilado y vuelto a verificar 76 módulos. El script actual los incluye todos. Los teoremas principales sólo usan los axiomas estándar `propext`, `Classical.choice` y `Quot.sound`. Esto no elimina las premisas visibles de un enunciado condicional. [Full13.log](logs/Full13.log) muestra tanto los axiomas como el tipo completo de `rank_ten_of_full`, incluido su argumento `test : Goal13`.
 
 ## Cómo leer los certificados
 
@@ -72,14 +94,12 @@ Los archivos de tablas JSONL contienen por fila una clave, un vector de 140 cost
 | 0,999999610 | forma 2, ξ₇ = 207, v₀ = 47, celdas 3 y 11, ξ₄₉ = 263 | 15 | 10 368 279 288 | 1 244 194 |
 | 0,999999610 | mismo caso con celdas 3 y 14, ξ₄₉ = 235 | 15 | 10 368 279 288 | 1 244 194 |
 
-## Obligaciones restantes en Lean
+## Estado de la ruta de tablas externas
 
-1. En `Bridge11.lean` se formaliza la reducción desde las congruencias a las nueve coordenadas mínimas. En `Plane12.lean`, el lema `plane_bound` parte de una cobertura real de palabras y un conjunto preparado U. Aún falta construir de forma uniforme U, sus seis formas normales, las marcas, ponderaciones y posiciones observadas.
-2. Probar que el coste de `Mix.bill` queda mayorado para toda disposición por los precios y las capas correspondientes. Se dispone de lemas sobre masa, comparación anidada, descuento en 7, reparto, interpolación y pérdida por cajas mixtas. Falta conectarlos con la generación y agrupación concreta de los precios y las dos maximizaciones.
-3. Certificar que los casos elegidos son exhaustivos en Lean y que los enteros codificados acotan los costes y las reservas con la escala de cada caso. Hoy estos enlaces se argumentan en la nota y se implementan en Python/C++. Aparecen como obligaciones `upper`, `lower` y `belongs` dentro de `Realization` en `FromRows12.lean`.
-
-Los resultados auxiliares de módulos obligatorios y residuos privados tienen hipótesis propias. No se usan para cerrar la última rama. La implementación no depende de que se haya validado una cota previa de nueve primos.
+1. [Geometria13.md](note/Geometria13.md) y [Invariancia13.md](note/Invariancia13.md) describen la construcción geométrica, los cargos de las franjas y la eliminación exacta de etiquetas con peso cero. Queda por conectar las marcas y los pesos reales con el recorrido de las claves iniciales.
+2. [Analytic13.md](note/Analytic13.md) detalla la normalización. Quedan la agrupación de la parte variable en 41 perfiles, la interpolación y las dos maximizaciones espaciales para acotar los costes exportados.
+3. [Reserva13.md](note/Reserva13.md) distingue la asignación terminal y las proyecciones del control externo de las 1 900 filas ordinarias. El control de Python comprueba 280 980 reservas condicionadas. Las doce filas del primer filtro usan otra agrupación. La suma total de 282 660 comparaciones incluye ese primer filtro.
 
 ## Archivos
 
-La nota de ocho páginas se encuentra en `note/Erdos7_rango10.pdf`. El suplemento `note/Detalle.md` detalla la comparación de indicadores, la agrupación por estratos, los subpesos en las celdas y los cambios de escala por vértice. El archivo `note/render.py` es opcional y reproduce la maquetación con las fuentes locales Lora, Inter y DejaVu, ReportLab, PyMuPDF y Matplotlib. La prueba aritmética y la formalización no dependen del programa de maquetación.
+La nota anterior de ocho páginas se encuentra en `note/Erdos7_rango10.pdf`. El suplemento `note/Detalle.md` detalla la comparación de indicadores, la agrupación por estratos, los subpesos en las celdas y los cambios de escala por vértice. El archivo `note/render.py` es opcional y reproduce la maquetación con las fuentes locales Lora, Inter y DejaVu, ReportLab, PyMuPDF y Matplotlib. La prueba aritmética y la formalización no dependen del programa de maquetación.

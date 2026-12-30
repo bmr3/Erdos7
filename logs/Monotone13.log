@@ -1,0 +1,3 @@
+'OddCoverMargin.explicit7_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.localPrice_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.margin_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
