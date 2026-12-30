@@ -1,0 +1,13 @@
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.c.o
+*.so
+*.pyc
+__pycache__/
+.lake/
+.venv/
+.DS_Store
+note/check*.png
+note/base.pdf
