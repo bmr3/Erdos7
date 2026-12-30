@@ -1,0 +1,4 @@
+'OddCoverMargin.compact14_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.goal_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.layouts_of_compact_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverMargin.rank_ten_of_compact_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'OddCoverReserve.ordinary_unique' depends on axioms: [propext, Quot.sound]
+'OddCoverReserve.ordinary_nonspecial' depends on axioms: [propext, Quot.sound]

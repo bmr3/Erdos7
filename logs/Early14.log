@@ -1,0 +1,2 @@
+'OddCoverReserve.first_weight' depends on axioms: [propext, Quot.sound]
+'OddCoverReserve.early_assignment' depends on axioms: [propext, Quot.sound]

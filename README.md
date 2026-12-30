@@ -2,9 +2,29 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
-## Qué está demostrado
+## Avance de la revisión 14
 
-El resultado principal de esta revisión es una **condición necesaria para cualquier excepción**, sin tope en los exponentes de los módulos. Ordenamos crecientemente los primos de $Q$ y completamos con ceros las coordenadas ausentes. Si hay a lo sumo nueve primos, deben existir cuatro módulos distintos cuyos últimos siete exponentes coincidan, con al menos uno positivo. Cada uno de los cuatro tiene su vector completo de exponentes acotado coordenada a coordenada por $(6,4,3,2,2,2,2,2,2)$.
+El kernel verificó [Region.bill_le_vertices](Lean/NestedBill14.lean). Este teorema acota la suma del coste marginal sobre la ventana real mediante los costes anidados de 140 vértices, usando una sola distribución. Incluye la recursión completa de los primos de 7 a 29. Para evaluar cada coste solo se necesitan los residuos de las posiciones módulo 9 y 5. La [nota matemática](note/Vertices14.md) explica cómo se obtiene la reducción y qué falta.
+
+La cadena verificada es
+
+$$
+\mathrm{Vertices14}\Rightarrow\mathrm{Upper14}\Rightarrow\mathrm{Goal13}
+\Rightarrow\mathrm{CoversLayouts}(\mathrm{rows})\Rightarrow\omega(Q)\ge10.
+$$
+
+**Falta probar la primera premisa.** El [tipo completo en Lean](logs/Vertices14.log) conserva el argumento explícito de tipo `Vertices14`. También hay una vía sin tablas en [Direct14.lean](Lean/Direct14.lean), con su propia premisa abierta.
+
+| Comprobación | Resultado |
+|---|---|
+| [Reducción de alturas](Lean/Compact14.lean) | Basta la caja $(21,14,12,9,9,8,7,7,7)$ con margen medio superior a $1/703125000$. La cota de la cola se comprobó en el kernel. |
+| [Reservas](Lean/All14.lean) y [holgura](Lean/RowGap14.lean) | 282 660 denominadores reconstruidos y comparaciones de costes, con diferencia mínima de $187/10^9$ tras normalizar. |
+| [Selección condicionada](Lean/Choose14.lean) | Una fila coincidente para cada clave de las 1 903 certificadas, dadas las marcas correspondientes. |
+| [Separación de vértices](Lean/Fifty14.lean) | Para una configuración fija bastan 50 valores para reconstruir 140 costes exactos antes del redondeo y de los máximos. |
+
+## Restricción incondicional de la revisión 13
+
+El resultado anterior impone una condición necesaria para cualquier excepción, sin tope en los exponentes de los módulos. Ordenamos crecientemente los primos de $Q$ y completamos con ceros las coordenadas ausentes. Si hay a lo sumo nueve primos, deben existir cuatro módulos distintos cuyos últimos siete exponentes coincidan, con al menos uno positivo. Cada uno de los cuatro tiene su vector completo de exponentes acotado coordenada a coordenada por $(6,4,3,2,2,2,2,2,2)$.
 
 En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** puntos son libres y tienen cuatro etiquetas activas con igual cofactor. Las cuatro pueden variar entre puntos. La demostración completa de esta restricción se encuentra en [Collision13.lean](Lean/Collision13.lean), en los teoremas `forced_short` y `forced_moduli`. El ejemplo de [Example13.lean](Lean/Example13.lean) demuestra que incluso el 100 % de coincidencias es compatible con dejar palabras sin cubrir. El [suplemento matemático](note/Margen13.md) explica la prueba y sus límites.
 
@@ -19,9 +39,7 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-La nueva ruta de [Full13.lean](Lean/Full13.lean) prueba `Goal13 → CoversLayouts rows`. La definición exacta de `Goal13` pide una cota inferior uniforme para el margen medio sobre las posibles asignaciones de residuos en la caja fina. [Numeric13.lean](Lean/Numeric13.lean) prueba que el error del recorte es menor que $2\cdot10^{-13}$. Sigue pendiente demostrar que el margen supera ese número para todas las asignaciones. Esta condición suficiente utiliza 33 963 209 279 vectores de exponentes y su enumeración directa es impracticable.
-
-La vía anterior usa una estimación espacial y tablas externas mucho más pequeñas. El PDF y los cálculos de `exact/` presentan esa propuesta para auditoría. Las comparaciones entre enteros en Lean no certifican la aplicación universal de esas tablas a las disposiciones geométricas.
+Se debe demostrar que para cada asignación de residuos existe una regla común que acote los costes en todos los vértices. Los dos casos se especifican en [Vertices14.lean](Lean/Vertices14.lean). La comprobación de las reservas y de las desigualdades numéricas almacenadas deja abierta la justificación universal de las cotas superiores. El cálculo externo es una propuesta para auditar.
 
 ## Reproducción
 
@@ -76,7 +94,7 @@ Se compiló localmente por grupos con Mathlib ya disponible en LEAN_PATH. Se reu
 
 Para repetir las declaraciones locales en un único entorno después de compilar, ejecutar desde `Lean/` la orden `lake env bash ../checks/replay.sh`. El verificador [Replay.lean](checks/Replay.lean) importa las dependencias externas y usa la API de LeanChecker con nivel de confianza cero. Si dos módulos generan el mismo teorema auxiliar se exige igualdad de tipos y parámetros de universo y se vuelve a verificar cada prueba con un nombre distinto. Se rechazan axiomas locales y dependencias directas de `sorryAx`, `Lean.trustCompiler`, `Lean.ofReduceBool` y `Lean.ofReduceNat`. Se excluyen las declaraciones parciales o inseguras del recuento de declaraciones seguras. Los archivos de prueba no importan el verificador.
 
-El [registro de la comprobación conjunta](logs/replay13.log) incluye los 75 módulos del argumento principal y 2 228 declaraciones seguras. [Example13.lean](Lean/Example13.lean) se añadió después y se comprobó por separado con [LeanChecker](logs/example_replay.log). En total se han compilado y vuelto a verificar 76 módulos. El script actual los incluye todos. Los teoremas principales sólo usan los axiomas estándar `propext`, `Classical.choice` y `Quot.sound`. Esto no elimina las premisas visibles de un enunciado condicional. [Full13.log](logs/Full13.log) muestra tanto los axiomas como el tipo completo de `rank_ten_of_full`, incluido su argumento `test : Goal13`.
+La verificación local cubrió 128 módulos distintos en tres tandas. Los registros de [93 módulos](logs/replay14.log), [23 módulos](logs/extra14.log) y [14 módulos](logs/last14.log) incluyen `Tail12` en las tres. Después de compilar, se pueden repetir en ese orden desde `Lean/` con `lake env bash ../checks/batches14.sh`. Cada tanda usa las dependencias compiladas de las anteriores. [check_logs14.py](checks/check_logs14.py) comprueba la cobertura de los registros. La revisión local reutilizó las dependencias ya instaladas. Las únicas dependencias axiomáticas comunicadas para los teoremas finales son `propext`, `Classical.choice` y `Quot.sound`.
 
 ## Cómo leer los certificados
 
@@ -96,9 +114,9 @@ Los archivos de tablas JSONL contienen por fila una clave, un vector de 140 cost
 
 ## Estado de la ruta de tablas externas
 
-1. [Geometria13.md](note/Geometria13.md) y [Invariancia13.md](note/Invariancia13.md) describen la construcción geométrica, los cargos de las franjas y la eliminación exacta de etiquetas con peso cero. Queda por conectar las marcas y los pesos reales con el recorrido de las claves iniciales.
-2. [Analytic13.md](note/Analytic13.md) detalla la normalización. Quedan la agrupación de la parte variable en 41 perfiles, la interpolación y las dos maximizaciones espaciales para acotar los costes exportados.
-3. [Reserva13.md](note/Reserva13.md) distingue la asignación terminal y las proyecciones del control externo de las 1 900 filas ordinarias. El control de Python comprueba 280 980 reservas condicionadas. Las doce filas del primer filtro usan otra agrupación. La suma total de 282 660 comparaciones incluye ese primer filtro.
+1. [Geometria14.md](note/Geometria14.md) describe la mezcla y la identidad de reserva. [Marcas14.md](note/Marcas14.md) describe la codificación de las posiciones principales por cofactor.
+2. [Vertices14.md](note/Vertices14.md) explica el reordenamiento, la cota de la factura marginal y los dos criterios suficientes. [Slots14.lean](Lean/Slots14.lean) prueba la unicidad del cofactor de las etiquetas activas en una posición de la recursión.
+3. Los generadores [reserve14.py](exact/reserve14.py) y [early14.py](exact/early14.py) se comprueban en el control rápido. [Reserva13.md](note/Reserva13.md) describe el estado histórico anterior a la verificación de las filas ordinarias en Lean.
 
 ## Archivos
 

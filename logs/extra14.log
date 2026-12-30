@@ -1,0 +1,69 @@
+Read Tail12 (23 constants)
+Read EarlyData14 (2 constants)
+Read Early14 (33 constants)
+Read Hard14 (15 constants)
+Read All14 (18 constants)
+Read Table14 (22 constants)
+Read Attach14 (4 constants)
+Read Choose14 (3 constants)
+Read Separate14 (3 constants)
+Read Marks14 (56 constants)
+Read Load14 (19 constants)
+Read Power14 (24 constants)
+Read Lifting14 (4 constants)
+Read Compact14 (12 constants)
+Read Conditioned14 (6 constants)
+Replay repeated theorem OddCoverClip.layer.eq_1 also as Layers14.OddCoverClip.layer.eq_1
+Read Layers14 (6 constants)
+Read Rearrange14 (8 constants)
+Read Floor14 (18 constants)
+Read Interpolate14 (3 constants)
+Read First14 (12 constants)
+Read Upper14 (10 constants)
+Read Tensor14 (3 constants)
+Read Cell14 (15 constants)
+External direct imports 13
+Checked 318 safe declarations in the kernel environment
+Kernel checked OddCoverAudit.rank_ten_of_realization
+Kernel checked OddCoverAudit.strict
+Kernel checked OddCoverTail.tail12
+Kernel checked OddCoverShape.free_in_window
+Kernel checked OddCoverAnalytic.normalize_bound
+Kernel checked OddCoverCheckpoint.exact_layouts
+Kernel checked OddCoverTerminal.assignment
+Kernel checked OddCoverTerminal.projection
+Kernel checked OddCoverCheckpoint.pressure
+Kernel checked OddCoverMixed.explicit7_restrict
+Kernel checked OddCoverTriple.transfer
+Kernel checked OddCoverAnalytic.discarded_le
+Kernel checked OddCoverMargin.integrated_loss
+Kernel checked OddCoverMargin.lift_test
+Kernel checked OddCoverMargin.covers_of_finite
+Kernel checked OddCoverMargin.rank_ten_of_finite
+Kernel checked OddCoverShape.quarter
+Kernel checked OddCoverMargin.short_bound
+Kernel checked OddCoverMargin.fine_bound
+Kernel checked OddCoverMargin.forced_short
+Kernel checked OddCoverMargin.forced_moduli
+Kernel checked OddCoverMargin.rank_ten_without_four
+Kernel checked OddCoverMargin.margin_mono
+Kernel checked OddCoverMargin.full_iff
+Kernel checked OddCoverMargin.layouts_of_full
+Kernel checked OddCoverMargin.rank_ten_of_full
+Kernel checked OddCoverGap.uniform
+Kernel checked OddCoverQuantitative.aggregate_gap
+Kernel checked OddCoverQuantitative.goal_of_spatial
+Kernel checked OddCoverShape.region_geometry
+Kernel checked OddCoverShape.Region.reserve_eq
+Kernel checked OddCoverReserve.ordinary_assignment
+Kernel checked OddCoverShape.Region.over_budget
+Kernel checked OddCoverShape.obstruction14
+Kernel checked OddCoverShape.goal_of_upper
+Kernel checked OddCoverShape.layouts_of_upper
+Kernel checked OddCoverShape.rank_ten_of_upper
+Kernel checked OddCoverReserve.all_reserves
+Kernel checked OddCoverShape.power_marks
+Kernel checked OddCoverMargin.enlarge
+Kernel checked OddCoverMargin.compact14_bound
+Kernel checked OddCoverShape.tensor
+PASS LeanChecker replay of 23 modules

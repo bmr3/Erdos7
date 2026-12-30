@@ -1,0 +1,30 @@
+RowGap14.lean:30:31: warning: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [EarlyRows12.data, L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵ ̵Early_part0, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RowGap14.lean:30:61: warning: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [EarlyRows12.data, List.all_append, Early_part0,̵ ̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RowGap14.lean:34:36: warning: This simp argument is unused:
+  List.all_append
+
+Hint: Omit it from the simp argument list.
+  simp only [ProjectionRows12.data, L̵i̵s̵t̵.̵a̵l̵l̵_̵a̵p̵p̵e̵n̵d̵,̵ ̵Projection_part0, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RowGap14.lean:34:71: warning: This simp argument is unused:
+  Bool.and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [ProjectionRows12.data, List.all_append, Projection_part0,̵ ̵B̵o̵o̵l̵.̵a̵n̵d̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OddCoverGap.all_digits' depends on axioms: [propext]
+'OddCoverGap.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

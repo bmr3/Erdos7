@@ -1,0 +1,2 @@
+'OddCoverQuantitative.Spatial.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverQuantitative.goal_of_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]

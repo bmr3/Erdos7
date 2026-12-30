@@ -1,0 +1,5 @@
+'OddCoverShape.Region.direct_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.goal_of_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.rank_ten_of_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverShape.rank_ten_of_direct (h : OddCoverShape.Direct14) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

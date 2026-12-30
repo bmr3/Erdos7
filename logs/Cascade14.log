@@ -1,0 +1,3 @@
+'OddCoverShape.entry_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.marginal_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.price_dom' depends on axioms: [propext, Classical.choice, Quot.sound]

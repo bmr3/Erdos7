@@ -1,0 +1,6 @@
+'OddCoverShape.upper_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.goal_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.layouts_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.rank_ten_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverShape.rank_ten_of_vertices (h : OddCoverShape.Vertices14) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card

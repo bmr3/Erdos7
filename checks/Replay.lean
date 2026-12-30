@@ -67,7 +67,25 @@ unsafe def main (args : List String) : IO Unit := do
       `OddCoverShape.quarter,`OddCoverMargin.short_bound,`OddCoverMargin.fine_bound,
       `OddCoverMargin.forced_short,`OddCoverMargin.forced_moduli,`OddCoverMargin.rank_ten_without_four,
       `OddCoverMargin.margin_mono,`OddCoverMargin.full_iff,`OddCoverMargin.layouts_of_full,
-      `OddCoverMargin.rank_ten_of_full] do
+      `OddCoverMargin.rank_ten_of_full,
+      `OddCoverGap.uniform,`OddCoverQuantitative.aggregate_gap,`OddCoverQuantitative.goal_of_spatial,
+      `OddCoverShape.region_geometry,`OddCoverShape.Region.reserve_eq,`OddCoverReserve.ordinary_assignment] do
     if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
     IO.println s!"Kernel checked {n}"
+  if files.contains `Upper14 then
+    for n in [`OddCoverShape.Region.over_budget,`OddCoverShape.obstruction14,
+        `OddCoverShape.goal_of_upper,`OddCoverShape.layouts_of_upper,`OddCoverShape.rank_ten_of_upper,
+        `OddCoverReserve.all_reserves,`OddCoverShape.power_marks,`OddCoverMargin.enlarge,
+        `OddCoverMargin.compact14_bound,`OddCoverShape.tensor] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
+  if files.contains `Direct14 then
+    for n in [`OddCoverShape.Region.first_term_bound,`OddCoverShape.Slots.unique,
+        `OddCoverShape.price_dom,`OddCoverShape.Region.bill_le_vertices,
+        `OddCoverShape.Region.vertex_eq,`OddCoverShape.Site.separate_vertex,
+        `OddCoverShape.upper_of_vertices,`OddCoverShape.goal_of_vertices,
+        `OddCoverShape.layouts_of_vertices,`OddCoverShape.rank_ten_of_vertices,
+        `OddCoverShape.goal_of_direct,`OddCoverShape.rank_ten_of_direct] do
+      if (checked.toKernelEnv.find? n).isNone then throw <| IO.userError s!"Missing {n}"
+      IO.println s!"Kernel checked {n}"
   IO.println s!"PASS LeanChecker replay of {files.length} modules"

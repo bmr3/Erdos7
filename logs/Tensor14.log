@@ -1,0 +1,1 @@
+'OddCoverShape.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]

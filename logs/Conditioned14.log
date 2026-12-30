@@ -1,0 +1,3 @@
+'OddCoverShape.Region.coeff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.Region.table_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.Region.of_paid' depends on axioms: [propext, Classical.choice, Quot.sound]

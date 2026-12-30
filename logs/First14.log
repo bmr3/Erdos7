@@ -1,0 +1,2 @@
+'OddCoverShape.Region.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.Region.of_first' depends on axioms: [propext, Classical.choice, Quot.sound]

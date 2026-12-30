@@ -1,0 +1,7 @@
+'OddCoverShape.Region.over_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.obstruction14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.goal_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.layouts_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverShape.rank_ten_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverShape.rank_ten_of_upper (hu : OddCoverShape.Upper14) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ}
+  (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
