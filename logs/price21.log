@@ -1,0 +1,7 @@
+Read Wide21 (70 constants)
+Read PriceData21 (9 constants)
+Read PriceBasis21 (20 constants)
+Read Price21 (49 constants)
+External direct imports 5
+Checked 148 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules

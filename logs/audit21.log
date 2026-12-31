@@ -1,0 +1,158 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+OddCoverSum21.final_sum : OddCoverClosure20.SumTest OddCoverSum21.low OddCoverSum21.high OddCoverSum21.budget
+OddCoverSum21.initial_high (g : ℕ) (hg : g ∈ OddCoverPacked.groups17) (p : OddCoverShape.Places) :
+  OddCoverCoarse.rawPeak (OddCoverGroups.frame16 (g / 560)) 12 9 (OddCoverInteger.firstPrice true OddCoverSummary.mainW)
+      p ≤
+    OddCoverSum21.high g p
+OddCoverBatch21.layer_exact {r : OddCoverSlots.Profile15} {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.plans19 r) (b : Fin 2)
+  (p : OddCoverShape.Places) (u v : ℕ) (hu : u < 11) (hv : v < 8) :
+  OddCoverAxes.freeLayer20 (OddCoverGroups.frame16 (g / 560)) (OddCoverRows19.terms g r) b (1 + u) (v + 1) p =
+    OddCoverBatch21.slot (OddCoverBatch21.level (OddCoverBatch21.optimum g w b) u v) (OddCoverBatch21.tag r)
+OddCoverBatch21.tail_exact {r : OddCoverSlots.Profile15} {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.plans19 r)
+  (b : Fin 2) :
+  (OddCoverAxes.cut 1 11 8 (OddCoverFree21.reachLayer r g w b)).tail =
+    OddCoverBatch21.slot (OddCoverBatch21.result g ↑b) (OddCoverBatch21.tag r)
+OddCoverBatch21.row_layer_exact {r : OddCoverSlots.Profile15} {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.plans19 r)
+  (b : Fin 2) (x : OddCoverShape.Row) (v : ℕ) (hv : v < 8) :
+  OddCoverFree21.reachLayer r g w b 0 (v + 1) (x, 0, 0) =
+    OddCoverBatch21.slot (OddCoverBatch21.rowLevel (OddCoverBatch21.rowOpt g b) (↑x) v) (OddCoverBatch21.tag r)
+OddCoverBatch21.rows_exact {r : OddCoverSlots.Profile15} {g w : ℕ} (hw : (g, w) ∈ OddCoverRows18.plans19 r) (b : Fin 2)
+  (x : OddCoverShape.Row) :
+  (OddCoverAxes.cut 1 11 8 (OddCoverFree21.reachLayer r g w b)).rows x =
+    OddCoverBatch21.slot (OddCoverBatch21.rowResult g ↑b ↑x) (OddCoverBatch21.tag r)
+OddCoverBatch21.columns_iff (A : OddCoverClosure20.Budget) : OddCoverClosure20.Separate A ↔ OddCoverBatch21.Columns A
+OddCoverBatch21.Example21.needs_common :
+  (OddCoverBatch21.Example21.r, 2559, OddCoverBatch21.Example21.p) ∈ OddCoverPacked.selected20 ∧
+    OddCoverSum21.budget OddCoverBatch21.Example21.r 2559 OddCoverBatch21.Example21.p + 67538716 ≤
+      (OddCoverAxes.cut 1 11 8
+            (OddCoverPacked.keptLayer20 OddCoverBits20.retain20 OddCoverBatch21.Example21.r 2559
+              OddCoverBatch21.Example21.w 1)).eval
+        OddCoverBatch21.Example21.p
+OddCoverTails21.all_tails (g : ℕ) (hg : g ∈ OddCoverPacked.groups17) :
+  (OddCoverCorners21.pieces g).tail ≤ OddCoverCorners21.endCap g
+OddCoverTails21.reduced_edges
+  (hr :
+    ∀ g ∈ OddCoverPacked.groups17, ∀ (x : Fin 5), (OddCoverCorners21.pieces g).rows x ≤ OddCoverCorners21.rowCap g x)
+  (hc :
+    ∀ g ∈ OddCoverPacked.groups17,
+      ∀ (y : Fin 4 × Fin 7), (OddCoverCorners21.pieces g).cols y ≤ OddCoverCorners21.colCap g y) :
+  OddCoverLow20.Reduced OddCoverSum21.low
+OddCoverFree21.zero_count : OddCoverFree21.tally21 OddCoverFree21.zeroOnly = 43290540
+OddCoverPrefix21.Corner.corner_bound {a : OddCoverVectors.Entry} (ha : a ∈ OddCoverVectors.vectorMiddle)
+  (p : OddCoverAxes.Cube) :
+  (OddCoverPrefix21.split (OddCoverPrefix21.site a) (OddCoverPrefix21.tariff a) (OddCoverVectors.markOf a)).corners p ≤
+    OddCoverPrefix21.Corner.charge a p
+OddCoverClosure21.initial_sound (h : OddCoverClosure21.Initial21) : OddCoverPacked.Costs20 OddCoverPacked.proposed20
+OddCoverClosure21.later_sound (h : OddCoverClosure21.Later21) : OddCoverDirect20.Later20
+OddCoverClosure21.layouts21 (h : OddCoverClosure21.Initial21) (k : OddCoverClosure21.Later21) :
+  OddCoverMixed.CoversLayouts OddCoverAudit.rows
+OddCoverClosure21.rank_ten21 (h : OddCoverClosure21.Initial21) (k : OddCoverClosure21.Later21) {L : ℕ} {a : Fin L → ℤ}
+  {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+structure OddCoverClosure21.Initial21 : Prop
+number of parameters: 0
+fields:
+  OddCoverClosure21.Initial21.lowRows : ∀ g ∈ OddCoverPacked.groups17,
+      ∀ (x : Fin 5), (OddCoverCorners21.pieces g).rows x ≤ OddCoverCorners21.rowCap g x
+  OddCoverClosure21.Initial21.lowCols : ∀ g ∈ OddCoverPacked.groups17,
+      ∀ (y : Fin 4 × Fin 7), (OddCoverCorners21.pieces g).cols y ≤ OddCoverCorners21.colCap g y
+  OddCoverClosure21.Initial21.common : OddCoverClosure20.Common OddCoverSum21.budget
+  OddCoverClosure21.Initial21.columns : OddCoverBatch21.Columns OddCoverSum21.budget
+constructor:
+  OddCoverClosure21.Initial21.mk
+    (lowRows :
+      ∀ g ∈ OddCoverPacked.groups17, ∀ (x : Fin 5), (OddCoverCorners21.pieces g).rows x ≤ OddCoverCorners21.rowCap g x)
+    (lowCols :
+      ∀ g ∈ OddCoverPacked.groups17,
+        ∀ (y : Fin 4 × Fin 7), (OddCoverCorners21.pieces g).cols y ≤ OddCoverCorners21.colCap g y)
+    (common : OddCoverClosure20.Common OddCoverSum21.budget) (columns : OddCoverBatch21.Columns OddCoverSum21.budget) :
+    OddCoverClosure21.Initial21
+structure OddCoverClosure21.Later21 : Prop
+number of parameters: 0
+fields:
+  OddCoverClosure21.Later21.middle : OddCoverPrefix21.Corner.Remaining21
+  OddCoverClosure21.Later21.ordinary : ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+      (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverDirect20.Reduced a e
+  OddCoverClosure21.Later21.secondary : OddCoverVectors.GroupedCaps18
+constructor:
+  OddCoverClosure21.Later21.mk (middle : OddCoverPrefix21.Corner.Remaining21)
+    (ordinary :
+      ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+        (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverDirect20.Reduced a e)
+    (secondary : OddCoverVectors.GroupedCaps18) : OddCoverClosure21.Later21
+def OddCoverBatch21.Columns : OddCoverClosure20.Budget → Prop :=
+fun A =>
+  ∀ (r : OddCoverSlots.Profile15),
+    ∀ z ∈ OddCoverRows18.plans19 r,
+      ∀ x ∈ OddCoverRows18.leaders19 z.1,
+        ∀ y ∈ OddCoverCols20.ys z.1,
+          (r, z.1, x, y) ∉ OddCoverPacked.selected20 →
+            ∀ (b : Fin 2), OddCoverBatch21.lastColumn r z.1 z.2 b (x, y) ≤ A r z.1 (x, y)
+def OddCoverBatch21.lastColumn : OddCoverSlots.Profile15 → ℕ → ℕ → Fin 2 → OddCoverShape.Places → ℕ :=
+fun r g w b p =>
+  have S := OddCoverAxes.cut 1 11 8 (OddCoverFree21.reachLayer r g w b);
+  S.corners p + OddCoverBatch21.slot (OddCoverBatch21.rowResult g ↑b ↑p.1) (OddCoverBatch21.tag r) +
+    (S.cols p.2 + OddCoverBatch21.slot (OddCoverBatch21.result g ↑b) (OddCoverBatch21.tag r))
+def OddCoverClosure20.Common : OddCoverClosure20.Budget → Prop :=
+fun B =>
+  ∀ z ∈ OddCoverBits20.jobs,
+    (OddCoverRows18.cache19 z.fst.1 z.fst.2.1 z.snd).eval z.fst.2.2 ≤ B z.fst.1 z.fst.2.1 z.fst.2.2
+'OddCoverBatch21.Example21.needs_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.columns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.combine_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.layer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.ledger_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.level_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.mapped' depends on axioms: [propext, Quot.sound]
+'OddCoverBatch21.offer_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.offer_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.plain' depends on axioms: [propext, Quot.sound]
+'OddCoverBatch21.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.rowMapped' depends on axioms: [propext, Quot.sound]
+'OddCoverBatch21.rowPlain' depends on axioms: [propext, Quot.sound]
+'OddCoverBatch21.rowScore_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.row_layer_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.row_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.row_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.row_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.rows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.score_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.slot_laneMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBatch21.tail_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure21.initial_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure21.later_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure21.layouts21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure21.rank_ten21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCorners21.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCorners21.corner_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCorners21.corner_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCorners21.lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCorners21.reduced_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverFree21.layer_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverFree21.route' depends on axioms: [propext, Quot.sound]
+'OddCoverFree21.savings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverFree21.separate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverFree21.zero_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.Corner.corner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.Corner.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.Corner.words_ok' depends on axioms: [propext, Quot.sound]
+'OddCoverPrefix21.High.entries_ok' depends on axioms: [propext, Quot.sound]
+'OddCoverPrefix21.High.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.High.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.all_middle_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.geometry' depends on axioms: [propext, Quot.sound]
+'OddCoverPrefix21.middle_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPrefix21.totals_ok' depends on axioms: [propext, Quot.sound]
+'OddCoverSum21.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSum21.final_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSum21.high_eq' depends on axioms: [propext, Quot.sound]
+'OddCoverSum21.initial_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSum21.sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSum21.tasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTails21.all_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTails21.reduced_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS source scan and 59 transitive axiom reports

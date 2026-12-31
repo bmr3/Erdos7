@@ -2,6 +2,14 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 21 · Cierre de las 96 capas con profundidad vertical positiva
+
+El kernel verifica los máximos independientes para las **88 capas interiores y las 8 de fila** de cada continuación inicial. Se conservan las dos ramas y el redondeo individual de cada capa. [RowClose21](Lean/RowClose21.lean) demuestra que basta comprobar las **12 capas con $v=0$** contra el saldo del presupuesto. La [suma final](Lean/FinalSum21.lean) de los presupuestos está probada para los 504 grupos y sus 140 vértices.
+
+[NeedCommon21](Lean/NeedCommon21.lean) da una razón concreta para mantener la selección de marcas comunes. En el grupo 2559, vértice 50 y rama 1, la relajación independiente rebasa el presupuesto por al menos **67 538 716** unidades. El [control externo](logs/reproduce21.log) verificó las 878 094 comparaciones restantes de la parte independiente y las 200 262 de marca común. Estas desigualdades aún requieren certificados en Lean.
+
+El [balance matemático](note/Cierre21.md) y la [auditoría de tipos y axiomas](logs/audit21.log) identifican las premisas que conserva el [teorema de rango](Lean/Closure21.lean).
+
 ## Revisión 20 · Máximos por capa y presupuestos de mezcla
 
 El kernel certifica las **5 402 040 desigualdades de mezcla** de los nuevos techos en [Flexible20](Lean/Flexible20.lean). Para obtener las cotas de continuación se puede mantener solo la rama común entre capas, salvo en **a lo sumo 2 808 de las 441 855 posiciones**. Los demás datos de la marca pueden variar por capa. [Reduced20](Lean/Reduced20.lean) prueba que esta relajación es suficiente si se pagan los costes resultantes.
@@ -117,31 +125,33 @@ En la tabla comprimida y recortada a esa caja, al menos **59 521 de 455 625** pu
 
 ## Qué falta para el teorema global
 
-El [teorema de rango de la revisión 20](Lean/Closure20.lean) usa dos premisas.
+El [teorema de rango de la revisión 21](Lean/Closure21.lean) conserva dos premisas.
 
 $$
-(\mathrm{Costs20}(\mathrm{proposed20})\land\mathrm{Later20})
-\Rightarrow\mathrm{Primary15}\Rightarrow\mathrm{Direct14}
+(\mathrm{Initial21}\land\mathrm{Later21})
+\Rightarrow (\mathrm{Costs20}(\mathrm{proposed20})\land\mathrm{Later20})
+\Rightarrow \mathrm{Primary15}\Rightarrow\mathrm{Direct14}
 \Rightarrow\mathrm{Goal13}\Rightarrow\mathrm{CoversLayouts}(\mathrm{rows})
 \Rightarrow \omega(Q)\ge10.
 $$
 
-1. La [primera premisa](Lean/Reduced20.lean) compara las sumas de costes con los techos en 504 grupos y 140 vértices por grupo. Queda pagar la tarifa baja, las continuaciones y la suma final. La tarifa alta ya admite la cota de [SharpHigh18](Lean/SharpHigh18.lean).
-2. La [segunda premisa](Lean/DirectCount20.lean) exige verificar 21 000 costes intermedios, 253 988 ordinarios y las cotas agrupadas de 199 920 posiciones secundarias. La reducción de filas preserva el mínimo de los presupuestos de cada clase.
+1. En la primera premisa quedan 2 520 cotas de fila y 14 112 de columna de la tarifa baja, las comparaciones de marca común y las capas independientes de profundidad vertical cero. Las tarifas altas iniciales, la suma de presupuestos, las esquinas y los interiores bajos ya tienen prueba.
+2. La segunda premisa exige 21 000 comparaciones intermedias, 253 988 ordinarias y 199 920 posiciones secundarias. En las intermedias se han certificado los interiores de ambas tarifas centrales y las esquinas de la baja. Queda comparar las cuentas completas.
 
 ## Reproducción
 
-Las revisiones 18, 19 y 20 reutilizan los datos de la 17. Desde la raíz se pueden reconstruir los controles externos y compilar los módulos con los siguientes comandos.
+Las revisiones 18 a 21 reutilizan los datos de la 17. Desde la raíz se pueden reconstruir los controles externos y compilar los módulos con los siguientes comandos.
 
 ```sh
 bash checks/reproduce18.sh
 bash checks/reproduce19.sh
 bash checks/reproduce20.sh
+bash checks/reproduce21.sh
 cd Lean
 lake env bash check_all.sh
 ```
 
-Con los módulos ya compilados, `lake env bash ../checks/batches20.sh` desde `Lean` repite la verificación de los módulos nuevos. Para ver solo las firmas y axiomas usar `lake env bash ../checks/audit20.sh`. Los scripts correspondientes de la revisión anterior son `batches19.sh` y `audit19.sh`.
+Con los módulos ya compilados, `lake env bash ../checks/batches21.sh` desde `Lean` repite la verificación de los módulos nuevos. Para ver solo las firmas y axiomas usar `lake env bash ../checks/audit21.sh`. Los scripts correspondientes de la revisión anterior son `batches20.sh` y `audit20.sh`.
 
 La [regeneración de la revisión 17](logs/reproduce17.log) pasó desde una copia separada de las fuentes. La [comprobación del módulo final](logs/entry17.log) incluye los nombres de los teoremas principales. La revisión 17 añade tres órdenes. La reconstrucción externa requiere las dependencias del apartado 1. Las otras dos usan las compilaciones del apartado 2.
 

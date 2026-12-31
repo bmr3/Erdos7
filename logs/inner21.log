@@ -1,0 +1,23 @@
+Read Inner01Data21 (4 constants)
+Read Inner02Data21 (4 constants)
+Read Inner03Data21 (4 constants)
+Read Inner04Data21 (4 constants)
+Read Inner05Data21 (4 constants)
+Read Inner06Data21 (4 constants)
+Read Inner07Data21 (4 constants)
+Read Inner08Data21 (4 constants)
+Read Inner09Data21 (4 constants)
+Read Inner10Data21 (4 constants)
+Read Inner11Data21 (4 constants)
+Read Inner12Data21 (4 constants)
+Read Offers21 (1 constants)
+Read Result21 (1 constants)
+Read Inner21 (20 constants)
+Read CheckOffer21 (36 constants)
+Replay repeated theorem OddCoverBatch21.block.eq_1 also as Round21.OddCoverBatch21.block.eq_1
+Read Round21 (28 constants)
+Read MaxWord21 (16 constants)
+Read MatchInner21 (34 constants)
+External direct imports 5
+Checked 184 safe declarations in the kernel environment
+PASS LeanChecker replay of 19 modules

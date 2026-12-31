@@ -1,0 +1,6 @@
+Read BankData21 (25 constants)
+Read LedgerTest21 (34 constants)
+Read FinalSum21 (49 constants)
+External direct imports 5
+Checked 108 safe declarations in the kernel environment
+PASS LeanChecker replay of 3 modules

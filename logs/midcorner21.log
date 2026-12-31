@@ -1,0 +1,13 @@
+Read MiddleCorner21 (7 constants)
+Read MiddleCornerData21 (42 constants)
+Read MiddlePart0Check21 (14 constants)
+Read MiddlePart1Check21 (14 constants)
+Read MiddlePart2Check21 (14 constants)
+Read MiddlePart3Check21 (14 constants)
+Read MiddlePart4Check21 (14 constants)
+Read MiddlePart5Check21 (14 constants)
+Read MiddleParts21 (3 constants)
+Read MiddleCornerProof21 (26 constants)
+External direct imports 3
+Checked 162 safe declarations in the kernel environment
+PASS LeanChecker replay of 10 modules

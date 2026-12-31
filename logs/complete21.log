@@ -1,0 +1,7 @@
+Read RowRunStep21 (5 constants)
+Read RowClose21 (4 constants)
+Read NeedCommon21 (54 constants)
+Read Closure21 (23 constants)
+External direct imports 12
+Checked 86 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules

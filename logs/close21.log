@@ -1,0 +1,7 @@
+Read RunInner21 (3 constants)
+Read TailInner21 (16 constants)
+Read PriceTag21 (11 constants)
+Read HighSum21 (3 constants)
+External direct imports 10
+Checked 33 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules

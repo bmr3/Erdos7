@@ -1,0 +1,8 @@
+Read TailData21 (26 constants)
+Read TailCalc21 (34 constants)
+Read TailChecks21 (47 constants)
+Read TailBound21 (26 constants)
+Read TailClose21 (16 constants)
+External direct imports 5
+Checked 149 safe declarations in the kernel environment
+PASS LeanChecker replay of 5 modules

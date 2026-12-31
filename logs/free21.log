@@ -1,0 +1,7 @@
+Read FreeData21 (8 constants)
+Read FreeRun21 (6 constants)
+Read Free21 (13 constants)
+Read FreeCount21 (32 constants)
+External direct imports 3
+Checked 59 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules

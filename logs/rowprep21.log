@@ -1,0 +1,15 @@
+Read RowData21 (51 constants)
+Read RowOffer21 (42 constants)
+Read RowValues0Data21 (54 constants)
+Read RowValues1Data21 (54 constants)
+Read RowValues2Data21 (54 constants)
+Read RowValues3Data21 (51 constants)
+Read RowResult21 (1 constants)
+Read RowEval21 (12 constants)
+Read RowTests21 (3 constants)
+Read RowMatch21 (31 constants)
+Read RowReach21 (2 constants)
+Read RowExact21 (7 constants)
+External direct imports 5
+Checked 362 safe declarations in the kernel environment
+PASS LeanChecker replay of 12 modules

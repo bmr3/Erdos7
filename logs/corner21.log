@@ -1,0 +1,8 @@
+Read CornerData21 (2 constants)
+Read CornerScan21 (40 constants)
+Read CornerGeometry21 (31 constants)
+Read CornerFields21 (27 constants)
+Read LowEdges21 (16 constants)
+External direct imports 4
+Checked 116 safe declarations in the kernel environment
+PASS LeanChecker replay of 5 modules

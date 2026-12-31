@@ -68,7 +68,22 @@ for mod in AxisMax17 Packed17 EarlyData14 Word12 Fraction17 ResCore17 \
     Matrix20 MatrixData20 MatrixRun20 Trace20 Toll20 ColKinds20 Window20 DirectMove20 \
     Ceilings20 CashA20 CashB20 CashC20 CashD20 Selection20 SparseSelection20 Uncoupled20 Flexible20 \
     DirectRows20 DirectCount20 Low20 Join20 Local20 Routes20 ColOrbit20 ColTables20 \
-    ColCount20 Reduced20 Closure20 Common20 Compare20 Charges20 Tasks20; do
+    ColCount20 Reduced20 Closure20 Common20 Compare20 Charges20 Tasks20 \
+    BankData21 Wide21 Inner01Data21 Inner02Data21 Inner03Data21 Inner04Data21 \
+    Inner05Data21 Inner06Data21 Inner07Data21 Inner08Data21 Inner09Data21 Inner10Data21 \
+    Inner11Data21 Inner12Data21 Offers21 Result21 Inner21 PriceData21 \
+    PriceBasis21 Price21 CheckOffer21 LedgerTest21 FinalSum21 HighSum21 \
+    TailData21 TailCalc21 CornerData21 Interior21 CornerScan21 InteriorProof21 \
+    CornerGeometry21 CornerFields21 LowEdges21 InteriorData21 TailChecks21 TailBound21 \
+    TailClose21 MiddleCorner21 MiddleCornerData21 MiddlePart0Check21 MiddlePart1Check21 MiddlePart2Check21 \
+    MiddlePart3Check21 MiddlePart4Check21 MiddlePart5Check21 MiddleParts21 HighInteriorData21 MiddlePrefix21 \
+    HighInterior21 MiddleCornerProof21 RowData21 Round21 MaxWord21 MatchInner21 \
+    Run0Inner21 Run1Inner21 Run2Inner21 Run3Inner21 RunInner21 FreeData21 \
+    FreeRun21 Free21 TailInner21 RowEval21 RowValues0Data21 RowValues1Data21 \
+    RowValues2Data21 RowValues3Data21 RowResult21 RowTests21 RowOffer21 RowMatch21 \
+    RowReach21 RowExact21 RowRun0Step21 RowRun1Step21 RowRun2Step21 RowRun3Step21 \
+    RowRun4Step21 RowRun5Step21 RowRunStep21 RowClose21 Closure21 FreeCount21 \
+    ColumnSize21 NeedCommon21 PriceTag21; do
     echo "Compiling $mod"
     lean -s 196608 -o "$mod.olean" "$mod.lean"
     leanchecker --verbose "$mod"
@@ -77,4 +92,5 @@ bash ../checks/audit17.sh
 bash ../checks/audit18.sh
 bash ../checks/audit19.sh
 bash ../checks/audit20.sh
-echo "PASS kernel checks. Rank ten still requires Costs20 proposed20 and Later20."
+bash ../checks/audit21.sh
+echo "PASS kernel checks. Rank ten still requires Initial21 and Later21."

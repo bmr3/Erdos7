@@ -1,0 +1,84 @@
+Plan18 [[622102, 107472, 1783012, 306416], [413822, 79584, 1184414, 226688], [32506, 11520, 102718, 36432]]
+Restricted19 [[2860, 1248, 9680, 4224], [2626, 1248, 8888, 4224], [504, 288, 1848, 1056]]
+candidates per slice (corner, row, column, tail) [[16831074, 2916720, 48257484, 8323920], [11204706, 2163744, 32085834, 6171264], [883710, 314496, 2795562, 996336]]
+PASS candidate counts over all representative tables [76329198, 51625548, 4990104]
+PASS data match the proposed masks
+PASS packed price data reproduce all proposed words
+plans 209 marks 3498 independent layer maxima 996336
+PASS 164736 paired entries, maxima 4785487893 18160489008
+Shape 0, 13 signatures
+Shape 1, 20 signatures
+Shape 2, 29 signatures
+Shape 3, 62 signatures
+Shape 4, 57 signatures
+Shape 5, 26 signatures
+PASS BankData21.lean, 504 low tables, 6 high tables, 5661 continuation tables
+0
+1
+2
+3
+4
+5
+PASS CornerData21.lean
+PASS 95 low interiors, 81 high overrides, 12880 high clipped maxima, 29260 middle bills covered by these components
+PASS TailData21.lean
+PASS 29260 middle low corner charges, min 338707531 max 1232318888
+PASS complete replay of 29260 middle costs, 21000 representative comparisons, 21000 tight at replayed cost, 649 vertices improved by clipping
+PASS packed row offers match the proposed data
+PASS 209 plans, 81510 lanes, 652080 maxima
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+Lane is zero-based. Vertex = 28*row + 7*column + block. Mark = 140*branch + vertex.
+Separate tuple: group, lane, ledger tag, vertex, branch, budget, interior, other20
+Common tuple: group, lane, ledger tag, vertex, mark, budget, bill
+row lanes 81510
+interior lanes 16302
+allowance entries reduced 339
+representatives reduced 55
+orbits with different entries 267
+outer maxima 3988020
+row maxima 314496
+v=0 maxima 3673524
+interior maxima 996336
+old outer candidates 67794544
+old interior candidates 8323920
+old v=0 candidates 64877824
+new outer candidates 45323292
+new interior candidates 6171264
+new v=0 candidates 43159548
+Separate 878094
+Separate equal 439047
+Separate negative 0
+Separate remaining 878094
+Separate remaining equal 0
+Separate remaining negative 0
+Columns 878094
+Columns equal 439047
+Columns negative 0
+Separate peak 439047
+Separate peak equal 439047
+Separate peak negative 0
+Selection relaxed deficit 2808
+Selection relaxed deficit equal 0
+Selection relaxed deficit negative 0
+Common nonunique winners 45
+Common 200262
+Common equal 2853
+Common negative 0
+Columns max 409365879 (3161, 0, 2, 50, 0, 1310042352, 197110922, 703565551)
+Columns min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Columns positive 8 (2352, 27, 128, 56, 1, 156721373, 19011886, 137709479)
+Common max 670918126 (3217, 0, 2, 50, 0, 1284203049, 613284923)
+Common min 0 (471, 0, 2, 20, 279, 1146066509, 1146066509)
+Common positive 1 (1257, 4, 6, 55, 243, 297959377, 297959376)
+Selection relaxed deficit max 67538716 (2559, 0, 2, 50, 1, 1094251379, 219283055, 942507040)
+Selection relaxed deficit min 11444 (1535, 18, 40, 11, 1, 61042450, 10757711, 50296183)
+Separate max 409365879 (3161, 0, 2, 50, 0, 1310042352, 197110922, 703565551)
+Separate min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate positive 8 (2352, 27, 128, 56, 1, 156721373, 19011886, 137709479)
+Separate peak max 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate peak min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate remaining max 1128007743 (2800, 0, 2, 0, 0, 1326227153, 198219410, 857178550)
+Separate remaining min 862777 (1120, 38, 139, 67, 1, 1261529, 398752, 862777)
+PASS full 20-layer comparisons and coupled jobs with actual orbit minima
+PASS external controls for revision 21

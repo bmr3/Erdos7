@@ -1,0 +1,9 @@
+Read Interior21 (15 constants)
+Read InteriorData21 (61 constants)
+Read InteriorProof21 (38 constants)
+Read MiddlePrefix21 (23 constants)
+Read HighInteriorData21 (39 constants)
+Read HighInterior21 (38 constants)
+External direct imports 5
+Checked 214 safe declarations in the kernel environment
+PASS LeanChecker replay of 6 modules
