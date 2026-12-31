@@ -1,0 +1,31 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Compiling TriplePrice23
+'OddCoverTriple23.base_table' depends on axioms: [propext]
+'OddCoverTriple23.global_bound' does not depend on any axioms
+PASS TriplePrice23
+Compiling TripleProfiles23
+'OddCoverTriple23.profiles0' depends on axioms: [propext]
+'OddCoverTriple23.profiles340' depends on axioms: [propext]
+PASS TripleProfiles23
+Compiling TripleLocal23
+'OddCoverTriple23.pair_support' does not depend on any axioms
+'OddCoverTriple23.row2_0_0' depends on axioms: [propext]
+'OddCoverTriple23.row3_27_0' depends on axioms: [propext]
+'OddCoverTriple23.row4_27_0' depends on axioms: [propext]
+PASS TripleLocal23
+Compiling TripleAudit23
+'OddCoverTriple23.arithmetic' depends on axioms: [propext]
+PASS TripleAudit23
+replaying TriplePrice23
+PASS replay TriplePrice23
+replaying TripleProfiles23
+PASS replay TripleProfiles23
+replaying TripleLocal23
+PASS replay TripleLocal23
+replaying TripleAudit23
+PASS replay TripleAudit23
+Compiling TripleHeight23
+'OddCoverTriple23.tail_constants' does not depend on any axioms
+'OddCoverTriple23.bounded_costs' does not depend on any axioms
+replaying TripleHeight23
+PASS replay TripleHeight23

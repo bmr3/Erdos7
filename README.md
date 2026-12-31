@@ -2,11 +2,19 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 23 · Ambos bordes bajos y tres cofactores simultáneos
+
+En una [compilación aislada](note/Cierre23.md), Lean 4.28.0 aceptó las **16 632 cotas de fila y columna** de la tarifa baja para los 504 grupos. Los [dos teoremas](Lean/EdgeFinal23.lean) tienen las firmas de los dos primeros campos de Initial21. El [registro de axiomas](logs/edges23.log) indica el alcance del control. Falta recompilar [Closure23](Lean/Closure23.lean) con todas las importaciones del proyecto.
+
+Para las doce capas restantes con $v=0$, una [reducción de los máximos locales](note/Envelope23.md) conserva el incremento máximo de cada candidato en los 39 planos de precio. El recuento externo pasa de 8 504 204 a 764 011 términos del máximo interior. Las sumas iniciales conservan todas sus celdas.
+
+Por otra vía, la [demostración escrita](note/Triple23.md) exige **tres cofactores distintos con al menos cuatro clases activas cada uno** en más de $3/200$ del plano comprimido. En más de $1/100$ del plano se pueden elegir los doce módulos con exponentes a lo sumo $(16,11,8,6,6,5,5,4,4)$ por orden de primo. La familia completa tiene exponentes arbitrarios. La [parte aritmética](note/TripleKernel23.md) se verificó en Lean. La parte probabilística sigue siendo escrita.
+
 ## Revisión 22 · Dos cofactores con cuatro clases activas cada uno
 
 La [demostración escrita](note/Double22.md) obtiene una condición necesaria para una cobertura con a lo sumo nueve primos, con exponentes arbitrarios. En más de **1/30 del plano comprimido de bases 3 y 5** deben coincidir dos cofactores distintos con al menos cuatro clases activas cada uno. La pareja puede cambiar de punto a punto. Esta restricción refuerza la simultaneidad del resultado de la revisión 13.
 
-[Lean](Lean/Double22.lean) comprueba la aritmética finita y un ejemplo que impide extender directamente la positividad de dos copias de Seijo a ocho primos exteriores. El [verificador en Python](exact/double22.py) reproduce las cotas por otra vía. El [registro](logs/double22.log) muestra los axiomas. La conexión probabilística está demostrada por escrito. La última reducción formal del rango sigue siendo [rank_ten21](Lean/Closure21.lean), con las dos premisas indicadas abajo.
+[Lean](Lean/Double22.lean) comprueba la aritmética finita y un ejemplo que impide extender directamente la positividad de dos copias de Seijo a ocho primos exteriores. El [verificador en Python](exact/double22.py) reproduce las cotas por otra vía. El [registro](logs/double22.log) muestra los axiomas. La conexión probabilística está demostrada por escrito. La reducción formal del rango en esta revisión es [rank_ten21](Lean/Closure21.lean), con las dos premisas indicadas abajo.
 
 ## Revisión 21 · Cierre de las 96 capas con profundidad vertical positiva
 
@@ -141,10 +149,12 @@ $$
 \Rightarrow \omega(Q)\ge10.
 $$
 
-1. En la primera premisa quedan 2 520 cotas de fila y 14 112 de columna de la tarifa baja, las comparaciones de marca común y las capas independientes de profundidad vertical cero. Las tarifas altas iniciales, la suma de presupuestos, las esquinas y los interiores bajos ya tienen prueba.
+1. La revisión 23 verifica los dos bordes en aislamiento. Para la primera premisa faltan las 200 262 comparaciones con marca común y las 878 094 comparaciones independientes de profundidad vertical cero. El [ensamblaje con Initial21](Lean/Closure23.lean) aún requiere compilación integral.
 2. La segunda premisa exige 21 000 comparaciones intermedias, 253 988 ordinarias y 199 920 posiciones secundarias. En las intermedias se han certificado los interiores de ambas tarifas centrales y las esquinas de la baja. Queda comparar las cuentas completas.
 
 ## Reproducción
+
+Las instrucciones de la [revisión 23](note/Cierre23.md) distinguen el control aislado y el que depende del árbol completo de la revisión 21. Véanse también los controles de [máximos](note/Envelope23.md) y [cofactores](note/TripleKernel23.md).
 
 Las revisiones 18 a 21 reutilizan los datos de la 17. Desde la raíz se pueden reconstruir los controles externos y compilar los módulos con los siguientes comandos.
 

@@ -1,0 +1,17 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OddCoverEnvelope23.dominates_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverEnvelope23.retain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EnvelopeData23
+replaying Envelope23
+PASS Envelope23
+'OddCoverEnvelope23.reduce_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EnvelopeKeep23
+PASS EnvelopeKeep23
+'OddCoverEnvelope23.grid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EnvelopeGrid23
+PASS EnvelopeGrid23
+column marks, cells, retained, masks, vectors 108014 1755774 156850 285 273
+dominance edges 2105 histogram {1: 72104, 2: 24665, 3: 9666, 4: 1498, 5: 60, 6: 21}
+corner marks, cells, retained, masks, vectors 414930 6748430 607161 744 504
+dominance edges 9837 histogram {1: 267381, 2: 108210, 3: 34279, 4: 4779, 5: 279, 6: 2}
+PASS v=0 cell-increment dominance and retained-set coverage

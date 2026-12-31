@@ -1,0 +1,42 @@
+Isolated build with checks/edge_defs23.py and EdgeBound23 importing EdgeDefs23.
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Modules 15 0 missing 0 []
+OK EdgeBlock03x23 225.0
+OK EdgeBlock00x23 228.4
+OK EdgeBlock02x23 228.7
+OK EdgeBlock01x23 243.5
+OK EdgeBlock04x23 186.9
+OK EdgeBlock05x23 187.1
+OK EdgeBlock07x23 181.3
+OK EdgeBlock06x23 221.1
+OK EdgeBlock08x23 163.2
+OK EdgeBlock09x23 165.7
+OK EdgeBlock10x23 175.3
+OK EdgeBlock11x23 166.8
+OK EdgeBlock12x23 151.2
+OK EdgeBlock13x23 149.4
+OK EdgePass23 2.5
+failed or blocked 0
+'OddCoverEdge23.all_rows' depends on axioms: [propext, Quot.sound]
+'OddCoverEdge23.all_cols' depends on axioms: [propext, Quot.sound]
+'OddCoverEdgeBound23.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverEdgeBound23.cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverEdgeBound23.lowRows (g : ℕ) :
+  g ∈ OddCoverPacked.groups17 → ∀ (x : Fin 5), (OddCoverCorners21.pieces g).rows x ≤ OddCoverCorners21.rowCap g x
+OddCoverEdgeBound23.lowCols (g : ℕ) :
+  g ∈ OddCoverPacked.groups17 →
+    ∀ (y : Fin 4 × Fin 7), (OddCoverCorners21.pieces g).cols y ≤ OddCoverCorners21.colCap g y
+'OddCoverEdgeBound23.lowRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverEdgeBound23.lowCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EdgeCore23
+PASS replay EdgeCore23
+replaying EdgeDefs23
+PASS replay EdgeDefs23
+replaying EdgeBound23
+PASS replay EdgeBound23
+replaying EdgeBlock00x23
+PASS replay EdgeBlock00x23
+replaying EdgePass23
+PASS replay EdgePass23
+replaying EdgeFinal23
+PASS replay EdgeFinal23

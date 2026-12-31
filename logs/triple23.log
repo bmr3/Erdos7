@@ -1,0 +1,11 @@
+C0 ceil at 10^(-9) 234937538
+A ceil at 10^(-9) 17268819
+B ceil at 10^(-9) 62957658
+local corners 5190 maximum 392083990858447218256789129463233922/392402901585136580294420284940044125
+PASS heights (20, 13, 10, 8, 7, 7, 6, 6, 6) lower bound in billionths 15001209
+PASS heights (16, 11, 8, 6, 6, 5, 5, 4, 4) lower bound in billionths 10298134
+PASS heights (16, 10, 7, 6, 5, 5, 4, 4, 4) lower bound in billionths 1237740
+PASS: more than 3/200 of the whole plane has three simultaneous quadruples.
+PASS global 234937538 17268819 62957658
+PASS height tails by support
+PASS local 5190 392083990858447218256789129463233922/392402901585136580294420284940044125
