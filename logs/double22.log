@@ -1,0 +1,9 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OddCoverDouble22.negative_example' does not depend on any axioms
+'OddCoverDouble22.rounded_values' does not depend on any axioms
+'OddCoverDouble22.positive_table' depends on axioms: [propext]
+'OddCoverDouble22.ratio_table' depends on axioms: [propext]
+'OddCoverDouble22.cofactor_split' does not depend on any axioms
+'OddCoverDouble22.valid_cuts' does not depend on any axioms
+'OddCoverDouble22.bound' does not depend on any axioms
+replaying Double22

@@ -2,6 +2,12 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 22 · Dos cofactores con cuatro clases activas cada uno
+
+La [demostración escrita](note/Double22.md) obtiene una condición necesaria para una cobertura con a lo sumo nueve primos, con exponentes arbitrarios. En más de **1/30 del plano comprimido de bases 3 y 5** deben coincidir dos cofactores distintos con al menos cuatro clases activas cada uno. La pareja puede cambiar de punto a punto. Esta restricción refuerza la simultaneidad del resultado de la revisión 13.
+
+[Lean](Lean/Double22.lean) comprueba la aritmética finita y un ejemplo que impide extender directamente la positividad de dos copias de Seijo a ocho primos exteriores. El [verificador en Python](exact/double22.py) reproduce las cotas por otra vía. El [registro](logs/double22.log) muestra los axiomas. La conexión probabilística está demostrada por escrito. La última reducción formal del rango sigue siendo [rank_ten21](Lean/Closure21.lean), con las dos premisas indicadas abajo.
+
 ## Revisión 21 · Cierre de las 96 capas con profundidad vertical positiva
 
 El kernel verifica los máximos independientes para las **88 capas interiores y las 8 de fila** de cada continuación inicial. Se conservan las dos ramas y el redondeo individual de cada capa. [RowClose21](Lean/RowClose21.lean) demuestra que basta comprobar las **12 capas con $v=0$** contra el saldo del presupuesto. La [suma final](Lean/FinalSum21.lean) de los presupuestos está probada para los 504 grupos y sus 140 vértices.
