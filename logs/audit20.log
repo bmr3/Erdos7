@@ -1,0 +1,121 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+OddCoverBits20.good20 : OddCoverRows19.Good OddCoverBits20.retain20
+OddCoverCols20.maxima20 : ∑ r, OddCoverCols20.peaks (OddCoverRows18.plans19 r) = 441855
+OddCoverBits20.before_columns20 : OddCoverRows19.total OddCoverBits20.retain20 = 19428234
+OddCoverBits20.count20 : OddCoverCols20.total OddCoverBits20.retain20 = 16831074
+OddCoverBits20.exact20 :
+  OddCoverPacked.CostCaps17 OddCoverInteger.rates16 ↔ OddCoverCols20.Tables OddCoverBits20.retain20
+OddCoverPacked.blends20 (x : ℕ) (hx : x ∈ OddCoverSummary.coarseRows) (t : OddCoverShape.Places) :
+  120000 *
+      OddCoverCoarse.fastBlend (OddCoverShape.decodeV16 (OddCoverSummary.idx x).2.2) t
+        (OddCoverPacked.looseCost20 (OddCoverPacked.tableKey x)) ≤
+    999999980 *
+      OddCoverCoarse.fastBlend (OddCoverShape.decodeV16 (OddCoverSummary.idx x).2.2) t
+        (OddCoverCoarse.reserveN (OddCoverGroups.frame16 (OddCoverSummary.idx x).1))
+OddCoverPacked.selected20_card : OddCoverPacked.selected20.card ≤ 2808
+OddCoverBits20.jobs_bound : OddCoverBits20.jobs.card ≤ 200262
+OddCoverLow20.low_count : OddCoverLow20.lowCount = 40698
+OddCoverDirect20.direct_count : OddCoverDirect20.middleCount + OddCoverDirect20.ordinaryCount = 274988
+OddCoverDirect20.later_count :
+  OddCoverDirect20.middleCount + OddCoverDirect20.ordinaryCount + OddCoverSecondary.columns18.length * 140 = 474908
+OddCoverDirect20.later_iff : OddCoverDirect20.Later20 ↔ OddCoverVectors.Later18
+def OddCoverPacked.proposed20 : OddCoverSlots.Profile15 → ℕ → OddCoverShape.Places → ℕ :=
+fun r g p =>
+  if (r, g, p) ∈ OddCoverPacked.selected20 then OddCoverPacked.continuation18 g r p
+  else OddCoverAxes.freePeak20 (OddCoverGroups.frame16 (g / 560)) (OddCoverRows19.terms g r) p
+def OddCoverPacked.Costs20 : (OddCoverSlots.Profile15 → ℕ → OddCoverShape.Places → ℕ) → Prop :=
+fun B =>
+  ∀ g ∈ OddCoverPacked.groups17,
+    ∀ (p : OddCoverShape.Places),
+      have F := OddCoverGroups.frame16 (g / 560);
+      OddCoverCoarse.rawShort F 12 9 (OddCoverInteger.firstPrice false OddCoverSummary.mainW)
+                (OddCoverShape.decodeQ16 (g / 2 % 280)) p +
+              OddCoverCoarse.rawPeak F 12 9 (OddCoverInteger.firstPrice true OddCoverSummary.mainW) p +
+            ∑ r, OddCoverCols20.restore B r (OddCoverPacked.address18 g r) p +
+          OddCoverCoarse.tailBill F.active.card 12 9 1377820778 ≤
+        OddCoverPacked.looseCost20 g p
+structure OddCoverDirect20.Later20 : Prop
+number of parameters: 0
+fields:
+  OddCoverDirect20.Later20.middle : ∀ a ∈ OddCoverVectors.vectorMiddle,
+      OddCoverDirect20.Reduced a (OddCoverVectors.midEntry a.info.key)
+  OddCoverDirect20.Later20.ordinary : ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+      (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverDirect20.Reduced a e
+  OddCoverDirect20.Later20.secondary : OddCoverVectors.GroupedCaps18
+constructor:
+  OddCoverDirect20.Later20.mk
+    (middle : ∀ a ∈ OddCoverVectors.vectorMiddle, OddCoverDirect20.Reduced a (OddCoverVectors.midEntry a.info.key))
+    (ordinary :
+      ∀ (a : OddCoverVectors.Entry) (e : OddCoverReserve.Entry) (w : ℕ),
+        (a, e, w) ∈ OddCoverVectors.pairedMain18 → OddCoverDirect20.Reduced a e)
+    (secondary : OddCoverVectors.GroupedCaps18) : OddCoverDirect20.Later20
+structure OddCoverClosure20.Tasks (H L : ℕ → OddCoverShape.Places → ℕ) (B : OddCoverClosure20.Budget) : Prop
+number of parameters: 3
+fields:
+  OddCoverClosure20.Tasks.low : OddCoverLow20.Reduced L
+  OddCoverClosure20.Tasks.common : OddCoverClosure20.Common B
+  OddCoverClosure20.Tasks.separate : OddCoverClosure20.Separate B
+  OddCoverClosure20.Tasks.total : OddCoverClosure20.SumTest L H B
+constructor:
+  OddCoverClosure20.Tasks.mk {H L : ℕ → OddCoverShape.Places → ℕ} {B : OddCoverClosure20.Budget}
+    (low : OddCoverLow20.Reduced L) (common : OddCoverClosure20.Common B) (separate : OddCoverClosure20.Separate B)
+    (total : OddCoverClosure20.SumTest L H B) : OddCoverClosure20.Tasks H L B
+OddCoverClosure20.initial_iff20 :
+  OddCoverPacked.Initial20 OddCoverBits20.retain20 ↔ OddCoverPacked.Costs20 OddCoverPacked.proposed20
+OddCoverClosure20.from_tasks {H L : ℕ → OddCoverShape.Places → ℕ} {B : OddCoverClosure20.Budget}
+  (high :
+    ∀ g ∈ OddCoverPacked.groups17,
+      ∀ (p : OddCoverShape.Places),
+        OddCoverCoarse.rawPeak (OddCoverGroups.frame16 (g / 560)) 12 9
+            (OddCoverInteger.firstPrice true OddCoverSummary.mainW) p ≤
+          H g p)
+  (h : OddCoverClosure20.Tasks H L B) : OddCoverPacked.Costs20 OddCoverPacked.proposed20
+OddCoverClosure20.direct20 (h : OddCoverPacked.Costs20 OddCoverPacked.proposed20) (k : OddCoverDirect20.Later20) :
+  OddCoverShape.Direct14
+OddCoverClosure20.goal20 (h : OddCoverPacked.Costs20 OddCoverPacked.proposed20) (k : OddCoverDirect20.Later20) :
+  OddCoverMargin.Goal13
+OddCoverClosure20.layouts20 (h : OddCoverPacked.Costs20 OddCoverPacked.proposed20) (k : OddCoverDirect20.Later20) :
+  OddCoverMixed.CoversLayouts OddCoverAudit.rows
+OddCoverClosure20.rank_ten20 (h : OddCoverPacked.Costs20 OddCoverPacked.proposed20) (k : OddCoverDirect20.Later20)
+  {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+OddCoverClosure20.exact_rank20 (h : OddCoverCols20.Tables OddCoverBits20.retain20) (k : OddCoverDirect20.Later20)
+  {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+'OddCoverBits20.columns20' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.blocks20' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.targets20' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.route20' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.mapped_valid' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.plain_valid' depends on axioms: [propext, Quot.sound]
+'OddCoverBits20.good20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCols20.peak_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCols20.maxima20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverCols20.selection_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBits20.before_columns20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBits20.count20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBits20.exact20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.all_blended20' depends on axioms: [propext, Quot.sound]
+'OddCoverPacked.blends20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverAxes.rawPeak_le_free20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.free_layer_eq20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.proposed_eq20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.initial_costs20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.initial_keys20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverPacked.selected20_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBits20.job_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBits20.jobs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLow20.reduced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLow20.low_count' depends on axioms: [propext, Quot.sound]
+'OddCoverDirect20.reduced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverDirect20.later_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverDirect20.middle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverDirect20.ordinary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverDirect20.later_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverVectors.primary_of_later20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.initial_iff20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.from_tasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.direct20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.goal20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.layouts20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.rank_ten20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverClosure20.exact_rank20' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS source scan and 38 transitive axiom reports

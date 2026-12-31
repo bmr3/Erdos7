@@ -1,0 +1,10 @@
+Read Local20 (5 constants)
+Read Routes20 (11 constants)
+Read ColOrbit20 (22 constants)
+Read ColTables20 (11 constants)
+Read ColCount20 (18 constants)
+Read Reduced20 (14 constants)
+Read Closure20 (6 constants)
+External direct imports 14
+Checked 87 safe declarations in the kernel environment
+PASS LeanChecker replay of 7 modules

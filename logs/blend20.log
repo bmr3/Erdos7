@@ -1,0 +1,12 @@
+Read Ceilings20 (16 constants)
+Read CashA20 (22 constants)
+Read CashB20 (20 constants)
+Read CashC20 (20 constants)
+Read CashD20 (20 constants)
+Read Selection20 (1 constants)
+Read SparseSelection20 (24 constants)
+Read Uncoupled20 (11 constants)
+Read Flexible20 (23 constants)
+External direct imports 6
+Checked 154 safe declarations in the kernel environment
+PASS LeanChecker replay of 9 modules

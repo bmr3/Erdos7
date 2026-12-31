@@ -64,7 +64,11 @@ for mod in AxisMax17 Packed17 EarlyData14 Word12 Fraction17 ResCore17 \
     Separation19 Increment19 Weight19 Coeff19 Positive19 Central19 \
     Pay19 Column19 Boundary19 Projection19 Frontier19 Transfer19 \
     Paths19 Focus19 PerfectCount19 Restricted19 Compressed19 TransportPeak19 \
-    Fewer19 Orbit19 Geometry19 Select19 Count19 Combined19; do
+    Fewer19 Orbit19 Geometry19 Select19 Count19 Combined19 \
+    Matrix20 MatrixData20 MatrixRun20 Trace20 Toll20 ColKinds20 Window20 DirectMove20 \
+    Ceilings20 CashA20 CashB20 CashC20 CashD20 Selection20 SparseSelection20 Uncoupled20 Flexible20 \
+    DirectRows20 DirectCount20 Low20 Join20 Local20 Routes20 ColOrbit20 ColTables20 \
+    ColCount20 Reduced20 Closure20 Common20 Compare20 Charges20 Tasks20; do
     echo "Compiling $mod"
     lean -s 196608 -o "$mod.olean" "$mod.lean"
     leanchecker --verbose "$mod"
@@ -72,4 +76,5 @@ done
 bash ../checks/audit17.sh
 bash ../checks/audit18.sh
 bash ../checks/audit19.sh
-echo "PASS kernel checks. The new rank theorem still requires Initial18 and Later18."
+bash ../checks/audit20.sh
+echo "PASS kernel checks. Rank ten still requires Costs20 proposed20 and Later20."

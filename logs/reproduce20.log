@@ -1,0 +1,15 @@
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+PASS proposed masks equal the inputs of the Lean checker
+middle 21000 ordinary 253988 direct 274988
+Shape 0, 13 signatures
+Shape 1, 20 signatures
+Shape 2, 29 signatures
+Shape 3, 62 signatures
+Shape 4, 57 signatures
+Shape 5, 26 signatures
+Counter({'blends': 5402040, 'vertices': 550368, 'reps': 441855, 'coupled': 3210, 'selected': 2808})
+PASS Ceilings20.lean, CashA20.lean, CashB20.lean, CashC20.lean, CashD20.lean, Selection20.lean
+Joint jobs before column relabeling 19428234 after 16831074 maxima 441855
+Selected triples 2808 joint comparisons 200262 by chunk [13076, 12938, 6818, 25144, 29298, 20890, 22560, 13716, 23236, 13720, 18866]
+PASS external budgets, masks and counts for revision 20

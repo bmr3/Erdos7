@@ -1,0 +1,7 @@
+Read Common20 (36 constants)
+Read Compare20 (24 constants)
+Read Charges20 (12 constants)
+Read Tasks20 (16 constants)
+External direct imports 8
+Checked 88 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules

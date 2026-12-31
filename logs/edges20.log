@@ -1,0 +1,11 @@
+Read Matrix20 (50 constants)
+Read MatrixData20 (23 constants)
+Read MatrixRun20 (6 constants)
+Read Trace20 (16 constants)
+Read Toll20 (13 constants)
+Read Window20 (13 constants)
+Read ColKinds20 (36 constants)
+Read DirectMove20 (10 constants)
+External direct imports 7
+Checked 166 safe declarations in the kernel environment
+PASS LeanChecker replay of 8 modules

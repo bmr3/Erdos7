@@ -1,0 +1,7 @@
+Read DirectRows20 (38 constants)
+Read DirectCount20 (30 constants)
+Read Low20 (28 constants)
+Read Join20 (1 constants)
+External direct imports 6
+Checked 97 safe declarations in the kernel environment
+PASS LeanChecker replay of 4 modules
