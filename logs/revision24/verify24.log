@@ -1,0 +1,174 @@
+3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ] 2.3.5
+Checking audit_prices12.py 29
+PASS q=29 k7=1 prices=16400 slope=1280246925 D=252502130962574927279528632633657754465999915325267605430037767216222326263182855049869743269990801253/35030619790843390760282255876304835138890862038931674889394330413856632184961710273683706177796724320000 gamma=25
+PASS q=29 k7=2 prices=16400 slope=1377820778 D=45029004077434652416818706926748550849261340758504042238982126110610790888049251721690510214586308633/5095362878668129565131964491098885111111398114753698165730084423833691954176248767081266353134068992000 gamma=25
+PASS q=29 k7=3 prices=16400 slope=1541158670 D=8093897129640208310182571452019210162529161100609228639958854000016545783511963796290862303015286457/700612395816867815205645117526096702777817240778633497787886608277132643699234205473674123555934486400 gamma=25
+PASS residual scaling over both 7-strata across all three cap choices
+Checking book16.py --check
+PASS 3 knobs, 41 profiles, 49200 hinge values and 3 slopes
+PASS Book16.lean, 768 light slots and 12 residual fractions
+Checking offset16.py --check
+PASS generated exact offsets
+Checking price21.py
+PASS packed price data reproduce all proposed words
+Checking envelope23.py
+column marks, cells, retained, masks, vectors 108014 1755774 156850 285 273
+dominance edges 2105 histogram {1: 72104, 2: 24665, 3: 9666, 4: 1498, 5: 60, 6: 21}
+corner marks, cells, retained, masks, vectors 414930 6748430 607161 744 504
+dominance edges 9837 histogram {1: 267381, 2: 108210, 3: 34279, 4: 4779, 5: 279, 6: 2}
+PASS v=0 cell-increment dominance and retained-set coverage
+Checking ledger21.py --check
+Shape 0, 13 signatures
+Shape 1, 20 signatures
+Shape 2, 29 signatures
+Shape 3, 62 signatures
+Shape 4, 57 signatures
+Shape 5, 26 signatures
+PASS BankData21.lean, 504 low tables, 6 high tables, 5661 continuation tables
+Checking front24.py
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+PASS 235200 initial keys, 40698 reps, partition 38586 2109 3
+PASS 504 groups and 5402040 budget blends. Largest relaxed ratio 434374942643/434375000000 (2, 207, 11, 47)
+PASS exact match between groups, complete orbits and later keys
+Checking columns24.py /tmp/tmp.lfBrO2wYPk/columns.npz
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+Counter({'cells': 8504204, 'maxima': 3673524, 'branch': 878094, 'retained': 764011, 'candidates': 522944, 'equal': 439047, 'selected': 2808})
+PASS all v=0 layers from the pruned increments, original base sums, 39 prices and orbit budgets.
+Checking common24.py Lean --csv /tmp/tmp.lfBrO2wYPk/common24.csv --npz /tmp/tmp.lfBrO2wYPk/common24.npz
+PASS 21996 price entries reconstructed from 2 x 16 x 39 coefficients
+PASS 2808 triples, all 786240 marks checked, exact maxima at budget 6862 ties including winners
+PASS 200262 retained marks, 2853 equalities, 45 triples with multiple retained winners
+minimum positive (slack, group, lane, vertex, mark, budget, bill) (1, 1257, 4, 55, 243, 297959377, 297959376)
+minimum excess if independent (excess, group, lane, vertex) (11444, 1535, 18, 11)
+common prefix length histogram [(0, 85200), (1, 108762), (2, 1677), (3, 906), (4, 192), (5, 142), (6, 159), (7, 79), (8, 52), (9, 50), (10, 15), (11, 48), (12, 20), (13, 9), (14, 18), (15, 19), (16, 4), (17, 11), (18, 2), (19, 3), (20, 4), (21, 1), (22, 2), (23, 2), (25, 4), (26, 3), (27, 1), (28, 2), (30, 3), (34, 1), (35, 1), (39, 1), (40, 1), (44, 1), (52, 11), (64, 1), (71, 4), (72, 2), (74, 5), (75, 12), (76, 14), (77, 7), (78, 43), (79, 18), (80, 30), (81, 56), (82, 28), (83, 39), (84, 84), (85, 84), (86, 58), (87, 93), (88, 114), (89, 192), (90, 136), (91, 157), (92, 218), (93, 140), (94, 249), (95, 186), (96, 218), (97, 164), (98, 320), (99, 46), (100, 41), (101, 15), (102, 64), (103, 14), (104, 4)]
+common layer evaluations sufficient 384342 of 21628296
+Checking cross24.py /tmp/tmp.lfBrO2wYPk/columns.npz /tmp/tmp.lfBrO2wYPk/common24.npz
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+PASS all 5661 tables at every vertex without orbit compression
+PASS 5072256 rounded boundary entries and 56610 positive-depth sums
+PASS 1577082 unfolded independent comparisons, all selection flags, 786240 common marks and 2808 minima
+Checking sparse24.py Lean --csv /tmp/tmp.lfBrO2wYPk/sparse24.csv
+PASS all 200262 marked comparisons with sparse common layers and threshold lower bounds
+checked pairs (mark,layer) 338857 of 21628296
+separately corner, rows, columns, interior 110113 20882 24689 183173
+histogram (minimum number of coupled layers, number of jobs) [(0, 85200), (1, 109229), (2, 2089), (3, 365), (4, 183), (5, 92), (6, 56), (7, 39), (8, 39), (9, 21), (10, 22), (11, 9), (12, 21), (13, 10), (14, 7), (15, 7), (17, 11), (19, 1), (20, 2), (21, 1), (22, 10), (23, 6), (24, 1), (25, 2), (26, 4), (27, 2), (28, 6), (29, 3), (30, 5), (31, 4), (32, 3), (33, 6), (34, 9), (35, 3), (36, 7), (37, 3), (38, 4), (39, 3), (40, 3), (41, 7), (42, 19), (43, 9), (44, 3), (45, 9), (46, 2), (47, 7), (48, 6), (49, 17), (50, 9), (51, 5), (52, 9), (53, 14), (54, 28), (55, 3), (56, 22), (57, 13), (58, 12), (59, 9), (60, 28), (61, 19), (62, 41), (63, 45), (64, 73), (65, 42), (66, 43), (67, 20), (68, 22), (69, 49), (70, 34), (71, 63), (72, 52), (73, 43), (74, 58), (75, 50), (76, 61), (77, 47), (78, 64), (79, 99), (80, 97), (81, 126), (82, 144), (83, 126), (84, 124), (85, 121), (86, 109), (87, 90), (88, 59), (89, 62), (90, 95), (91, 143), (92, 82), (93, 131), (94, 64), (95, 31), (96, 12), (97, 2)]
+PASS every array in columns.npz
+PASS every array in common24.npz
+Checking audit21.py
+branch with missing column 0 keys 59 pairs retained 12041
+branch with missing column 1 keys 150 pairs retained 31048
+Lane is zero-based. Vertex = 28*row + 7*column + block. Mark = 140*branch + vertex.
+Separate tuple: group, lane, ledger tag, vertex, branch, budget, interior, other20
+Common tuple: group, lane, ledger tag, vertex, mark, budget, bill
+row lanes 81510
+interior lanes 16302
+allowance entries reduced 339
+representatives reduced 55
+orbits with different entries 267
+outer maxima 3988020
+row maxima 314496
+v=0 maxima 3673524
+interior maxima 996336
+old outer candidates 67794544
+old interior candidates 8323920
+old v=0 candidates 64877824
+new outer candidates 45323292
+new interior candidates 6171264
+new v=0 candidates 43159548
+Separate 878094
+Separate equal 439047
+Separate negative 0
+Separate remaining 878094
+Separate remaining equal 0
+Separate remaining negative 0
+Columns 878094
+Columns equal 439047
+Columns negative 0
+Separate peak 439047
+Separate peak equal 439047
+Separate peak negative 0
+Selection relaxed deficit 2808
+Selection relaxed deficit equal 0
+Selection relaxed deficit negative 0
+Common nonunique winners 45
+Common 200262
+Common equal 2853
+Common negative 0
+Columns max 409365879 (3161, 0, 2, 50, 0, 1310042352, 197110922, 703565551)
+Columns min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Columns positive 8 (2352, 27, 128, 56, 1, 156721373, 19011886, 137709479)
+Common max 670918126 (3217, 0, 2, 50, 0, 1284203049, 613284923)
+Common min 0 (471, 0, 2, 20, 279, 1146066509, 1146066509)
+Common positive 1 (1257, 4, 6, 55, 243, 297959377, 297959376)
+Selection relaxed deficit max 67538716 (2559, 0, 2, 50, 1, 1094251379, 219283055, 942507040)
+Selection relaxed deficit min 11444 (1535, 18, 40, 11, 1, 61042450, 10757711, 50296183)
+Separate max 409365879 (3161, 0, 2, 50, 0, 1310042352, 197110922, 703565551)
+Separate min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate positive 8 (2352, 27, 128, 56, 1, 156721373, 19011886, 137709479)
+Separate peak max 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate peak min 0 (0, 0, 2, 0, 1, 1322366515, 232139338, 1090227177)
+Separate remaining max 1128007743 (2800, 0, 2, 0, 0, 1326227153, 198219410, 857178550)
+Separate remaining min 862777 (1120, 38, 139, 67, 1, 1261529, 398752, 862777)
+PASS full 20-layer comparisons and coupled jobs with actual orbit minima
+Checking later24.py . --jobs 4
+PASS source alignment, all 215040 secondary assignments covered exactly once
+completed 100
+completed 200
+completed 300
+completed 400
+completed 500
+completed 600
+completed 700
+completed 800
+completed 900
+completed 1000
+completed 1100
+completed 1200
+completed 1300
+completed 1400
+completed 1500
+completed 1600
+completed 1700
+completed 1800
+completed 1900
+completed 2000
+completed 2100
+completed 2200
+PASS middle {'original': 29260, 'records': 209, 'opened': 649, 'selected': 21000, 'tight': 21000}
+PASS ordinary {'original': 266000, 'records': 1900, 'selected': 253988, 'tight': 253988, 'opened': 6914}
+PASS secondary {'original': 210280, 'records': 107, 'opened': 4738, 'selected': 199920, 'tight': 90782, 'discount_needed': 21580}
+PASS Later21 external comparisons only
+Checking margin24.py
+PASS 495180 later comparisons before row symmetries. Maximum 9120124813/9120125000 ('ordinary', (3, 187, 49), 39, 9120124813, 1094415)
+PASS exact gap from 1: 187/9120125000
+Checking contrast24.py .
+PASS (1, 242, 27, 17, 17, 280) 22 280 high scores, tightened 250 old peak 543186525 new peak 543186525
+PASS (3, 187, 49, 17, 17, 280) 39 280 high scores, tightened 280 old peak 383657144 new peak 382655444
+PASS (2, 207, 47, 3, 11, 280) 15 280 high scores, tightened 280 old peak 528182801 new peak 517396597
+PASS (2, 207, 47, 3, 11, 263) 15 280 high scores, tightened 280 old peak 560164096 new peak 550786487
+PASS (2, 207, 47, 3, 14, 235) 15 280 high scores, tightened 280 old peak 560164096 new peak 550786487
+PASS 1400 high scores including all 108 layers in both bounds
+Checking release24.py .
+key 11 17 17 kept 271 reduced vertices [47]
+key 151 17 17 kept 273 reduced vertices [44, 47, 55]
+key 207 3 1 kept 266 reduced vertices [47]
+key 207 3 11 kept 258 reduced vertices [47, 54]
+key 207 3 14 kept 258 reduced vertices [47, 54]
+PASS common limits for 5 rows of 280 marks, 189 -> 9 vertices, 50130 -> 2388 mark tests
+These counts exclude the 102 single-column rows.
+Checking discount_data24.py . --check
+PASS five packed rows, masks and sparse credits from the Lean budget vectors
+Checking negative_later24.py .
+PASS rejected nonzero padding
+PASS rejected shifted minimum-reserve witness
+PASS rejected cost deleted at a noncritical vertex
+PASS rejected one extra unit of reserve
+PASS rejected incorrect secondary selection
+PASS 140 deletion patterns, 6 orbits, 235200 keys, 40698 representatives
+PASS 282660 strict comparisons, peak 9120124813/9120125000 ordinary (3, 187, 49) 39 9120124813 1094415
+PASS 1903 refined keys are distinct representatives, covering 11093 original keys
+PASS 868 leaves, 58 additional discounts, reserve checks on all 2019 exported rows
+PASS revision 24 external arithmetic and coverage

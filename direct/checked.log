@@ -1,0 +1,25 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'OddDirect25.complete' depends on axioms: [propext, Quot.sound]
+'OddDirect25.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.middlePaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.middleLinked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.grid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.geometric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.middleGridPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.middleGeometricPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS DirectPiece0x25
+PASS DirectPiece1x25
+PASS DirectPiece2x25
+PASS DirectPiece3x25
+PASS DirectPiece4x25
+PASS DirectPiece5x25
+PASS DirectPiece6x25
+PASS DirectPiece7x25
+PASS DirectPiece8x25
+PASS DirectPiece9x25
+PASS DirectPiece10x25
+PASS DirectPiece11x25
+'OddDirect25.tightPaid' depends on axioms: [propext, Quot.sound]
+'OddDirect25.tightLinked' depends on axioms: [propext, Quot.sound]
+'OddDirect25.tightGridPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.tightGeometricPaid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,252 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,geometry,fancyhdr,titlesec}
+\geometry{left=21mm,right=21mm,top=22mm,bottom=21mm,headheight=16pt,headsep=8mm}
+\definecolor{ink}{HTML}{152943}
+\definecolor{accent}{HTML}{066A66}
+\definecolor{mist}{HTML}{EEF5F4}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{accent}\small\sffamily\bfseries ERDŐS 7\quad /\quad COBERTURAS IMPARES}
+\fancyhead[R]{\small\sffamily\color{ink}Revisión 24\quad $\cdot$\quad 31 de diciembre de 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}Demostración asistida por computadora\quad $\cdot$\quad Borrador para revisión}
+\fancyfoot[R]{\color{accent}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\subsection}{\color{ink}\sffamily\bfseries\Large}{}{0pt}{}
+\titleformat{\subsubsection}{\color{accent}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{11pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{8pt}{3pt}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{3em}\raggedbottom
+\newcommand{\hlbox}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{mist}{\parbox{\dimexpr\linewidth-18pt\relax}{#1}}\par\endgroup}
+\begin{document}
+\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+{\color{ink}\sffamily\bfseries\fontsize{23}{26}\selectfont Diez primos en el mínimo común múltiplo\par}
+{\color{accent}\sffamily\large Una cota para coberturas impares con exponentes arbitrarios\par}
+\medskip
+\hlbox{\textbf{Enunciado.} Sea $\{a_i\pmod{m_i}\}_{i=1}^s$ una familia finita que cubre todos los enteros. Si los $m_i$ son impares, distintos dos a dos y mayores que uno, entonces
+\[
+ Q=\operatorname{mcm}(m_1,\ldots,m_s)\qquad\Longrightarrow\qquad
+ \omega(Q)=\#\{p\text{ primo}:p\mid Q\}\ge 10.
+\]}
+Esta demostración combina desigualdades escritas y una verificación finita con enteros y racionales. El paquete incluye una formalización parcial en Lean. La construcción de los máximos espaciales se verifica con Python y C++. La cota deja abierta la existencia de coberturas con diez o más primos.
+\subsection{1. Fijar un plano y una medida}\label{fijar-un-plano-y-una-medida}
+
+Supongamos que $\omega(Q)\le9$. Por el teorema chino del resto, los módulos distintos son cajas con vectores de profundidades distintos. En una coordenada prima la caja fija un prefijo de dígitos empezando en el dígito menos significativo. Si hay a lo sumo nueve primos, se inyecta en cada alfabeto el alfabeto correspondiente de la sucesión \(3,5,7,11,13,17,19,23,29\) en orden creciente. Si $q_i$ es el $i$-ésimo primo original, el nuevo primo $p_i$ cumple $p_i\le q_i$. La inyección se aplica dígito a dígito. Se añaden ejes de profundidad cero si hacen falta. Al tomar preimágenes desaparecen algunas cajas, se conservan los vectores de las restantes y se sigue cubriendo. La nueva etiqueta entera de una caja se lee con los primos de esta sucesión.
+
+En los dos primeros ejes se pueden añadir dígitos libres de modo que las profundidades del plano sean al menos 3 y 2 respectivamente. Una celda, fijada por los dos primeros dígitos ternarios y el primer dígito quinario, tiene área 1. Dentro de ella el área es la medida producto uniforme.
+
+Se suprimen las proyecciones de las etiquetas \(3,9,5,15,45\) en ese orden. Si falta una o no toca lo que queda, se permite elegir una supresión ficticia del mismo tipo que sí lo toque. Por ello quedan dos ramas de dos y tres filas y cuatro columnas antes de suprimir \(15\) y \(45\). Se llama \(0\) a la columna de \(15\). Para \(45\) se distingue la rama y si se encuentra en la columna cero, excluyendo el bloque de \(15\). Las permutaciones dentro de ramas y de columnas no nulas son transitivas en cada posibilidad. Un bloque es la intersección de una rama y una columna. Resultan seis formas, con cinco filas, cuatro columnas, siete bloques activos y 16 o 17 celdas activas. Sea \(G\) el conjunto de celdas activas.
+
+Se asigna a las franjas horizontales de las potencias de \(3\) desde \(27\) un presupuesto de \(1/2\) distribuido entre las filas. A las verticales de las potencias de \(5\) desde \(25\) y sus triples se asignan sendos presupuestos de \(1/4\) entre columnas y bloques. En efecto, $\sum_{j\ge1}3^{-j}=1/2$ y $\sum_{j\ge1}5^{-j}=1/4$. Se completa cada reparto con masa ficticia, reservando las posiciones de $27,25,75$ aunque alguna de estas etiquetas falte o no toque el plano restante. Si se registra la celda de \(135\), se añaden allí \(1/3\) de franja horizontal. Si además se registra la de \(225\), se añaden allí \(1/5\) de franja vertical.
+
+Sean \(x_z,y_z\) las fracciones presupuestadas de una celda \(z\). Sean \(X_z,Y_z\) las uniones reales de las respectivas franjas en sus dos ejes. Se cumple \(|X_z|\le x_z\le5/6\) e \(|Y_z|\le y_z\le7/10\). Se usa el producto de las medidas con densidades
+
+\[
+\mathbf{1}_{X_z^c}\frac{1-x_z}{1-|X_z|},
+\qquad
+\mathbf{1}_{Y_z^c}\frac{1-y_z}{1-|Y_z|}.
+\]
+
+Son densidades entre cero y uno. Este paso evita toda hipótesis de divisibilidad de las cardinalidades finitas. El producto \(\mu_z\) tiene masa \((1-x_z)(1-y_z)\). La unión de las demás cajas que solo usan \(3,5\) tiene área \textbf{estrictamente menor} que \[
+B_i=\frac32\,\frac54-1-\mathbf{1}_{i\ge1}/3-\mathbf{1}_{i=2}/5,
+\qquad i=0,1,2.
+\] El índice $i$ cuenta cuántas etiquetas de la lista ordenada $(135,225)$ se han observado. Después de retirar las familias anteriores solo quedan pares de exponentes \((2+a,1+b)\) con \(a,b\ge0\) y las exclusiones indicadas. Cada par se usa a lo sumo una vez y los pares de la familia real son finitos. La cota estricta se conserva aunque cualquiera de las exclusiones haya sido ficticia.
+
+\newpage
+\subsection{2. Cobertura de una fibra y masa transmitida}\label{cobertura-de-una-fibra-y-masa-transmitida}
+
+Fijado un punto del plano libre de esas cajas, para cada entero \(n>1\) formado con los siete primos posteriores se cuenta el número de cajas activas de etiquetas \(3^i5^j n\). Aumentamos el conteo a \(Z_n\) completando la unidad \((i,j)=(0,0)\) y los cuatro pares \((1,0),(2,0),(0,1),(1,1)\) si faltan o no tocan \(G\). Los cuatro pares se colocan en una rama, una fila, una columna y un bloque, respectivamente. Las posiciones son fijas en el plano, con índice \(\xi_n\in\{0,\ldots,279\}\). Basta completar los cofactores que realmente intervienen y los observados. En los demás se puede tomar \(Z_n=1\) y mayorarlos después con cuatro marcas adicionales. Esto evita construir una cobertura ficticia infinita.
+
+Procesamos en orden los primos \(P=(7,11,13,17,19,23,29)\), con \(K=(k,4,4,6,8,12,16)\) y \(k\) entre 1 y 3. Si \(Y_p\) domina la fracción prohibida en la siguiente coordenada y \(c_p=(p-1)/(p-1-K_p)\), se carga \[
+D_p=(1-c_p+c_pY_p)_+.
+\] Se transmite \((1-D_p)_+\) uniformemente sobre el complemento real de los prefijos prohibidos de las cajas cuyo último primo es \(p\). Si la masa es positiva, \(Y_p<1\) y la densidad respecto de la uniforme es a lo sumo \(c_p\). Si es cero, el coste cubre toda pérdida de masa. Cada coste se integra contra la masa entrante. Como al final cualquier punto superviviente contradice la cobertura, la suma de los costes integrados vale al menos 1.
+
+Para \(p>7\) usamos como \(Y_p\) la suma de las medidas \(p^{-e}\) de las cajas activas cuyo último primo es \(p\), que concuerdan con la historia anterior. Para \(p=7\) la aumentamos, si hace falta, hasta \[
+\alpha=\tfrac16+h_z(\xi_7)/7+g_z/49
+\] donde \(h_z\) cuenta las cuatro marcas que inciden en \(z\) y \(g_z\) es \(h_z(\xi_{49})\) si se usa esa observación, o cero. Para \(N\) al menos 2 y al menos la altura real de \(7\) resulta \[
+6Y_7\le 1+\sum_{e=1}^N(6/7^e)(Z_{7^e}-1).
+\] Tanto la suma real como \(6\alpha\) quedan acotadas por la derecha. En la aplicación de Jensen, la masa geométrica restante \(7^{-N}\) se asigna a la carga 1, cuyo coste \((1-k)_+\) es cero.
+
+\subsubsection{Comparación de prefijos}\label{comparaciuxf3n-de-prefijos}
+
+Para incrementos no negativos \(a_j\), indicadores \(I_j\) y una función convexa, creciente y no negativa \(F\), se tiene, con \(A_j=\sum_{\ell\le j}a_\ell\), \[
+ F\!\left(b+\sum_j a_jI_j\right)
+ \le F(b)+\sum_j I_j\big(F(b+A_j)-F(b+A_{j-1})\big).
+\] Cada incremento de la izquierda es mayor o igual que cero y está acotado haciendo presentes los indicadores previos. Tras integrar se puede aumentar tanto la masa total como las masas de cada indicador. Si sus cotas son decrecientes, la expresión obtenida coincide con la de indicadores anidados de esas masas.
+
+Se ordenan los indicadores por longitud de prefijo creciente. Prefijos de igual longitud reciben la misma cota aunque sus residuos difieran. Para el coste en \(p\) se aplica el argumento en orden inverso a las coordenadas anteriores, condicionando en las que aún quedan. Un prefijo de longitud positiva \(a\) de la coordenada \(r\) tiene masa a lo sumo \(c_r/r^a\) por unidad entrante. Las dependencias ya eliminadas quedan sustituidas por leyes independientes de la historia. Las bisagras resultantes siguen siendo convexas crecientes en la carga restante. En consecuencia se pueden usar profundidades independientes \(T_r\) con \[
+\Pr(T_r\ge a)=c_r/r^a,\qquad a\ge1.
+\] Cuando se conoce \(\alpha\), en \(7\) la masa total transmitida es a lo sumo \(M=\min(1,c_7(1-\alpha))\). Como \(\alpha\le1/6+4/7+4/49<6/7\), tenemos \(M\ge c_7/7\). Se dejan intactas las masas positivas y se multiplica únicamente el átomo cero por \(\gamma=(M-c_7/7)/(1-c_7/7)\). El coste en el propio \(7\) se mantiene íntegro.
+
+Para cada realización de las profundidades, \(L\) es el conjunto de productos de los primos anteriores con exponentes de 0 a \(T_r\). Al sustituir las cargas reales por las completadas y aplicar Jensen con pesos \((p-1)/p^e\), el coste de la etapa queda acotado por la media, con la ley indicada, de \[
+\frac{1}{p-1-K_p}\sum_{e\ge1}\frac{p-1}{p^e}
+\left(\sum_{d\in L} Z_{dp^e}-K_p\right)_+.
+\] Basta inicialmente usar las profundidades reales, acumulando en el último átomo toda la masa de la cola. Refinar este átomo y permitir divisores nuevos solo aumenta la expresión. La integrabilidad sigue de la identidad ordinaria \(\mathbb{E}|L|=\prod_{r<p}(1+c_r/(r-1))\) y de la acotación de \(Z_n\) para una familia finita.
+
+\newpage
+\subsection{3. Agrupar los precios antes de maximizar}\label{agrupar-los-precios-antes-de-maximizar}
+
+Llamamos bisagra de umbral $j$ a la función $t\mapsto(t-j)_+$. Para \(m=|L|\ge K_p\), la bisagra es exactamente \(m-K_p+\sum_{d\in L}(Z_{dp^e}-1)_+\). Para \(m<K_p\), escribimos \(K_p=\ell m+b\), \(0\le b<m\). Asignamos a \(d=1\) el umbral \(\ell\) y a los demás la combinación de los umbrales \(\ell,\ell+1\) con pesos \(1-b/(m-1),b/(m-1)\). En el caso \(m=1\) solo se usa el primer umbral. Cada precio domina la carga menos el umbral medio y es no negativo. La suma de los umbrales medios es \(K_p\), lo que prueba la cota de la bisagra entera.
+
+Usando la ley ordinaria para la parte constante se obtiene \[
+d_k=\sum_p \frac{\mathbb{E}_{\rm ord}(m-K_p)_+}{p-1-K_p}.
+\] La ley con descuento está dominada por la ordinaria. El cálculo racional de \(d_k\) requiere solo el primer momento y los estados \(m<K_p\). Si \(d_k<1\), la suma de los precios restantes dividida por \(1-d_k\) es al menos 1 en todo punto libre.
+
+Para cada celda se fijan pesos \(w_{k,z}\ge0\) con \(w_z=\sum_k w_{k,z}\le1\). Se suman las desigualdades normalizadas con esos pesos. La integral de los precios en todas las celdas debe exceder \[
+R=\sum_{z\in G} w_z(1-x_z)(1-y_z)-B_i.
+\] En efecto, las demás cajas mixtas quitan estrictamente menos que \(B_i\) de masa ponderada, y extender la integración de los precios a esas cajas solo aumenta el miembro superior.
+
+Llamamos tarifa al conjunto de coeficientes de bisagras que se evalúan en una misma carga. El cálculo retiene para cada \(p>7\) a \(d=1\) y cada \(d\) primo anterior. Para cada uno, la distribución de los umbrales no depende del exponente actual \(e\). Como $\sum_{e\ge1}(p-1)/p^e=1$, la media de los costes de esas colocaciones está acotada por el mayor coste de una sola colocación. Para el resto se separan los umbrales \(j\) y los estratos \(s\) dados por \(T_7=0\) y \(T_7>0\). Fijados \(s,j\), cada término concreto tiene coeficiente \[
+\rho_{p,d,e,j,s}\frac{\Pr_k(s)}{1-d_k}
+\begin{cases}
+\gamma_{k,z}&s=0,\\
+1&s=1.
+\end{cases}
+\] El factor \(\rho\) no depende de \(k\) ni de la celda. Esto se debe a que, condicionado a ser positivo, \(T_7\) tiene masa \(6/7^t\) en \(t\ge1\), y las leyes posteriores y la asignación de umbrales son fijas. Así, después de mezclar los \(k\), cada término de un grupo tiene el mismo coste espacial salvo un múltiplo no negativo. Al maximizar por separado cada colocación se obtiene a lo sumo la suma de los múltiplos por el supremo de esa función espacial. Esta justificación no exige que cofactores distintos tengan la misma marca real.
+
+En \(7\) se separa el exponente 1, de peso \(6/7\), y el grupo \(e\ge2\), de peso \(1/7\). Si se observa \(49\), su peso \textbf{relativo al segundo grupo} es \(6/7\). Si \(B\) es la cota general de ese grupo y \(B_j\) su cota para la marca observada, entonces \((6B_j+B)/7\) es válida. Redondear hacia abajo el ahorro \(6(B-B_j)/7\) conserva una cota superior. Si se usa también el descuento de \(49\), la marca en ambos cálculos debe coincidir.
+
+\subsection{4. Planos de precio y capas}\label{planos-de-precio-y-capas}
+
+En cada celda la comparación de prefijos se aplica dos veces, primero a un eje y luego al otro. La medida es producto y cada prefijo adicional tiene masa a lo sumo la menor de su longitud y la masa del eje. Para enteros \(u,v\ge0\) se obtienen los factores \[
+\begin{aligned}a_z(u)&=\min(1-x_z,3^{-u})-\min(1-x_z,3^{-u-1}),
+\\ b_z(v)&=\min(1-y_z,5^{-v})-\min(1-y_z,5^{-v-1}).\end{aligned}
+\] Los únicos factores que pueden cambiar al variar los presupuestos son \[
+a_z(0)=(2/3-x_z)_+,\qquad a_z(1)=2/9-(x_z-2/3)_+,\qquad b_z(0)=4/5-y_z.
+\] Antes del recorte el número de posiciones de cada tipo se deduce enumerando los pares \((i,j)\) de exponentes de \(3,5\) hasta \(2+u,1+v\). Hay una unidad base, una rama, \(1+u\) filas, \(1+v\) columnas, \(1+v\) bloques y \(D=(1+u)(1+v)\) celdas individuales. Las posiciones faltantes se pueden asignar arbitrariamente, aumentando solo el mayorante. Las posiciones ya observadas se mantienen.
+
+\newpage
+\subsubsection{Orden de la interpolación}\label{orden-de-la-interpolaciuxf3n}
+
+Para una disposición fija, antes de maximizar, tanto la integral mayorada como la reserva son afines por separado en las tres distribuciones de presupuestos sobre filas, columnas y bloques, siempre que cada \(x_z\) permanezca en un mismo tramo de las fórmulas. Sin \(135\) se tiene \(x_z\le1/2\). Si se observa \(135\), ya está fijada la fila de \(27\). En la celda afectada, la coincidencia de filas da \(2/3\le x_z\le5/6\) y la no coincidencia da \(x_z\le1/2\). Basta, pues, interpolar en los \(5\cdot4\cdot7=140\) vértices con \textbf{los mismos pesos de celda} para todos ellos. Las operaciones de maximización y redondeo se efectúan después de fijar el vértice. No se requiere convexidad del mínimo de las dos cotas siguientes.
+
+Si se fijan las posiciones \(r,c,t\) de \(27,25,75\), los vértices de las distribuciones normalizadas son \((2e_r+e_{r'})/3,(4e_c+e_{c'})/5,(4e_t+e_{t'})/5\). En una primera fase sin \(135\) se pueden evaluar por interpolación desde los vértices libres. Los productos de los coeficientes tienen denominador común 75. La mezcla se aplica por separado a los costes y a las reservas.
+
+\subsubsection{Dos cotas con el orden correcto de máximos}\label{dos-cotas-con-el-orden-correcto-de-muxe1ximos}
+
+Sea \(P_z\) el precio convexo creciente de una tarifa en la celda, incluyendo \(a_z(u)b_z(v)\). Para las cuatro marcas primarias \(\xi=(b,r,c,t)\) y una marca de sustitución \(\eta=(b,r',c',t')\), sea \(n_z\) la carga de la unidad, rama y los \(1+u,1+v,1+v\) representantes concentrados en \(r',c',t'\). Definimos \[
+A_{uv}(\eta)=\sum_z P_z(n_z)+\max_z\big(P_z(n_z+D)-P_z(n_z)\big).
+\] Elegir uniformemente un representante de cada grupo y multiplicar su vector por la multiplicidad del grupo conserva la carga en esperanza. Jensen da una cota superior para la suma de precios. Para las tres elecciones de fila, columna y bloque se distingue si se escoge la primaria o una de las demás. De este modo, la cota por capa para \(\xi\) es \[
+F_{uv}(\xi)=
+\frac{\displaystyle\sum_{I\subseteq\{r,c,t\}}
+\bigg(\prod_{j\in I}d_j\bigg)\max_{\eta:\ \eta_j=\xi_j\ (j\notin I)} A_{uv}(\eta)}
+{(1+u)(1+v)^2},\qquad (d_r,d_c,d_t)=(u,v,v).
+\] La rama nunca cambia. Para una tarifa que exige marca común se maximiza en \(\xi\) \textbf{después} de sumar \(F_{uv}(\xi)\) en todas las capas. Cuando se permite una relajación independiente, un máximo de la suma está acotado por la suma de los máximos manteniendo fija la rama.
+
+Una segunda cota fija además la celda \(\ell\) de \(45n\) y aplica Jensen solo a los \(u,v,v,D-1\) representantes restantes. Para cada elección de los tres primeros queda una carga \(m_z\) antes de las celdas individuales. Escribamos \(\Delta_z(t)=P_z(m_z+t)-P_z(m_z)\). La cota es \[
+\sum_z P_z(m_z)+
+\max\left\{\Delta_\ell(D),\ \Delta_\ell(1)+\max_z\Delta_z(D-1)\right\}.
+\] La primera opción representa la coincidencia de los dos lugares y la segunda incluye todas las elecciones distintas. Se maximiza sobre los representantes adicionales en la capa, se suma en capas, y solo entonces se maximiza en \(\ell\). Para cada \(\xi\) se puede tomar el menor de los dos mayorantes antes de maximizar en \(\xi\).
+
+Hay un detalle de redondeo importante. Las diferencias de precios redondeados no tienen que dominar por sí solas las diferencias reales. Para cada alternativa admisible, los términos iniciales se cancelan con los sustraídos en el incremento. Queda una suma de precios evaluados en sus cargas finales. El redondeo por exceso de cada uno domina esa suma. En la segunda opción basta aplicar esto a las parejas de lugares distintos. La coincidencia está cubierta por la primera opción. La convexidad se usa siempre para los precios exactos.
+
+Si se visita cada \(\xi\) en orden decreciente de la primera cota, se puede parar cuando esta no supera el mejor mínimo ya alcanzado. Las posiciones que generan ahorros individuales deben visitarse todas. Si se omite el refinamiento de una fila porque ya se satisface la desigualdad, no se le atribuye ahorro alguno.
+
+\newpage
+\subsubsection{Una cota uniforme para las capas omitidas}\label{la-cola-y-los-exponentes-arbitrarios}
+
+Cada factor recortado está acotado por el factor sin recorte, pues el mínimo con una constante es creciente y de Lipschitz 1. Las ramas cubren a lo sumo doce celdas, las filas cuatro, las columnas cinco y los bloques tres. Por ello la suma de las cargas en una capa no excede \[
+\Lambda(u,v)=|G|+12+4(1+u)+8(1+v)+(1+u)(1+v).
+\] Sea \(L_*\) la suma de todas las pendientes de los precios normalizados, mayoradas antes de aplicar pesos y descuentos. La suma fuera de \(0\le u<12,\ 0\le v<9\) está acotada por \[
+L_*\left[3^{-12}\Lambda(12+1/2,1/4)+5^{-9}\Lambda(1/2,9+1/4)\right].
+\] Con las masas sin recorte, los índices son geométricos independientes. Sus medias son \(1/2\) y \(1/4\), y al condicionar a superar cada corte se suma el corte correspondiente. La fórmula se sigue por bilinealidad y subaditividad de la unión de las dos colas. Todos los términos son no negativos. La cota domina cualquier rectángulo finito de exponentes y no presupone que una caja de altura superior al corte sea imposible.
+
+\subsection{5. Cálculo de los máximos}
+Los pesos de celda se expresan en milésimas, las tarifas en unidades de $10^{-9}$ y las reservas en unidades de $1/120\,000$. Para cada $k$ se redondea por exceso el coeficiente de cada función $(n-j)_+$ después de normalizar. Hay dos tarifas para $7$, otras $2+3+4+5+6+7=27$ para los divisores distinguidos de las etapas posteriores y doce tarifas residuales. La suma de las pendientes enteras es, en orden de $k$, $1\,280\,246\,925$, $1\,377\,820\,778$ y $1\,541\,158\,670$. Para la cola se suman las pendientes de los topes usados y se redondea por exceso al final.
+
+En cada tarifa, sea $C_{k,s}(n)$ la parte de la curva entera del estrato $s$. Con $W_{k,z}=1000w_{k,z}$, $h=h_z(\xi_7)$ y $g=g_z$, usamos
+\[
+ d=49(6-k)-42,\quad a=d-(42h+6g+49(1-k))_+,\qquad
+ \sum_k\left\lceil\frac{W_{k,z}(a C_{k,0}(n)+d C_{k,1}(n))}{1000d}\right\rceil .
+\]
+El cociente $a/d$ es exactamente $\gamma$. Dentro de la suma se calculan $a,d$ para el $k$ correspondiente. Para omitir el descuento basta tomar $a=d$. Las tarifas de la etapa de $7$ se cargan en el segundo estrato.
+
+\subsubsection{La esquina y las once columnas}
+En la primera fase se usa $w_{2,z}=1$ en cada celda. Para $v=0$, sea $e$ el indicador de coincidencia de rama, $f$ el de fila y $h'$ el número de coincidencias de columna y bloque con la marca auxiliar. La masa $a$ pertenece a $\{35,77,119,154\}$. La carga y el tipo son
+\[
+ n=1+e+h'+f(u+1),\qquad t=8(\lfloor a/35\rfloor-1)+4f+e+h'\in\{0,\ldots,31\}.
+\]
+Agrupamos la suma inicial acumulando el peso de \emph{cada} celda del tipo $t$. Para maximizar el incremento se incluye el peso en el tipo. Solo se elimina un incremento si alguno retenido lo domina en todas las tarifas y todos los niveles del grupo. Esta comprobación reduce $8\,504\,204$ términos a $764\,011$. El recálculo directo de los $5\,072\,256$ valores redondeados, incluidos los repetidos por simetría, produjo las mismas entradas.
+
+\subsubsection{Dónde es necesaria la marca común}
+Una terna consta de un grupo de descuentos, una tarifa y un vértice representativo. En las $439\,047$ ternas independientes se probaron las dos ramas. En las otras $2\,808$ ternas el coste independiente excede el presupuesto. Para ellas se evaluaron las $280$ marcas completas por terna. De las $200\,262$ marcas retenidas tras las simetrías, $2\,853$ alcanzan el presupuesto y ninguna lo rebasa. El margen positivo mínimo es una unidad. La rama permanece fija al sumar capas independientes.
+
+Es posible reducir el número de sumandos que requieren marca común. Sean $F_l$ y $C_l$ los importes enteros independiente y marcado de una capa $l$, con la misma rama. Como $C_l\le F_l$, basta retener las capas cuyos ahorros $F_l-C_l$ cubran el exceso de $\sum_l F_l$ sobre el presupuesto. Tomar los mayores ahorros da el menor número posible para cada marca. Bastaron $338\,857$ de los $21\,628\,296$ pares de marca retenida y capa, una reducción del $98{,}43\,\%$. El control completo se efectuó también sin esa reducción.
+
+\newpage
+\subsection{6. Cobertura finita y contradicción}
+Codificamos una marca por $140b+28r+7c+t$, con $b,r,c,t$ empezando en cero. Un vértice se codifica por $28r+7c+t$. Los bloques se numeran en orden de rama y columna, omitiendo el bloque eliminado. Cada forma se especifica por la rama del bloque borrado en la columna cero y la fila y columna de la celda borrada. Las seis ternas utilizadas son
+\[
+ (0,2,0),\ (0,2,1),\ (1,0,0),\ (1,0,1),\ (1,2,1),\ (0,0,1).
+\]
+Para cada forma se enumeran las permutaciones de filas dentro de cada rama y las permutaciones de columnas que conservan el conjunto activo. Se transporta el índice del bloque por la misma permutación de columnas. La acción conserva incidencias, masas y precios. Se escoge el menor par de códigos de $\xi_7$ y del vértice de $27,25,75$ en cada órbita. Las $6\cdot280\cdot140=235\,200$ claves dan $40\,698$ representantes.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Familia & Representantes & Comparaciones finales \\
+\midrule
+Inicial, interpolación de 140 vértices & 38\,586 & 5\,402\,040 \\
+Intermedia, con agrupación de filas & 209 & 21\,000 \\
+Ordinaria, con pesos por celda & 1\,900 & 253\,988 \\
+Secundaria, con observaciones adicionales & 3 & 199\,920 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsubsection{Cómo se elige la cota}
+En la fase inicial, para la primera tarifa se mantiene fija la marca de $7$. En la segunda se maximiza conservando una marca por suma de capas. En cada tarifa restante se usa la cota independiente o la de marca común según la selección de esa terna. Cada selección es válida por separado. Se permite prescindir del descuento de $7$ en todo un grupo porque los coeficientes son no negativos.
+
+Se regeneró la contribución de $7$, la de las potencias superiores de $7$ y los presupuestos para los otros 39 perfiles. La suma, incluida la cola, se comparó con la reserva en todas las mezclas. La mayor razón en esta fase fue $434\,374\,942\,643/434\,375\,000\,000$. En las demás fases se recalcularon los costes y reservas de las $505\,540$ parejas de origen antes de seleccionar o agrupar.
+
+En las 209 claves intermedias se emplea solo el segundo tope y en las ordinarias se leen tres pesos por celda. Las dos familias admiten la segunda cota de la sección 4 cuando la primera sobrepasa el presupuesto. En ambos casos se contrasta cada vértice antes de agrupar filas. Una permutación de filas dentro de una rama solo se usa si conserva celdas, pesos, marca de $7$ y vértice inicial.
+
+Las tres claves secundarias son $(2,j,47)$, con $j=11,151,207$. Se permiten las dieciséis posiciones de $135$, las dieciséis de $225$ y las $280$ de la marca de $49$. Una observación que no se necesita se deja libre. Las columnas admitidas de los 107 registros cubren exactamente una vez cada una de las $3\cdot16^2\cdot280=215\,040$ asignaciones. Las posiciones se eligen antes de interpolar y el mismo vector de pesos sirve en los 140 vértices. Se verifican incluso las 74 columnas descartadas. Para la cobertura se admiten solo las $1\,428$ que satisfacen, según $j$, el límite $999\,997\,184$, $999\,975\,870$ o $999\,999\,610$ en milmillonésimas.
+
+\medskip
+\hlbox{\textbf{Conclusión.} Para todos los casos utilizados, el coste entero $A$ y la reserva entera $B$ satisfacen
+\[
+ B>0,\qquad 120\,000 A\le 999\,999\,980 B < 10^9 B.
+\]
+Por interpolación, el coste real es menor que $R$. La sección 3 exige que sea mayor que $R$. La contradicción excluye todo soporte de tamaño a lo sumo nueve. Por tanto $\boldsymbol{\omega(Q)\ge10}$.}
+
+El máximo de las razones del certificado original se alcanza en la forma 3, marca 187, vértice inicial 49 y residual 39. Da $A=9\,120\,124\,813$ y $B=1\,094\,415$. La razón reducida es $9\,120\,124\,813/9\,120\,125\,000$. El margen respecto de 1 es exactamente $187/9\,120\,125\,000$.
+
+\subsubsection{Comprobación adicional del margen}
+En ese único vértice, \texttt{peak24.py} recorre sin parada anticipada las 41 tarifas y las 280 marcas. Recalcula las dos cotas en las 108 capas, con la primera tarifa evaluada finalmente en la marca de $7$. El coste pasa de $9\,169\,126\,366$ antes del refinamiento a $9\,086\,482\,562$ después. Ambos importes incluyen la cola de $374\,949$. Este control utiliza una implementación de la geometría en NumPy y las fracciones del libro de tarifas.
+
+Al sustituir solo ese coste, conservando la reserva, el máximo de las $495\,180$ comparaciones posteriores sin agrupar es $625\,312\,399/625\,312\,500$. El máximo global pasa a ser el de la fase inicial. Así, el margen respecto de 1 aumenta a $57\,357/434\,375\,000\,000$, más de seis veces el original. Esta mejora se comprueba por separado en \texttt{extra24.sh} y no interviene en la contradicción anterior.
+
+\newpage
+\subsection{7. Cómo verificar el cálculo}
+Este borrador usa la revisión \texttt{e5b4087} de \texttt{bmr3/Erdos7} y los programas de la revisión 24. El fichero \texttt{verify24.sh} reproduce la parte aritmética. Las aserciones de Python y de C++ deben estar activas. Se usan enteros de precisión arbitraria, racionales y operaciones con enteros de 64 bits en los bucles acotados.
+
+\subsubsection{Comprobaciones de las entradas}
+\texttt{audit\_prices12.py} obtiene por una segunda recurrencia las tarifas de los tres topes. Para cada producto $m$ conserva la probabilidad y el primer momento en el estado $\min(m,K_p)$ junto al conjunto de primos activos. En el estado saturado, la esperanza de $(m-K_p)_+$ es el primer momento de ese estado menos $K_p$ veces su masa. En los demás estados vale cero. La comprobación incluye las $49\,200$ entradas y los factores de descuento.
+
+En detalle, sean $K=K_p$ y $x=1+T_r$ para $r<p$. Para $x=1$ la masa es $1-c_r/r$. Para $2\le x<K$ vale $c_r(r-1)/r^x$. El último grupo $x\ge K$ tiene masa $c_r/r^{K-1}$ y media condicional $K+1/(r-1)$. En cada transición se multiplican por separado las masas y los primeros momentos sin normalizar, y se suman los resultados que llevan al mismo estado. Así se incluye la cola entera de la ley ordinaria.
+
+\texttt{ledger21.py} regenera los presupuestos iniciales desde el cálculo de los máximos. En \texttt{front24.py} la lista de claves propone qué prueba aplicar. El verificador exige la igualdad de conjuntos con las órbitas y recalcula las mezclas completas. Los indicadores de éxito de la lista por sí solos no prueban la desigualdad.
+
+\texttt{columns24.py} usa la poda de incrementos. \texttt{common24.py} reconstruye las proyecciones por enumeración de las ocho elecciones y suma las 108 capas. \texttt{cross24.py} compara los importes exportados con un segundo cálculo que recorre las marcas sin poda y los vértices sin comprimir. \texttt{later24.py} comprueba los registros restantes a partir de las tablas originales, sus pesos y sus reservas. Los detalles de la selección están en \texttt{Later24.md}.
+
+\texttt{margin24.py} vuelve a leer las $495\,180$ comparaciones posteriores seleccionadas antes de agrupar filas. Para encontrar el máximo, descarta por producto cruzado todas las razones que no superan $999\,999\,000/10^9$ y compara el resto con fracciones de precisión arbitraria. La razón máxima inicial, obtenida por el mismo procedimiento, queda por debajo del máximo posterior.
+
+\subsubsection{Seguridad de los enteros}
+La carga máxima es $1+1+12+2\cdot9+12\cdot9=140$. Una tarifa local es a lo sumo $400\cdot10^9$. Hay a lo sumo 17 celdas, peso entero a lo sumo 64 y multiplicidad total a lo sumo $12\cdot9^2$. También en los casos recortados, el denominador de masa está acotado por $3^{12}5^9$. Por ejemplo,
+\[
+ 12\cdot9^2(20\cdot64\cdot400\cdot10^9+3^{12}5^9)<2^{63}.
+\]
+La segunda cota suma a lo sumo dos incrementos. Para las mezclas se comprueba la cota previa $A<2^{37}$ y se usa $75\cdot120\,000\cdot2^{37}<2^{63}$. Las comparaciones de fracciones que exceden esta escala se realizan con enteros de precisión arbitraria.
+
+\subsubsection{Alcance del control formal}
+Los teoremas \texttt{allIndependent} y \texttt{allCommon} comprueban en Lean 4.28.0 las sumas suministradas frente a \texttt{BankData21}. El primero usa la esquina, las once columnas y la contribución agregada de las 96 capas restantes. El segundo usa cuatro subtotales para cada marca completa. La prueba controla que no haya acarreo entre los campos de 64 bits. Los 119 lotes se comprueban con \texttt{decide +kernel}. La repetición de \texttt{Complete24} con \texttt{leanchecker --fresh} terminó con éxito. Los dos teoremas solo dependen de \texttt{propext}, \texttt{Classical.choice} y \texttt{Quot.sound}.
+
+\texttt{allVertices} prueba que en cada entrada independiente, para cada uno de los 140 vértices, se paga la suma independiente o existe una entrada del mismo grupo y tarifa que paga las 280 alternativas contra un presupuesto a lo sumo igual. \texttt{selected\_bills} descodifica los índices originales de \texttt{Selection20} y acredita una comparación de las 280 marcas por cada índice.
+
+La generación de las cifras desde las disposiciones geométricas y su cobertura se verifican externamente. Falta probar en Lean la identificación con los máximos geométricos, el transporte de las órbitas y las tres familias de desigualdades posteriores. La conclusión del apartado 6 es una prueba asistida por computadora propuesta para revisión. El paquete no contiene una declaración incondicional de rango diez aceptada por el kernel.
+\end{document}

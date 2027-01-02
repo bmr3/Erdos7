@@ -1,0 +1,182 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Generated 119 batches
+PASS 3999 1191 223 (471, 26, 20, 114661856784023626883647503932928045584)
+PASS initial sources
+PASS full source comparison
+PASS BankData21
+PASS Packed24
+PASS Selection20
+PASS Split24x002
+PASS Split24x000
+PASS Split24x003
+PASS Split24x001
+PASS Split24x005
+PASS Split24x006
+PASS Split24x004
+PASS Split24x007
+PASS Split24x008
+PASS Split24x009
+PASS Split24x010
+PASS Split24x011
+PASS Split24x013
+PASS Split24x012
+PASS Split24x014
+PASS Split24x015
+PASS Split24x018
+PASS Split24x017
+PASS Split24x016
+PASS Split24x019
+PASS Split24x020
+PASS Split24x021
+PASS Split24x023
+PASS Split24x022
+PASS Split24x024
+PASS Split24x025
+PASS Split24x027
+PASS Split24x026
+PASS Split24x030
+PASS Split24x028
+PASS Split24x029
+PASS Split24x031
+PASS Split24x034
+PASS Split24x032
+PASS Split24x033
+PASS Split24x035
+PASS Split24x036
+PASS Split24x037
+PASS Split24x038
+PASS Split24x039
+PASS Split24x040
+PASS Split24x041
+PASS Split24x042
+PASS Split24x043
+PASS Split24x044
+PASS Split24x045
+PASS Split24x046
+PASS Split24x047
+PASS Split24x049
+PASS Split24x048
+PASS Split24x050
+PASS Split24x051
+PASS Split24x052
+PASS Split24x053
+PASS Split24x056
+PASS Split24x054
+PASS Split24x055
+PASS Split24x057
+PASS Split24x059
+PASS Split24x058
+PASS Split24x060
+PASS Split24x062
+PASS Split24x063
+PASS Split24x061
+PASS Split24x064
+PASS Split24x066
+PASS Split24x065
+PASS Split24x067
+PASS Split24x069
+PASS Split24x068
+PASS Split24x070
+PASS Split24x071
+PASS Split24x072
+PASS Split24x073
+PASS Split24x074
+PASS Split24x075
+PASS Split24x076
+PASS Split24x078
+PASS Split24x077
+PASS Split24x079
+PASS Split24x081
+PASS Split24x080
+PASS Split24x083
+PASS Split24x082
+PASS Split24x084
+PASS Split24x085
+PASS Split24x086
+PASS Split24x087
+PASS Split24x088
+PASS Split24x089
+PASS Split24x091
+PASS Split24x090
+PASS Split24x092
+PASS Split24x094
+PASS Split24x093
+PASS Joint24x000
+PASS Joint24x001
+PASS Joint24x002
+PASS Joint24x003
+PASS Joint24x004
+PASS Joint24x006
+PASS Joint24x005
+PASS Joint24x007
+PASS Joint24x009
+PASS Joint24x010
+PASS Joint24x008
+PASS Joint24x011
+PASS Joint24x013
+PASS Joint24x014
+PASS Joint24x012
+PASS Joint24x015
+PASS Joint24x017
+PASS Joint24x016
+PASS Joint24x018
+PASS Joint24x019
+PASS Joint24x020
+PASS Joint24x022
+PASS Joint24x021
+PASS Joint24x023
+PASS Complete24
+PASS Counts24
+PASS Routes24
+PASS ScanL0x02
+PASS ScanL0x00
+PASS ScanL0x01
+PASS ScanL0x05
+PASS ScanL0x03
+PASS ScanL0x04
+PASS ScanL0x08
+PASS ScanL0x06
+PASS ScanL0x07
+PASS ScanL0x10
+PASS ScanL0x11
+PASS ScanL0x09
+PASS ScanL1x01
+PASS ScanL1x00
+PASS ScanL1x02
+PASS ScanL1x03
+PASS ScanL1x05
+PASS ScanL1x04
+PASS ScanL1x06
+PASS ScanL1x07
+PASS ScanL1x08
+PASS ScanL1x11
+PASS ScanL1x09
+PASS ScanL1x10
+'OddCoverReplay24.allIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay24.allCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay24.entryCounts' does not depend on any axioms
+'OddCoverReplay24.paidAcross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.allPlans' depends on axioms: [propext, Quot.sound]
+'OddCoverReplay25.transport_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.by_origins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.allOrbitBills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.initial25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.initial_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay25.paid_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.sound' depends on axioms: [propext, Quot.sound]
+'Local25.scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.paid_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.joint_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.independent_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.common_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local25.only_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLater25.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLater25.secondary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverLater25.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.main_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.mid_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.main_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddDirect25.mid_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

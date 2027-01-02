@@ -1,0 +1,141 @@
+Generated 119 batches
+PASS source hashes of 119 modules and Complete24
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PASS BankData21
+'OddCoverReplay24.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Packed24
+'OddCoverSparse24.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverSparse24.necessary' depends on axioms: [propext, Quot.sound]
+PASS Sparse24
+'OddCoverDiscount24.discharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverDiscount24.Slice.discharge_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Discount24
+'OddCoverDiscount24.checked' depends on axioms: [propext]
+'OddCoverDiscount24.size' depends on axioms: [propext]
+PASS DiscountData24
+PASS Split24x001
+PASS Split24x000
+PASS Split24x002
+PASS Split24x003
+PASS Split24x004
+PASS Split24x006
+PASS Split24x007
+PASS Split24x005
+PASS Split24x008
+PASS Split24x010
+PASS Split24x009
+PASS Split24x011
+PASS Split24x012
+PASS Split24x015
+PASS Split24x016
+PASS Split24x013
+PASS Split24x014
+PASS Split24x017
+PASS Split24x019
+PASS Split24x018
+PASS Split24x021
+PASS Split24x020
+PASS Split24x022
+PASS Split24x024
+PASS Split24x026
+PASS Split24x023
+PASS Split24x027
+PASS Split24x028
+PASS Split24x025
+PASS Split24x029
+PASS Split24x031
+PASS Split24x032
+PASS Split24x033
+PASS Split24x030
+PASS Split24x034
+PASS Split24x035
+PASS Split24x038
+PASS Split24x036
+PASS Split24x039
+PASS Split24x037
+PASS Split24x041
+PASS Split24x040
+PASS Split24x042
+PASS Split24x044
+PASS Split24x043
+PASS Split24x045
+PASS Split24x048
+PASS Split24x046
+PASS Split24x049
+PASS Split24x047
+PASS Split24x051
+PASS Split24x050
+PASS Split24x052
+PASS Split24x053
+PASS Split24x054
+PASS Split24x055
+PASS Split24x056
+PASS Split24x057
+PASS Split24x059
+PASS Split24x058
+PASS Split24x060
+PASS Split24x061
+PASS Split24x063
+PASS Split24x062
+PASS Split24x064
+PASS Split24x065
+PASS Split24x066
+PASS Split24x067
+PASS Split24x068
+PASS Split24x069
+PASS Split24x070
+PASS Split24x071
+PASS Split24x072
+PASS Split24x073
+PASS Split24x074
+PASS Split24x075
+PASS Split24x076
+PASS Split24x077
+PASS Split24x078
+PASS Split24x079
+PASS Split24x080
+PASS Split24x081
+PASS Split24x082
+PASS Split24x083
+PASS Split24x084
+PASS Split24x085
+PASS Split24x086
+PASS Split24x087
+PASS Split24x088
+PASS Split24x090
+PASS Split24x089
+PASS Split24x091
+PASS Split24x094
+PASS Split24x092
+PASS Split24x093
+PASS Joint24x000
+PASS Joint24x002
+PASS Joint24x001
+PASS Joint24x003
+PASS Joint24x005
+PASS Joint24x004
+PASS Joint24x006
+PASS Joint24x007
+PASS Joint24x008
+PASS Joint24x010
+PASS Joint24x009
+PASS Joint24x011
+PASS Joint24x012
+PASS Joint24x013
+PASS Joint24x014
+PASS Joint24x015
+PASS Joint24x016
+PASS Joint24x018
+PASS Joint24x017
+PASS Joint24x019
+PASS Joint24x022
+PASS Joint24x020
+PASS Joint24x023
+PASS Joint24x021
+'OddCoverReplay24.allIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverReplay24.allCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Complete24
+'OddCoverReplay24.entryCounts' does not depend on any axioms
+'OddCoverReplay24.paidAcross' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Counts24
+PASS supplied sums and arithmetic lemmas

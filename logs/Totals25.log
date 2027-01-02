@@ -1,0 +1,24 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Resumen de la ejecución por fases, con reanudación de la exportación y lotes concurrentes.
+La fase aritmética usa los registros intactos de VectorA17 a VectorL17.
+PASS 2216 records, all 505540 original vertex limits
+PASS Middle   5 lotes   SHA256 de los binarios concatenados por número   5151877f33402c12246e1b912242552db14aa0338eedf09fdfee9d490af5bbbd
+PASS Main   38 lotes   SHA256 de los binarios concatenados por número   a85c894b030c5aeeb68ccaca5639b368f229dcfade09d436aa3670418bfaf464
+PASS Leaf   5 lotes   SHA256 de los binarios concatenados por número   4077045b78a323194dbfeced194419ac463a35987a1f3f832199c3054a42e456
+PASS Totals25
+PASS ReadTotals25
+PASS Majorize25
+PASS PriceRoute25
+PASS AllTotals25
+'OddCoverTotals25.valid_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.locate' depends on axioms: [propext, Quot.sound]
+'OddCoverTotals25.reduce' depends on axioms: [propext, Quot.sound]
+'OddCoverTotals25.all_bills' depends on axioms: [propext, Quot.sound]
+'OddCoverTotals25.bridgeLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.bridgeMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.bridgeMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.actualMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.actualMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.actualLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTotals25.laterCounts' does not depend on any axioms
+Siguen separadas las premisas geométricas de cada tarifa.

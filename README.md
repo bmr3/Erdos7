@@ -2,6 +2,22 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 25 · Transporte geométrico y comparaciones posteriores
+
+Lean 4.28.0 verificó la cobertura de los planes y el transporte de los máximos para las **3.999 sustituciones** de las tablas. También comprobó las sumas y los descuentos de las tres familias posteriores para **505.540 pares de origen** y su correspondencia con los campos de coste originales.
+
+La [nota de alcance y reproducción](note/Cierre25.md) separa esas conclusiones de las cotas geométricas que faltan. Se comprobaron directamente las doce capas de profundidad vertical cero en seis vértices del grupo 0, con las 39 tarifas y ambas ramas. Para dos claves posteriores se verificó el término bajo de las 108 capas. Siguen abiertas las cotas locales generales y la integración con la cadena completa de Closure23.
+
+~~~bash
+JOBS=2 bash checks/reproduce25.sh
+~~~
+
+Se requieren Lean 4.28.0 y Mathlib en rutas absolutas de `LEAN_PATH`. Los [certificados](certificates) y las instrucciones para regenerarlos están incluidos.
+
+## Revisión 24 · Prueba propuesta con verificación externa
+
+El [manuscrito](note/Erdos7_Revision24.pdf) y su [fuente](note/Erdos7_Revision24.tex) presentan el argumento y los cálculos externos. Se adjuntan los verificadores [numérico](verify24.sh), [complementario](extra24.sh) y [de sumas en el kernel](kernel24.sh), junto con los detalles de la [marca común](note/Common24.md) y de [las comparaciones posteriores](note/Later24.md).
+
 ## Revisión 23 · Ambos bordes bajos y tres cofactores simultáneos
 
 En una [compilación aislada](note/Cierre23.md), Lean 4.28.0 aceptó las **16 632 cotas de fila y columna** de la tarifa baja para los 504 grupos. Los [dos teoremas](Lean/EdgeFinal23.lean) tienen las firmas de los dos primeros campos de Initial21. El [registro de axiomas](logs/edges23.log) indica el alcance del control. Falta recompilar [Closure23](Lean/Closure23.lean) con todas las importaciones del proyecto.
