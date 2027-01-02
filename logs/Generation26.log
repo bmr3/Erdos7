@@ -1,0 +1,41 @@
+Generated 119 batches
+PASS 3999 1191 223 (471, 26, 20, 114661856784023626883647503932928045584)
+PASS initial sources
+PASS generated definitions and selection sources
+PASS 85 independent generated modules
+remaining count 21357 including fallback 18 ideal 16369
+fallback 18 left 52
+PASS all 17 generated modules
+PASS both generated modules
+PASS 48 binaries, 48 Lean readers and three links
+Lean/Book16.lean: OK
+Lean/Edge16.lean: OK
+Lean/FirstRates16.lean: OK
+Lean/MiddleFunds17.lean: OK
+Lean/Offset16.lean: OK
+Lean/Ordinary0Reserve13.lean: OK
+Lean/Ordinary1Reserve13.lean: OK
+Lean/Ordinary2Reserve13.lean: OK
+Lean/Ordinary3Reserve13.lean: OK
+Lean/Ordinary4Reserve13.lean: OK
+Lean/ProjectionReserve13.lean: OK
+Lean/Reserve13.lean: OK
+Lean/TerminalReserve13.lean: OK
+TailInputs26.lean: OK
+Samples26.lean: OK
+SamplesFour26.lean: OK
+Band0x26.lean: OK
+Band1x26.lean: OK
+Band2x26.lean: OK
+Band3x26.lean: OK
+Band4x26.lean: OK
+Band5x26.lean: OK
+Band6x26.lean: OK
+BandFour0x26.lean: OK
+BandFour1x26.lean: OK
+BandFour2x26.lean: OK
+BandFour3x26.lean: OK
+BandFour4x26.lean: OK
+BandFour5x26.lean: OK
+BandFour6x26.lean: OK
+PASS source and certificate generation only

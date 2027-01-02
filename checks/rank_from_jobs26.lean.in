@@ -1,0 +1,35 @@
+import Closure23
+import Initial26
+
+/-! Full-tree specialization. Use the historical modules as the source of
+all original definitions, including the geometric layer model. -/
+namespace OddCoverBridge26
+open Finset OddCoverLive OddCoverShape OddCoverMixed OddCoverGroups OddCoverSlots
+  OddCoverCoarse OddCoverInteger OddCoverSummary OddCoverPacked OddCoverRows18
+  OddCoverClosure20 OddCoverClosure21 OddCoverClosure23 OddCoverReplay25
+open scoped Classical
+noncomputable section
+set_option maxHeartbeats 6500000
+set_option maxRecDepth 60000
+set_option Elab.async false
+attribute [local irreducible] OddCoverBatch21.price selected20 OddCoverSum21.select frame16
+  OddCoverBits20.retain20
+
+def originalTable : Source := fun r g p =>
+  let F := frame16 (g/560)
+  weighted (leadingSite F p) 0 (vertexCode p) (tariff18 g F r)
+
+theorem to_initial23 (hi : InitialBills) (hs : SplitOrigins) : Initial23 := by
+  have h := initial_scaled hi hs originalTable (fun r g p => scaled_eq g r p)
+  have hc : Common OddCoverSum21.budget := h.1
+  have hd : Separate OddCoverSum21.budget := h.2
+  exact ⟨hc,(OddCoverBatch21.columns_iff _).mp hd⟩
+
+theorem rank_from_jobs26 (hi : InitialBills) (hs : SplitOrigins) (hl : Later21)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  rank_ten23 (to_initial23 hi hs) hl c
+end
+end OddCoverBridge26
+#print axioms OddCoverBridge26.to_initial23
+#print axioms OddCoverBridge26.rank_from_jobs26

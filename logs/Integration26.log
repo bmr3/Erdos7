@@ -1,0 +1,36 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checked modules and their #print axioms output (isolated build).
+PASS ProfileDefs26
+'OddCoverBridge26.ledger_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.code_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Profile26
+PASS OrbitDefs26
+'OddCoverBridge26.normalize_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Normalizer26
+PASS BudgetDefs26
+'OddCoverBridge26.selected_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Select26
+PASS Stream26x0
+PASS Stream26x1
+PASS Stream26x2
+PASS Stream26x3
+PASS Stream26x4
+'OddCoverBridge26.allSelected' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AllSelected26
+'OddCoverBridge26.common_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.separate_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Core26
+PASS SliceDefs26
+'OddCoverBridge26.cache_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.kept_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Cuts26
+PASS JobDefs26
+'OddCoverBridge26.both_jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS InitialJobs26
+PASS PriceDefs26
+'OddCoverBatch21.price_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS PriceCheck26
+'OddCoverBridge26.initial_jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.initial_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Initial26

@@ -2,6 +2,17 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 26 · Geometría local y tarifas posteriores
+
+El kernel de Lean 4.28.0 comprueba el grupo inicial 0 completo, con las 108 capas, las dos ramas y las 39 tarifas en los 140 vértices. También verifica las 786.240 esquinas con marca común. Bajo las cotas independientes, quedan **15.275 comparaciones comunes**. Para las tres familias posteriores se certifican todas las colas y la correspondencia de claves. La tarifa 134 tiene además 1.400 cotas de máximos verificadas en diez claves intermedias.
+
+El [teorema de comparación](Lean/Stage26.lean) conserva tres premisas. Quedan abiertas la geometría independiente de 208 grupos, la lista residual de marcas y las tarifas posteriores restantes. La [nota de alcance y reproducción](note/Cierre26.md) explica la conexión pendiente con `Initial23`, `Later21` y `rank_ten23`.
+
+~~~bash
+GENERATE_ONLY=1 bash checks/reproduce26.sh
+JOBS=1 bash checks/reproduce26.sh
+~~~
+
 ## Revisión 25 · Transporte geométrico y comparaciones posteriores
 
 Lean 4.28.0 verificó la cobertura de los planes y el transporte de los máximos para las **3.999 sustituciones** de las tablas. También comprobó las sumas y los descuentos de las tres familias posteriores para **505.540 pares de origen** y su correspondencia con los campos de coste originales.

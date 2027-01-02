@@ -1,0 +1,123 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Compilation in stages. Module inventory and axiom queries from the isolated build.
+PASS AllZero26
+'Gather26.zero_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Book26
+PASS Border26
+PASS BorderProof26
+'Border26.edge_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Components26
+'Gather26.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Edge26x00
+PASS Edge26x03
+PASS Edge26x04
+PASS Edge26x07
+PASS Edge26x08
+PASS Edge26x10
+PASS Edge26x11
+PASS Edge26x12
+PASS Edge26x56
+PASS Edge26x59
+PASS Edge26x60
+PASS Edge26x63
+PASS Edge26x64
+PASS Edge26x66
+PASS Edge26x67
+PASS Edge26x68
+PASS Edge26x84
+PASS Edge26x87
+PASS Edge26x88
+PASS Edge26x91
+PASS Edge26x92
+PASS Edge26x94
+PASS Edge26x95
+PASS Edge26x96
+PASS EdgeCheck26x0
+PASS EdgeCheck26x1
+PASS EdgeWide26
+'EdgeWide26.sound' depends on axioms: [propext, Quot.sound]
+PASS Fiber26
+'LocalBridge26.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Gather26
+PASS Horizontal26x0
+PASS Horizontal26x1
+PASS Horizontal26x2
+PASS Horizontal26x3
+PASS Indices26
+'LocalBridge26.indices' does not depend on any axioms
+PASS Joined26
+'LocalBridge26.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBridge26.jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBridge26.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS MoveCheck26x0
+PASS MoveCheck26x1
+PASS Numeric26
+'LocalBridge26.indices' does not depend on any axioms
+'LocalBridge26.iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBridge26.initial_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS PaidZero26
+'LocalBridge26.split_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBridge26.zero_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBridge26.zero_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Panel26
+PASS PanelAny26
+PASS PanelProof26
+'Panel26.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Readings26
+PASS RowsCheck26x0
+PASS RowsCheck26x1
+PASS Table26x0
+PASS Table26x1
+PASS Table26x10
+PASS Table26x11
+PASS Table26x2
+PASS Table26x3
+PASS Table26x4
+PASS Table26x5
+PASS Table26x6
+PASS Table26x7
+PASS Table26x8
+PASS Table26x9
+PASS Test26X0B0U0
+PASS Test26X0B0U1
+PASS Test26X0B0U10
+PASS Test26X0B0U11
+PASS Test26X0B0U2
+PASS Test26X0B0U3
+PASS Test26X0B0U4
+PASS Test26X0B0U5
+PASS Test26X0B0U6
+PASS Test26X0B0U7
+PASS Test26X0B0U8
+PASS Test26X0B0U9
+PASS Test26X0B1U0
+PASS Test26X0B1U1
+PASS Test26X0B1U10
+PASS Test26X0B1U11
+PASS Test26X0B1U2
+PASS Test26X0B1U3
+PASS Test26X0B1U4
+PASS Test26X0B1U5
+PASS Test26X0B1U6
+PASS Test26X0B1U7
+PASS Test26X0B1U8
+PASS Test26X0B1U9
+PASS Test26X1B0U0
+PASS Test26X1B1U0
+PASS Test26X2B0U0
+PASS Test26X2B1U0
+PASS Test26X3B0U0
+PASS Test26X3B1U0
+PASS Test26X4B0U0
+PASS Test26X4B1U0
+PASS Vertical26x0
+PASS Vertical26x1
+PASS Wide26
+'Wide26.sound' depends on axioms: [propext, Quot.sound]
+PASS ZeroDomain26
+'Zero26.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+98 modules
+leanchecker --verbose
+replaying AllZero26
+replaying Fiber26
+replaying PaidZero26

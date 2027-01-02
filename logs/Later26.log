@@ -1,0 +1,61 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checked modules and their #print axioms output (isolated build).
+PASS TailInputs26
+'OddCoverTail26.slope_ok' depends on axioms: [propext]
+'OddCoverTail26.linked_good' depends on axioms: [propext, Quot.sound]
+PASS Knobs26
+'OddCoverTail26.tailMid' depends on axioms: [propext, Quot.sound]
+'OddCoverTail26.tailSecondary' depends on axioms: [propext, Quot.sound]
+'OddCoverTail26.tailMain' depends on axioms: [propext, Quot.sound]
+PASS TailLedger26
+'OddCoverTail26.insert_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS SourceRates26
+'OddCoverTail26.lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.lookup_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.lookup_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.entry_limits' does not depend on any axioms
+PASS Lookup26
+'OddCoverTail26.middle26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.main26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.secondary26' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AllSources26
+'OddCoverTail26.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Linear26
+'OddCoverTail26.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Envelope26
+PASS Bands26
+'OddCoverTail26.paid_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS BandProof26
+PASS Samples26
+PASS SamplesFour26
+PASS Band0x26
+PASS Band1x26
+PASS Band2x26
+PASS Band3x26
+PASS Band4x26
+PASS Band5x26
+PASS Band6x26
+PASS BandFour0x26
+PASS BandFour1x26
+PASS BandFour2x26
+PASS BandFour3x26
+PASS BandFour4x26
+PASS BandFour5x26
+PASS BandFour6x26
+'OddCoverTail26.get_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Attach26
+'OddCoverTail26.get_peakFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AttachFour26
+'OddCoverTail26.tariff134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.at_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Complete26
+'OddCoverTail26.tariff134Four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.at_markFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS CompleteFour26
+'OddCoverTail26.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Restore26
+'OddCoverTail26.reduce_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Combine26
+'OddCoverTail26.ten_tariff134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverTail26.middleTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Later26

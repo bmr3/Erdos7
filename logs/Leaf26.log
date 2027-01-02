@@ -1,0 +1,13 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checked modules and their #print axioms output (isolated build).
+'OddCoverBridge26.terminal_unique' depends on axioms: [propext, Quot.sound]
+'OddCoverVectors.entryAt18_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS LeafKey26
+'OddCoverBridge26.terminal_for' depends on axioms: [propext, Quot.sound]
+'OddCoverBridge26.row_for' depends on axioms: [propext, Quot.sound]
+'OddCoverBridge26.entry_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.terminal_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverBridge26.first_code' depends on axioms: [propext, Quot.sound]
+PASS LeafMarks26
+'OddCoverBridge26.secondary_by_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS LeafBills26

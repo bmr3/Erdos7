@@ -1,0 +1,59 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PASS Patterns26
+PASS Corner26
+PASS Word26
+'CommonCorner26.verify_sound' depends on axioms: [propext, Quot.sound]
+PASS Mask26
+'CommonCorner26.valid_mask' depends on axioms: [propext, Quot.sound]
+PASS CornerProof26
+'CommonCorner26.info_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS CornerMax26
+'CommonCorner26.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.joint_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Prune26
+PASS Room26
+'CommonCorner26.over_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Across26
+'CommonCorner26.reduce_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Drop26
+'CommonCorner26.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.by_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Jobs26
+'CommonCorner26.via_jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS CCBatch26x0
+PASS CCBatch26x1
+PASS CCBatch26x2
+PASS CCBatch26x3
+PASS CCBatch26x4
+PASS CCBatch26x5
+PASS PruneBlock26x0
+PASS PruneBlock26x1
+PASS PruneBlock26x2
+PASS PruneBlock26x3
+PASS PruneBlock26x4
+PASS PruneBlock26x5
+PASS AllCorners26
+'CommonCorner26.all_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.reduce_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.marked_from_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Pruned26
+'CommonCorner26.certs' depends on axioms: [propext, Quot.sound]
+'CommonCorner26.job_count' depends on axioms: [propext, Quot.sound]
+'CommonCorner26.full_count' does not depend on any axioms
+PASS SparseInitial26
+'CommonCorner26.outside_jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.initial_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ShadowDef26
+PASS ShadowProof26
+'Masked26.edge_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS MaskedExtra26
+'CommonCorner26.viaLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ShadowBook26
+PASS Shadow26x1719
+PASS Shadow26x1775
+PASS ExtraRoutes26
+PASS Reduced26
+'CommonCorner26.caps_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.remaining_count' depends on axioms: [propext, Quot.sound]
+'CommonCorner26.initial_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCorner26.outside_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
