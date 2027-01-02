@@ -1,0 +1,19 @@
+PASS historical transfer sources
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+'History27.every' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS HistoryRead27
+'History27.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History27.columns_of_split' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+PASS HistoryColumns27
+'History27.columnsTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'History27.initial' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS ColumnsTransfer27
+replaying ColumnsTransfer27

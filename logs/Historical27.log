@@ -1,0 +1,55 @@
+PASS 78 historical files
+PASS 25 modules and historical input list
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PASS Historical27
+PASS Chunk27x0
+PASS Chunk27x1
+PASS Chunk27x2
+PASS Chunk27x3
+PASS Interior27
+PASS ColumnsDefs27
+'OddCoverRows18.scaled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.exact_jobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.to_initial23' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ToInitial27
+PASS Reserve27x0
+PASS Reserve27x1
+PASS Reserve27x2
+PASS Reserve27x3
+PASS Reserve27x4
+PASS Reserve27x5
+PASS Reserve27x6
+PASS InvoicesDefs27
+'OddCoverIntegration27.tail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Mass27
+'OddCoverIntegration27.bill_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS BillN27
+'OddCoverIntegration27.leafOrder' does not depend on any axioms
+'OddCoverIntegration27.allMain' does not depend on any axioms
+PASS Cases27
+'OddCoverIntegration27.direct_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.secondary_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.to_later18' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ToLater27
+'OddCoverDirect20.later_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS DirectTransport27
+PASS CostsDefs27
+PASS MiddleDefs27
+'OddCoverIntegration27.to_later20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.exact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.margin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.to_later21' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS MiddleGap27
+'OddCoverIntegration27.initial_and_later20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.rank_exact27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoverIntegration27.rank_via23' depends on axioms: [propext, Classical.choice, Quot.sound]
+OddCoverIntegration27.rank_exact27 (hi : OddCoverReplay25.InitialBills) (hs : OddCoverBridge26.SplitOrigins)
+  (hl : Stage26.Bills) (columns_iff : OddCoverIntegration27.ColumnsTransfer)
+  (initial_sound : OddCoverIntegration27.InitialTransfer) (rank_ten20 : OddCoverIntegration27.Rank20) {L : ℕ}
+  {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+OddCoverIntegration27.rank_via23 (hi : OddCoverReplay25.InitialBills) (hs : OddCoverBridge26.SplitOrigins)
+  (hl : Stage26.Bills) (hm : OddCoverIntegration27.MiddleMargin) (columns_iff : OddCoverIntegration27.ColumnsTransfer)
+  (rank_ten23 : OddCoverIntegration27.Rank23) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+  10 ≤ (Finset.univ.lcm m).primeFactors.card
+PASS Rank27
+replaying Rank27

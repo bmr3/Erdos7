@@ -2,6 +2,19 @@
 
 **Estado de la prueba en Lean — parcial.** El objetivo es probar $\omega(Q)\ge10$ para toda familia finita de congruencias que cubre los enteros con módulos impares, distintos dos a dos y mayores que uno. Aquí $Q$ es el mínimo común múltiplo de los módulos. El enunciado global aún requiere una demostración de `OddCoverMixed.CoversLayouts OddCoverAudit.rows` o una condición suficiente para ella.
 
+## Revisión 27 · Parte inicial demostrada
+
+**Lean 4.28.0 acepta `Stage27.initial : OddCoverClosure23.Initial23` sin hipótesis en la extracción aislada.** Se cubren los 208 grupos independientes restantes, además del grupo cero de la revisión anterior, y las 15.275 comparaciones residuales con marca común. El cálculo masivo emplea `native_decide`, con `Lean.ofReduceBool` y `Lean.trustCompiler`.
+
+En las etapas posteriores se comprobaron 44.240 cotas de la tarifa baja, 55.160 máximos de la tarifa 134 y las 21.768 comparaciones de descuento necesarias. La nueva prueba verifica que en las 55.476 posiciones con un cero auxiliar basta la tarifa máxima sin descuento.
+
+**La cota de diez primos sigue abierta en Lean.** [Stage27](Lean/Stage27.lean) demuestra la parte inicial y conecta los resultados con las facturas históricas. [Last27](Lean/Last27.lean) precisa las tres verificaciones espaciales pendientes. Para la vía de la revisión 23 también se necesita el margen intermedio de la revisión 21 e integrar el teorema histórico de rango en el mismo entorno. La [nota de alcance y reproducción](note/Cierre27.md) detalla la reducción, la corrección de la tabla de descuentos y la base de confianza. Las revisiones anteriores describen el estado en cada etapa.
+
+~~~bash
+GENERATE_ONLY=1 COMMON_KERNEL27=1 bash checks/reproduce27.sh
+JOBS=3 REPLAY=1 bash checks/reproduce27.sh
+~~~
+
 ## Revisión 26 · Geometría local y tarifas posteriores
 
 El kernel de Lean 4.28.0 comprueba el grupo inicial 0 completo, con las 108 capas, las dos ramas y las 39 tarifas en los 140 vértices. También verifica las 786.240 esquinas con marca común. Bajo las cotas independientes, quedan **15.275 comparaciones comunes**. Para las tres familias posteriores se certifican todas las colas y la correspondencia de claves. La tarifa 134 tiene además 1.400 cotas de máximos verificadas en diez claves intermedias.

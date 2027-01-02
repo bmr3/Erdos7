@@ -1,0 +1,27 @@
+import Closure23
+
+/-! Native historical entry points. Only the original development is
+imported, so this file can run without the isolated revision 27 build. -/
+namespace OddCoverNative27
+open Finset
+
+theorem exact20 (hi : OddCoverClosure23.Initial23) (hl : OddCoverDirect20.Later20)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  OddCoverClosure20.rank_ten20
+    (OddCoverClosure21.initial_sound (OddCoverClosure23.initial21 hi)) hl c
+
+theorem from_invoices (hi : OddCoverClosure23.Initial23) (hl : OddCoverVectors.Later18)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  exact20 hi (OddCoverDirect20.later_iff.mpr hl) c
+
+theorem via23 (hi : OddCoverClosure23.Initial23) (hl : OddCoverClosure21.Later21)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  OddCoverClosure23.rank_ten23 hi hl c
+
+end OddCoverNative27
+#print axioms OddCoverNative27.exact20
+#print axioms OddCoverNative27.from_invoices
+#print axioms OddCoverNative27.via23

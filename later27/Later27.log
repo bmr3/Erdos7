@@ -1,0 +1,57 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Checked modules and their #print axioms output (isolated build).
+'Later27.gap_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS DiscountGap27
+'Later27.swapAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Swap27
+'Later27.swap_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Later27.rest_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS RowTerms27
+'Later27.move_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Transfer27
+'Later27.restore_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Later27.bills' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Routes27
+'Later27.removed_safe' depends on axioms: [propext, Quot.sound]
+'Later27.at_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Plan27
+PASS PlanMid27
+PASS PlanMain27
+PASS PlanLeaf27
+'Later27.leaf_ok' depends on axioms: [propext, Quot.sound]
+'Later27.mid_ok' depends on axioms: [propext, Quot.sound]
+'Later27.main_ok' depends on axioms: [propext, Quot.sound]
+'Later27.omitted' depends on axioms: [propext]
+PASS CountRoute27
+PASS Fast134
+'Later27.detail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Directional27
+'Later27.mark_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Marked27
+'Later27.spatial134' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Frontier27
+'Later27.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Later27.final_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS All134Basis27
+'Later27.quick_eq' depends on axioms: [propext, Quot.sound]
+PASS FastLink27
+'Later27.middle_weights' depends on axioms: [propext, Quot.sound]
+PASS MiddleUniform27
+'Later27.main_certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Later27.restore_fewer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS OrdinaryBasis27
+'Later27.pure_aligned' depends on axioms: [propext, Quot.sound]
+PASS OrdinaryCheck27
+'Later27.after_gaps' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+PASS GapNative27
+'Later27.class_count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Later27.all_marks' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS AllNumbers27
+'Later27.all_marks' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Later27.all134' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Later27.final_bills' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS All13427
+'Later27.batch_count' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'Later27.main134' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Later27.later_bills' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+PASS Ordinary13427

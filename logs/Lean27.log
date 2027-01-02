@@ -1,0 +1,294 @@
+[Prices27]
+'Exact27.aligned_at' depends on axioms: [propext, Quot.sound]
+
+[Geometry27]
+'Exact27.eq_item' depends on axioms: [propext, Quot.sound]
+
+[Candidate27]
+'Exact27.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Layer27]
+'Exact27.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exact27.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Recover27]
+Recover27.lean:17:19: warning: exponent 280 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'Exact27.link_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[IndexCheck27]
+'Exact27.size_distinct' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Exact27.covered' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+
+[Independent27]
+'Exact27.size_distinct' depends on axioms: [Lean.ofReduceBool, Lean.trustCompiler]
+'Exact27.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.axes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[MarkPrice27]
+'FastMark27.candidate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[MarkDue27]
+'FastMark27.due' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CommonPaid27]
+'FastMark27.all_paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[First27]
+'Exact27.initial' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.initialBills' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.origins' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[HighPrice27]
+'High27.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[HighRefined27]
+'High27.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Count27]
+'High27.needed' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+'High27.zeros' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+
+[Discount27]
+'High27.paid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[HistoryRead27]
+'History27.every' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[HistoryColumns27]
+'History27.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History27.columns_of_split' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+[ColumnsTransfer27]
+'History27.columnsTransfer' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'History27.initial' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Stage27]
+'Stage27.initial' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage27.bills' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage27.later20' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage27.later21' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage27.rank20' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Stage27.rank23' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Stage27.initial : OddCoverClosure23.Initial23
+Stage27.rank23 (h : Later27.OpenSpatial) (hm : OddCoverIntegration27.MiddleMargin)
+  (rank_ten23 : OddCoverIntegration27.Rank23) {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+  10 ≤ (Finset.univ.lcm m).primeFactors.card
+
+[SpatialPrice27]
+'Spatial27.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SpatialProof27]
+'Spatial27.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SpatialTests27]
+'Spatial27.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[LowPaid27]
+'Spatial27.middleLow' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Spatial27.terminalLow' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+
+[Last27]
+'Spatial27.restore' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Spatial27.later21' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Spatial27.rank' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Spatial27.rank (hm : Spatial27.Mid = true) (ho : Spatial27.Main = true) (hl : Spatial27.Leaf = true)
+  (hg : OddCoverIntegration27.MiddleMargin) (rank_ten23 : OddCoverIntegration27.Rank23) {L : ℕ} {a : Fin L → ℤ}
+  {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) : 10 ≤ (Finset.univ.lcm m).primeFactors.card
+
+[Bounds27x00]
+'Exact27.geo00' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x01]
+'Exact27.geo01' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x02]
+'Exact27.geo02' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x03]
+'Exact27.geo03' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x04]
+'Exact27.geo04' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x05]
+'Exact27.geo05' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x06]
+'Exact27.geo06' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x07]
+'Exact27.geo07' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x08]
+'Exact27.geo08' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x09]
+'Exact27.geo09' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x10]
+'Exact27.geo10' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x11]
+'Exact27.geo11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x12]
+'Exact27.geo12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x13]
+'Exact27.geo13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x14]
+'Exact27.geo14' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x15]
+'Exact27.geo15' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x16]
+'Exact27.geo16' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x17]
+'Exact27.geo17' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x18]
+'Exact27.geo18' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x19]
+'Exact27.geo19' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x20]
+'Exact27.geo20' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x21]
+'Exact27.geo21' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x22]
+'Exact27.geo22' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x23]
+'Exact27.geo23' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x24]
+'Exact27.geo24' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Bounds27x25]
+'Exact27.geo25' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Reads27x0]
+'Exact27.reads0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.checks0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Reads27x1]
+'Exact27.reads1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.checks1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Reads27x2]
+'Exact27.reads2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.checks2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Reads27x3]
+'Exact27.reads3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Exact27.checks3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Mark27x0]
+'FastMark27.verified0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Mark27x1]
+'FastMark27.verified1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Mark27x2]
+'FastMark27.verified2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Mark27x3]
+'FastMark27.verified3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x0]
+'High27.passed0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x1]
+'High27.passed1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x2]
+'High27.passed2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x3]
+'High27.passed3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x4]
+'High27.passed4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x5]
+'High27.passed5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x6]
+'High27.passed6' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[High27x7]
+'High27.passed7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x0]
+'Spatial27.low0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x1]
+'Spatial27.low1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x2]
+'Spatial27.low2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x3]
+'Spatial27.low3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x4]
+'Spatial27.low4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x5]
+'Spatial27.low5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x6]
+'Spatial27.low6' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x7]
+'Spatial27.low7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x8]
+'Spatial27.low8' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[Low27x9]
+'Spatial27.low9' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x0]
+'Spatial27.leafLowPart0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x1]
+'Spatial27.leafLowPart1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x2]
+'Spatial27.leafLowPart2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x3]
+'Spatial27.leafLowPart3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x4]
+'Spatial27.leafLowPart4' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+[LowLeaf27x5]
+'Spatial27.leafLowPart5' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+
+replaying Independent27
+replaying CommonPaid27
+replaying First27
+replaying Discount27
+replaying Stage27
+replaying LowPaid27
+replaying Last27

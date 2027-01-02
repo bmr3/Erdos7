@@ -1,0 +1,40 @@
+Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+PASS Schedule27
+'Common27.byJobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Projected27
+'Common27.byPublished' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Fixed27x01
+PASS Fixed27x02
+PASS Fixed27x03
+PASS Fixed27x04
+PASS Fixed27x05
+PASS Fixed27x06
+PASS Fixed27x07
+PASS Fixed27x08
+PASS Fixed27x09
+PASS Fixed27x10
+PASS Fixed27x11
+PASS Fixed27x12
+PASS Fixed27x13
+PASS Fixed27x14
+PASS Fixed27x15
+PASS Pool27
+'Common27.sound_pool' depends on axioms: [propext, Quot.sound]
+PASS VerticalDef27
+PASS VerticalProof27
+'Vertical27.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertical27.floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS VerticalBound27
+'Vertical27.deduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS VerticalCredit27
+'Common27.applyCredit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS VerticalBook27
+PASS CreditList27
+'Common27.via_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS VTest27x00
+PASS RowTests27
+'Common27.certifiedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Picks27
+'Common27.paired' does not depend on any axioms
+PASS Common27
+'Common27.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

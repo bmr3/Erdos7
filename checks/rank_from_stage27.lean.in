@@ -1,0 +1,23 @@
+import RankFromInvoices27
+import Stage27
+
+/-! This second step requires Stage27 compiled against the original
+historical definitions in the same Lean environment as Closure23. -/
+namespace OddCoverNative27
+open Finset
+
+theorem rank_exact (h : Later27.OpenSpatial)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  exact20 Stage27.initial (Stage27.later20 h) c
+
+theorem rank_via23 (h : Later27.OpenSpatial) (hm : OddCoverIntegration27.MiddleMargin)
+    {L : ℕ} {a : Fin L → ℤ} {m : Fin L → ℕ} (c : OddCoverBridge.Cover a m) :
+    10 ≤ (univ.lcm m).primeFactors.card :=
+  via23 Stage27.initial (Stage27.later21 h hm) c
+
+end OddCoverNative27
+#print axioms OddCoverNative27.rank_exact
+#print axioms OddCoverNative27.rank_via23
+#check OddCoverNative27.rank_exact
+#check OddCoverNative27.rank_via23
